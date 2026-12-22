@@ -1,0 +1,25 @@
+{
+  "name": "math-or-die-community",
+  "private": true,
+  "version": "1.8.2",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "setup": "node setup.cjs",
+    "test": "node test.cjs && node check-math.cjs && node admin-test.cjs && node settings-test.cjs",
+    "dev": "wrangler dev --local --ip 127.0.0.1 --port 8787",
+    "game": "node prepare.cjs",
+    "publish-game": "node preflight.cjs && wrangler deploy --secrets-file .dev.vars",
+    "sync": "node sync.cjs && node offline.cjs",
+    "check": "node check.cjs",
+    "db:local": "wrangler d1 execute DB --local --file=schema.sql",
+    "db:remote": "wrangler d1 execute DB --remote --file=schema.sql",
+    "db:create": "wrangler d1 create math-school-db --update-config=false",
+    "preview": "wrangler deploy --dry-run --secrets-file .dev.vars",
+    "pages": "node pages.cjs"
+  },
+  "devDependencies": {
+    "wrangler": "4.176.0"
+  }
+}

@@ -1,0 +1,211 @@
+<!doctype html><html lang=zh-CN><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Baldi’s Basics • Math or Die</title>
+<script id="question-defaults" type="application/json">
+{"enabledLevels":[1,2,3,4,5,6,7,8,9,10,11,12],"mode":"book","interval":22,"burst":2,"count":7,"level":12,"limit":45,"chaseLimit":0,"voice":true,"photoShield":false,"captureProtection":true,"escPause":false,"noClip":true,"noKeys":false,"generate":true}
+</script>
+<style>
+LIBCSS
+@font-face{font-family:Comic;src:url(COMIC)}
+*{box-sizing:border-box}body{margin:0;overflow:hidden;background:#172d28;color:#18241f;font: bold clamp(13px,1.12vw,20px) "Microsoft YaHei",sans-serif}button,input,select{font:inherit;color:inherit;border:2px solid #1b302b;background:#fffcf0;border-radius:4px;padding:.48em .75em}button{cursor:pointer;box-shadow:0 3px #1b302b}button:hover{background:#ffdf64;color:#142722;transform:translateY(-1px)}button:active{transform:translateY(2px)}[hidden]{display:none!important}
+#view,.screen{position:fixed;inset:0;width:100%;height:100%}.screen{display:grid;place-items:center;background:#102621a8;z-index:3;overflow:auto}
+#menu{background:repeating-linear-gradient(0deg,#fff2 0 1px,transparent 1px 4px),radial-gradient(ellipse at 42% 41%,#426657,#15362e 78%);border:1.1vmin ridge #bc8556;color:ivory}
+#menu:before{content:"";position:absolute;inset:10px;border:2px solid #fff4;pointer-events:none}
+main{position:relative;width:min(91vw,148vh);display:grid;grid-template-columns:57% 43%;align-items:center;font-size:min(1.36vw,2.25vh)}
+.hero{position:relative;isolation:isolate;height:33em;display:flex;flex-direction:column;justify-content:center}
+.hero img{position:absolute;right:0;bottom:0;height:96%;z-index:-1;image-rendering:pixelated;filter:drop-shadow(.35em .4em #12282088)}
+h1{font:normal 5.65em/.97 Comic;margin:.09em 0 .24em;transform:rotate(-5deg);text-shadow:3px 4px #132920;letter-spacing:-.06em}h1 b{color:#ffda56;font-weight:400}h1 i{color:#ff8373;font-style:normal}
+.brand{font:1.6em Comic;transform:rotate(-5deg);color:#c1f7cc}.rule{line-height:1.9;margin-top:1em;text-shadow:1px 2px #123}.chalk{position:absolute;font:1.55em Comic;opacity:.39;top:0;left:34%;transform:rotate(10deg)}
+.paper{color:#1d322f;background:linear-gradient(90deg,transparent 6%,#ec726777 6% 6.4%,transparent 6.4%),repeating-linear-gradient(#fffbed 0 1.94em,#b6ced1 1.94em 2em);padding:1.6em 2em 1.6em 2.6em;box-shadow:6px 9px #071f1b77;transform:rotate(1deg);position:relative}
+.paper:before{content:'';position:absolute;top:-.65em;left:37%;width:26%;height:1.45em;transform:rotate(-5deg);background:#ebd9a6cc}
+h2{font-size:1.65em;margin:0 0 .55em}label{display:flex;align-items:center;justify-content:space-between;margin:.6em 0}select{width:64%;padding:.35em}small{font-size:.82em}#begin,.primary{background:#ffda56;width:100%;font-size:1.23em;margin:.6em 0}#begin:hover,.primary:hover{background:#a9ec90}.row{display:flex;gap:.55em;align-items:center}.row>*{flex:1;min-width:0}
+footer{position:absolute;bottom:5%;font-size:.88em;letter-spacing:.05em}
+#hud{position:fixed;inset:0;pointer-events:none;color:#fff;text-shadow:1px 2px 2px black}#map{position:absolute;right:2%;top:3%;width:min(23vh,19vw);border:3px solid ivory;box-shadow:3px 3px #0006}
+#stat,#prompt,#notice,#guide{position:absolute;background:#0e211feb;padding:.62em 1em;border:2px solid ivory;border-radius:5px}
+#stat{top:3%;left:2%;line-height:1.7}#energy{height:.47em;background:#98e877}#prompt,#notice,#guide{left:50%;transform:translateX(-50%);white-space:nowrap}
+#guide{bottom:2%;font-size:.85em}#prompt{bottom:12%;background:#ffdf64;color:#17271b;text-shadow:none}#notice{top:4%;color:#ffdf64}#cross{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);font:24px Comic}
+#quiz{position:fixed;bottom:2%;left:50%;transform:translateX(-50%);width:min(660px,94vw);background:#74bd50;border:5px ridge #bfec79;border-radius:17px;box-shadow:0 6px 0 #305a24,4px 10px 15px #0006;padding:.7em 1em;font-size:clamp(13px,2.1vh,19px);z-index:2}
+#quiz.chase{background:#d17353;border-color:#ef9b75}#display{background:#fffef1;border:3px inset #324739;padding:.65em;text-align:center;margin:.45em 0;max-height:29vh;overflow:auto}#formula{font-size:1.28em}.katex-display{margin:.32em 0}
+#answer{font:1.22em monospace;flex:4}#keys{display:flex;gap:.36em;margin:.55em 0;flex-wrap:wrap}#keys button{flex:auto;padding:.3em}#info{color:#152e19;font-size:.87em}#clock{font:1.15em Comic;color:#761909}#panel{width:min(760px,90vw);max-height:86vh;overflow:auto;transform:none;font-size:clamp(14px,1.25vw,19px)}#panel:before{display:none}#panel input{width:100%;margin:.15em 0}#panel p{line-height:1.65}#panel button{margin:.35em .2em}#log{font-size:.9em;line-height:1.85}
+@media(max-aspect-ratio:1/1){main{display:block;font-size:min(3.25vw,1.63vh);width:84vw}.hero{height:23em}h1{font-size:4em}.chalk,footer,#guide{display:none}.rule{font-size:.87em}.paper{transform:none}#notice{top:26%}}
+#cinema{position:fixed;inset:0;width:100%;height:100%;image-rendering:pixelated;z-index:8;background:black}
+#bag{position:absolute;top:4%;right:2%;display:flex;gap:5px;align-items:center}#bag div{height:48px;width:48px;background:#ffffffeb;border:3px solid #333;color:black;text-shadow:none;font:12px Comic;display:flex}#bag img{width:32px;height:36px;object-fit:contain}#bag .selected{border-color:#e32c1a}#bag b{position:absolute;right:0;top:52px;white-space:nowrap;background:#2229;padding:2px}
+#hud.school #map{top:auto;bottom:2%;width:min(30vh,22vw)}#ropeImg{position:absolute;left:0;width:100%;height:26%;object-fit:fill}#hud.school #guide{left:2%;transform:none}#hud.school #prompt{bottom:18%}
+#feed154{position:fixed;z-index:5;transform:translate(-50%,-50%);pointer-events:none;background:#d8d8d8;border:3px inset #222;box-shadow:0 3px 9px #0007}
+#feed154[hidden]{display:none!important}
+#numpad,#paperBg,#marks,#avatar{display:none}
+@media(min-width:680px) and (min-height:440px){
+ #quiz.full{width:min(98vw,129vh);aspect-ratio:4/3;bottom:50%;transform:translate(-50%,50%);border:0;box-shadow:0 0 0 200vmax #000;background:#000;padding:0;font-size:min(2vw,2.6vh);container-type:inline-size}
+ .full #paperBg{display:block;position:absolute;inset:0;width:100%;height:100%;z-index:-1}
+ .full #display{position:absolute;top:29.8%;left:32%;width:36.5%;height:22%;margin:0;max-height:none;padding:.35em;display:flex;flex-direction:column;justify-content:safe center;background:white;color:#14171a;line-height:1.22;font-size:.93em;border:0;border-radius:6%}
+ .full #formula{font-size:1.04em}.full #tutor{display:none}
+ .full #avatar{display:block;position:absolute;left:20%;top:59%;height:15%;width:15%;object-fit:contain;background:#d8d8d8;border:3px inset #222}
+ .full #marks{display:flex;position:absolute;left:21.8%;top:30.6%;height:25%;width:6%;flex-direction:column;justify-content:space-between;text-align:center;font:1.1em Comic;color:white}
+ .full #marks span{background:#141819;border-radius:30%;height:25%}
+ .full #head{position:absolute;top:4%;left:35%;width:38%;color:white;font-size:.85em}.full #read{color:#17271b}.full #clock{color:#ffdd60}
+ .full #line{position:absolute;left:39.6%;width:28.5%;top:60%;height:13%}.full #answer{width:100%;height:100%;background:white;font-size:1.35em;text-align:center;border:0}.full #answer::placeholder{font-size:.72em}.full #line button{display:none}
+ .full #numpad{position:absolute;left:73.8%;top:30.5%;height:47%;width:19.8%;display:grid;grid-template-columns:repeat(3,1fr);gap:.25em}
+ .full #numpad button{border:0;box-shadow:none;background:transparent;padding:0;min-width:0;min-height:0}.full #numpad img{display:block;width:100%;height:100%;object-fit:contain}.full #numpad button:last-child{grid-column:1/-1}.full #numpad button:hover{filter:brightness(1.4)}
+ .full #keys{position:absolute;top:82%;width:79%;left:12%;font-size:.9em}.full #info{position:absolute;bottom:3%;color:white;text-align:center;width:100%;font-size:.83em}
+}
+.slim #menu:not(.admin){background:#fff;color:#111;border:0}
+.slim #menu:not(.admin) main,.slim #menu:not(.admin) footer,.slim #menu.admin #layout,.slim #menu.admin label:has(#layout),.slim #menu.admin #how,.slim #menu.admin footer,.slim #guide{display:none}
+#simpleMenu{width:min(94vw,159vh);display:grid;grid-template-columns:58% 42%;align-items:center;font-size:min(1.55vw,2.6vh);position:relative}
+#titleLogo{width:100%;image-rendering:pixelated}
+.modeList{display:grid;justify-items:center}
+.modeList h1{font:normal 3.05em/1.1 Comic;letter-spacing:-.05em;color:#dc2022;text-shadow:none;transform:rotate(-5deg);margin:0 0 .7em}
+#choices{display:grid;gap:.42em}
+#choices button{position:relative;font:900 1.45em/1.5 KaiTi,"Microsoft YaHei",sans-serif;color:#101010;background:none;box-shadow:none;border:0;padding:.1em .8em}
+#choices button:hover,#choices button:focus-visible{color:#088733;transform:rotate(-3deg)}
+#choices button:hover:before,#choices button:focus-visible:before{content:'➜';position:absolute;left:-.5em;color:#121212}
+#simpleMenu small{position:fixed;bottom:2vh;right:3vw;color:#666;font-size:max(12px,.7em)}
+@media(max-aspect-ratio:1/1){#simpleMenu{grid-template-columns:1fr;justify-items:center;font-size:min(3.1vw,1.9vh)}#titleLogo{width:min(74vw,53vh)}.modeList h1{font-size:2.3em;margin-bottom:.4em}}
+#log>div{border-bottom:1px dashed #92938a;padding:.5em 0;overflow:auto}#log p{font-weight:400;margin:.4em 0}#formula{overflow:auto;flex-shrink:0}.full #display{overflow:auto}.full #formula .katex-display{margin:.15em 0}#basic{width:min(450px,92vw);max-height:92vh;overflow:auto;border:3px solid #15362e;background:#fffdf0;color:#15362e;padding:1.35em 1.8em;font-size:clamp(14px,2.1vh,20px);box-shadow:6px 7px #112f28}
+#basic::backdrop{background:#102721b8}#basic h2{text-align:center}#basic input{width:100%;accent-color:#176746}#basic output{font-variant-numeric:tabular-nums}#basic .bline{display:flex;justify-content:space-between;align-items:center;margin:1em 0}#displayError{color:#962515}#displayError:empty{display:none}#basicDone{margin:1.35em 0 0}#basicSimple{margin-top:.28em;font-size:1.2em!important}
+@font-face{font-family:School;src:url(REGULAR)}
+html:lang(en) body,html:lang(en) #basic,html:lang(en) #panel{font-family:School,sans-serif;font-weight:400}
+#simpleMenu{grid-template-columns:60% 40%;width:min(90vw,152vh)}
+#choices{justify-items:center;align-content:center;gap:1em}
+#choices #play14{font:normal 3.2em/1 School;letter-spacing:.02em;padding:.12em}
+#choices #play14:hover,#choices #play14:focus-visible{color:red;transform:rotate(-5deg)}
+#choices #options14{padding:0;width:9.3em}
+#choices img{display:block;width:100%}
+#choices button:before{display:none}
+#nameBox{padding:1.5em 2em;border:3px solid #111;width:min(390px,92vw);background:#fffef3}
+#nameBox::backdrop{background:#0008}#nameBox input{width:100%;font-size:1.25em}#nameBox p{font-size:.95em}
+#number,#qTitle{font:1.02em School}#qTitle{line-height:1.05}
+#fold14,#padMore{font:14px School;padding:.2em .4em}#quiz.full #head{left:21%;width:58%}
+#extraKeys{display:grid;grid-template-columns:repeat(6,1fr);position:absolute;bottom:100%;left:10%;width:80%;padding:.4em;gap:.1em;background:#234932;z-index:5}
+#extraKeys button{padding:.22em;min-width:0;font:clamp(12px,1.8vh,20px) School}
+#quiz.full #extraKeys{bottom:17%;left:27%;width:46%}
+#resume14{position:fixed;z-index:4;bottom:12%;left:50%;transform:translateX(-50%);background:#ffdf64}
+#quiz.chase #info{background:#fffbdc;color:#151515;padding:.2em}
+#head{gap:.25em;flex-wrap:wrap}#display #word{flex-shrink:0}
+#panel ol{max-height:28vh;overflow:auto;line-height:1.7;padding-left:2.2em}
+#menu.admin main{display:block;width:min(580px,90vw);font-size:clamp(13px,1.7vh,18px);margin:2em auto}#menu.admin .paper{transform:none}#menu.admin .hero{display:none}#menu.admin label{margin:.35em 0}
+#basic p{font-size:.8em}#basic{width:min(490px,94vw)}
+@media(max-aspect-ratio:1/1){#simpleMenu{grid-template-columns:1fr}#choices{font-size:1.3em}}
+#fold14,#padMore{color:#162b24}#qTitle{font-weight:bold}#choices #options14{width:12.2em}#choices #play14{font-size:2.65em}#resume14{color:#102621}#basic #advanced{margin-top:.25em}#quiz.full #keys button{padding:.22em}#quiz.full #head{font-size:.82em}#quiz.full #head button{font-size:.94em}#resume14{top:13%;bottom:auto;left:2%;transform:none;font-size:clamp(12px,1.45vw,18px);font-weight:bold;pointer-events:auto}
+#resume14:disabled{background:#132323e8;color:white;border:1px solid #67d8ff;box-shadow:none;opacity:1;cursor:default;pointer-events:none}
+@media(max-height:600px){#resume14{top:21%}}
+#display{position:relative;isolation:isolate}html.guard151 #display{user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+#stamp15,#privacy15{position:absolute;inset:0;pointer-events:none;overflow:hidden;z-index:12}
+#stamp15{display:grid;grid-template-columns:repeat(5,1fr);align-content:center;gap:1.6em .3em;opacity:.13;font:bold clamp(9px,1.25vw,14px)/1 monospace;color:#466653}
+#stamp15 span{white-space:nowrap;transform:rotate(-15deg);text-align:center}
+#privacy15:not([hidden]){background:#182f2b;color:#fff;display:grid;place-items:center;padding:1em;font:600 clamp(12px,2vw,19px)/1.4 sans-serif}
+#quiz.masked15 #display>*:not(#privacy15),#quiz.masked15 #answer{visibility:hidden!important}
+#quiz.masked15 #answer{pointer-events:none}
+#guardStatus{display:block;font:14px/1.5 sans-serif;color:#354f44;margin:0 0 8px}html:not(.guard151) #stamp15{display:none!important}@media print{html.guard151 body>*{display:none!important}html.guard151 body:after{content:"Math or Die";color:black}}
+#grades15{min-width:0;border:2px solid #365b4a;padding:.65em;margin:.65em 0;background:#fffef3;color:#183528;text-align:left}
+#gradeGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.25em}
+#grades15 #gradeGrid label{display:flex;gap:.5em;align-items:center;justify-content:start;font:600 15px/1.35 system-ui;cursor:pointer;padding:.34em;margin:0;background:#eaf4e5}
+#gradeGrid input{accent-color:#23643d;width:1.15em;height:1.15em;margin:0}
+#gradeActions{display:flex;flex-wrap:wrap;gap:.25em;margin-top:.55em}
+#grades15 #gradeActions button{font:600 14px/1.4 system-ui;padding:.3em .6em;margin:0;width:auto;box-shadow:none;border:1px solid #296442;border-radius:4px;background:#fff;color:#164528}
+#grades15 #gradeActions button:hover{background:#d3efad}
+#gradeHint{font:600 15px/1.5 system-ui;margin:.4em 0 0}
+#begin:disabled{opacity:.45}
+#choices.zh16 #play14,#choices.zh16 #options14{font:900 clamp(23px,4.8vh,54px)/1.4 'Microsoft YaHei',sans-serif;color:#171817;width:auto;letter-spacing:.06em;white-space:nowrap;padding:.1em .4em}
+#choices.zh16 button:hover{color:#b00000!important;transform:rotate(-4deg)}
+#quiz.reacting #avatar{display:block!important}
+@media(max-width:679px),(max-height:439px){#quiz.reacting #avatar{position:fixed;bottom:102%;left:0;width:13vh;background:#ddd}}
+#quiz.reacting #marks span:last-child{color:#fff}
+#word{overflow-wrap:anywhere}.scan16 #word,.scan16 #formula{mask-image:linear-gradient(to right,transparent 40%,black 42% 58%,transparent 60%);mask-size:200% 100%;animation:read16 4s linear infinite alternate}
+@keyframes read16{from{mask-position:83% 0}to{mask-position:17% 0}}/* Stage coordinates in the supplied 640 x 480 HUD. Keep the corners anchored. */
+#hud{--u:min(.15625vw,.277778vh);font:400 calc(16 * var(--u))/1.18 School,"Microsoft YaHei","Noto Sans CJK SC",sans-serif;color:black;text-shadow:none}
+#stat{position:static;padding:0;background:none;border:0;line-height:1.22}
+#score,#bag b,#rest181{position:absolute;white-space:nowrap;font-weight:400;text-shadow:0 0 .045em #fffc}
+#score{left:calc(5 * var(--u));top:0;font-size:calc(32 * var(--u));letter-spacing:-.024em}
+#track181{position:absolute;top:calc(5 * var(--u));left:50%;transform:translateX(-50%);width:calc(160 * var(--u));height:calc(10 * var(--u));background:#f00}
+#energy{width:100%;height:100%;background:lime;transform-origin:left center}
+#rest181{top:calc(20 * var(--u));left:50%;transform:translateX(-50%);font-size:calc(24 * var(--u));color:red}
+#cross{height:max(2px,calc(2 * var(--u)));width:max(2px,calc(2 * var(--u)));background:black}
+#bag{position:absolute;right:0;top:0;width:calc(128 * var(--u));height:calc(67 * var(--u));display:block;isolation:isolate}
+#bag:before,#bag:after{content:"";position:absolute;right:0;top:0}
+#bag:before{width:85.9375%;height:74.627%;background:white;z-index:-2}
+#bag:after{inset:0;background:var(--frame181) no-repeat 0 0/100% 100%;z-index:1}
+#bag div{position:absolute;top:0;width:23.4375%;height:74.627%;background:transparent;border:none}
+#bag div:nth-child(1){right:62.5%}#bag div:nth-child(2){right:31.25%}#bag div:nth-child(3){right:0}
+#bag .selected{background:red}
+#bag img{position:absolute;top:20%;right:0;width:106.667%;height:64%;z-index:2;object-fit:contain}
+#bag div:first-child img{top:16%;right:-13.333%}#bag div:nth-child(2) img{right:-6.667%}
+#bag b{right:calc(10 * var(--u));top:calc(65 * var(--u));font-size:calc(18 * var(--u));text-align:right;white-space:normal;width:max-content;max-width:calc(200 * var(--u));background:none;padding:0}
+#hud #prompt,#notice,#extra181,#guide,#buff15,body #resume14{background:none;border:0;padding:0;box-shadow:none;color:white;text-shadow:1px 1px 2px #000,-1px -1px 2px #000,0 0 4px #000;font:400 max(12px,calc(13 * var(--u)))/1.22 School,"Microsoft YaHei",sans-serif}
+#extra181,#guide,#hud.school #guide,#buff15{position:absolute;left:1%;bottom:1.5%;transform:none}
+#guide:not([hidden]){display:block;bottom:7%}
+#buff15{bottom:13%}
+#hud #prompt,#hud #notice{left:50%;width:max-content;max-width:64vw;white-space:normal;text-align:center;bottom:9%;font-size:max(14px,calc(16 * var(--u)))}
+#hud #notice{bottom:auto;top:33%;color:#fff59e}
+#hud #prompt.forced181{top:50%;bottom:auto;transform:translate(-50%,-50%);font-size:calc(32 * var(--u));color:red;text-shadow:0 0 2px white}
+#hud #map{top:auto;bottom:2%}
+body #resume14,body #resume14:disabled{left:1%;top:calc(48 * var(--u));bottom:auto;max-width:34vw;white-space:normal;text-align:left;background:none;border:none;color:white;transform:none}
+body #resume14:enabled{color:#fffc76;text-decoration:underline}
+@media(max-aspect-ratio:1/1){#hud{--u:.15625vw}#hud #prompt{bottom:18%}body #resume14{top:16%;max-width:52vw}#hud #bag b{font-size:max(12px,calc(18 * var(--u)));max-width:40vw}}
+#rest181{top:calc(28 * var(--u));font-size:calc(22 * var(--u))}
+#bag div.selected img{transform:scale(.79)}
+#score,#bag b{paint-order:stroke fill;-webkit-text-stroke:.028em #ffffffa8;text-shadow:0 0 .065em #fff9}
+
+#hud.rem182{--u:min(.15625vw,.278vh)}
+#hud.rem182 #score,#hud.rem182 #bag b{font:400 calc(24 * var(--u))/1.16 School,"Microsoft YaHei",sans-serif;letter-spacing:-.035em;color:#000;text-shadow:0 0 .045em #fffb;-webkit-text-stroke:0}
+#hud.rem182 #score{top:calc(7 * var(--u));left:calc(5 * var(--u))}
+#hud.rem182 #bag{right:calc(3 * var(--u));top:calc(5 * var(--u));width:calc(118 * var(--u));height:calc(36 * var(--u));background:linear-gradient(#34db00,#007900 10%,#00c600 40%,#008a00 75%,#12e000);box-shadow:inset 0 0 0 calc(1 * var(--u)) #006000;border-radius:calc(6 * var(--u));display:flex;align-items:center;justify-content:space-between;padding:calc(2 * var(--u)) calc(3 * var(--u))}
+#hud.rem182 #bag:before,#hud.rem182 #bag:after{display:none}
+#hud.rem182 #bag div{position:relative;right:auto;top:auto;width:28.58%;height:100%;background:white;border-radius:15%;box-shadow:0 calc(-1 * var(--u)) calc(1 * var(--u)) #003800}
+#hud.rem182 #bag div.selected{background:#f00}
+#hud.rem182 #bag div img{inset:3%;width:94%;height:94%;image-rendering:pixelated}
+#hud.rem182 #bag b{top:100%;right:0;max-width:calc(255 * var(--u))}
+#hud.rem182 #track181{top:auto;left:calc(2 * var(--u));bottom:calc(3 * var(--u));width:calc(187 * var(--u));height:calc(61 * var(--u));transform:none;background:none}
+#hud.rem182 #energy{display:none}
+#dial182{display:none}
+#hud.rem182 #dial182{display:block;width:100%;height:100%;image-rendering:pixelated}
+#hud.rem182 #rest181{left:calc(96 * var(--u));bottom:calc(66 * var(--u));top:auto;font-size:calc(19 * var(--u))}
+#hud.rem182 #extra181,#hud.rem182 #guide,#hud.rem182 #buff15{left:auto;right:1%;text-align:right}
+#hud.rem182:has(#map:not([hidden])) :is(#extra181,#guide,#buff15){visibility:hidden}
+#hud.rem182 #prompt:not(.forced181){max-width:37vw;bottom:8%}
+#hud.rem182 #cross{background:white;box-shadow:0 0 1px #333}
+#hud.rem182 #notice{top:26%}
+@media(max-aspect-ratio:1/1){#hud.rem182 #prompt:not(.forced181){max-width:86vw;bottom:22%}#hud.rem182 #bag b{max-width:43vw}#hud.rem182 #extra181{max-width:53vw}}
+
+</style><dialog id=nameBox><form id=userForm><h2>玩家名</h2>
+<input id=player required maxlength=24 autocomplete=nickname pattern=".*\S.*"><p>含突然贴脸与尖锐音效</p>
+<p id=publicNote hidden>通关后昵称和时间将公开，请使用昵称。</p>
+<div class=row><button type=button id=back14>返回</button><button class=primary>开始游戏</button></div></form></dialog>
+<button id=resume14 hidden>返回原笔记本</button>
+
+<style>
+#guide15,#esc15{color:#172c25;background:#fffef4;border:4px solid #213b31;box-shadow:6px 6px #0b2416;width:min(88vw,680px);padding:20px;max-height:86vh;font:17px/1.55 "Comic Sans MS",KaiTi,sans-serif}
+#esc15{width:min(84vw,365px);text-align:center}#esc15::backdrop{background:#08191442}#guide15::backdrop{background:#071912aa}
+#guide15 h3{color:#096346;margin:1em 0 .2em;border-bottom:2px solid #aed4b8}#guide15 p{margin:.35em 0}#guide15 header{position:sticky;top:-20px;background:#fffef4;display:flex;align-items:center;justify-content:space-between;padding:.6em 0;border-bottom:3px solid}
+#esc15 button,#guide15 button,#manual15{font:bold 1em "Comic Sans MS",sans-serif;border:2px solid #182822;background:#e2f4bf;color:#142e21;padding:.55em .85em;margin:.25em;cursor:pointer}
+#esc15 #restart15{background:#ffddb2}#esc15 button:hover,#guide15 button:hover,#manual15:hover{background:#ffed89}
+</style>
+<dialog id=esc15><h2 id=escTitle></h2><p id=escHint></p><button id=resume15 autofocus></button><button id=restart15></button><br><button id=exit15></button></dialog>
+<dialog id=guide15><header><b>HOW TO PLAY</b><button id=close15>×</button></header><article id=help15></article></dialog>
+<dialog id="basic" aria-labelledby="basicTitle">
+<h2 id="basicTitle">游戏设置</h2>
+<label><span id=styleTitle182>游玩界面</span><select id=hudStyle182><option value=remastered>经典重制</option><option value=legacy>早期经典</option></select></label>
+<label>语言<select id=language><option value=zh>简体中文</option><option value=en>English</option></select></label>
+<label>游戏模式<select id=gameMode><option value=school>数学 · 经典校园</option><option value=marathon>数学无尽</option><option value=small>迷你校园</option><option value=story>经典故事</option><option value=endless>经典无尽</option></select></label>
+<label>渲染分辨率<select id="resolution"></select></label>
+<div class="bline">显示模式<span id="state"></span><button id="screenMode"></button></div>
+<p id="displayError" role="status"></p>
+<label for="master">主音量<output id="loud"></output></label>
+<input type="range" min="0" max="100" id="master">
+<label for="sense">鼠标灵敏度<output id="speed"></output></label>
+<input type="range" min="25" max="250" step="5" id="sense">
+<p>WASD 移动 · E 开门或拾取 · Tab 离开答题 · 回原笔记本按 E 续答 · P 暂停</p><button id=manual15>HOW TO PLAY</button><button id=advanced>出题设置</button> <a id=sendLink target=_blank rel=noopener hidden>投稿</a>
+<button class="primary" id="basicDone">返回</button>
+</dialog>
+<canvas id=view></canvas>
+<div class=screen id=menu><main><div class=hero><span class=chalk>x² + y² = r²</span><div class=brand>Baldi’s Basics</div><h1><b>Math</b><br>or <i>Die!</i></h1><img src="WAVE"><div id=rulesText class=rule>全对，平安放学。<br>答错或超时，戒尺就会响起。<br>全对走任一出口，追逐中寻找四个出口。</div></div>
+<section class=paper><h2>数学课签到单</h2>
+<label>游戏模式<select id=layout><option value=school>数学 · 经典校园</option><option value=small>数学 · 迷你校园</option><option value=story>经典故事 · 三题一本</option><option value=endless>经典无尽 · 挑战纪录</option></select></label><label>笔记本数量<select id=count><option>3</option><option>5</option><option selected>7</option></select></label>
+<select hidden id=level><option value=12>12</option></select>
+<fieldset id=grades15><legend id=gradeTitle></legend><div id=gradeGrid></div><div id=gradeActions></div><div id=gradeHint aria-live=polite></div><input id=gradeFile type=file accept=".json" hidden></fieldset>
+<label>出题方式<button id=mode style="width:64%">收集笔记本　⚙</button></label>
+<div class=row style="margin:.6em 0"><label style="display:block;margin:0">恐怖模式前<select style="width:100%" id=limit><option value=20>20 秒</option><option value=45 selected>45 秒</option><option value=90>90 秒</option><option value=300>300 秒</option><option value=600>600 秒</option><option value=0>不限时</option></select></label><label style="display:block;margin:0">恐怖模式后<select style="width:100%" id=chaseLimit><option value=20>20 秒</option><option value=45>45 秒</option><option value=90>90 秒</option><option value=300>300 秒</option><option value=600>600 秒</option><option value=0 selected>不限时</option></select></label></div>
+<label>移动遮罩<input type=checkbox id=photoShield></label><label>防截屏<input type=checkbox id=captureProtection checked></label><small id=guardStatus role=status></small><label>Esc 暂停<input type=checkbox id=escPause></label><label>禁用复制、剪切和粘贴<input type=checkbox id=noClip checked></label><label>禁用键盘答题<input type=checkbox id=noKeys></label><label>随机生成变式<input type=checkbox id=generate checked></label><label>朗读题目<input type=checkbox id=voice checked></label>
+<div class=row><button id=basicOpen>设置</button><button id=edit>题库</button><button id=how>玩法说明</button></div>
+<button id=begin>开始上课　→</button><small id=summary></small></section></main>
+<footer>含突然贴脸与尖锐音效　 /　 WASD　移动　 /　 鼠标或 ← →　转向　 /　 E　拾取　 /　 Shift　冲刺　 /　 Esc　暂停</footer></div>
+<canvas id=cinema hidden width=960 height=600></canvas><div id=hud hidden><div id=buff15 hidden></div><div id=bag hidden></div><img id=ropeImg hidden><canvas id=map width=252 height=252></canvas><div id=stat><div id=score></div><div id=track181 role=meter aria-valuemin=0 aria-valuemax=100><canvas id=dial182 width=187 height=61></canvas><div id=energy></div></div><div id=rest181 hidden></div><div id=extra181 hidden></div></div><div id=cross></div><div id=notice hidden></div><div id=prompt hidden></div><div id=guide></div></div>
+<form id=quiz hidden><img id=paperBg><img id=avatar><div id=marks></div><div id=numpad></div><div id=head style="display:flex;justify-content:space-between;align-items:center"><button type=button id=fold14>Tab ▾</button><b id=number></b><button type=button id=padMore>123 ±</button><span id=clock></span><button type=button id=read>▶ 重读</button></div><div id=display><img id=tutor hidden style="float:left;max-height:13vh;width:16%;object-fit:contain;image-rendering:pixelated"><div id=qTitle></div><div id=word></div><div id=formula></div><div id=stamp15 aria-hidden=true></div><div id=privacy15 hidden></div></div><div class=row id=line><input id=answer maxlength=8192 autocomplete=off placeholder="输入数值或表达式"><button style="background:#ffdf64">提交 ↵</button></div><div id=extraKeys hidden></div><div id=keys></div><div id=info></div></form>
+<div class=screen id=overlay hidden><section class=paper id=panel></section></div>

@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer"><title>公共题库管理 · Math or Die</title>
+<link rel="stylesheet" href="admin.css">
+<header><div><strong><i>∑</i> 公共题库管理</strong><nav><a href="bank.html" target="_blank" rel="noopener">公共目录 ↗</a><a href="review.html" target="_blank" rel="noopener">投稿审核 ↗</a><button id="exit" hidden>退出</button></nav></div></header>
+<main>
+<form id="login"><small> MATH OR DIE　/　ADMIN </small><h1>管理员登录</h1>
+<p>使用部署时生成的审核密钥。密钥只在当前页面内存中使用。</p>
+<label>审核密钥<input id="secret" type="password" autocomplete="off" required placeholder="REVIEW_TOKEN 等号后的值"></label><button class="primary">进入题库</button></form>
+<output id="message" role="status"></output>
+<section id="desk" hidden>
+<div class="row"><h1>题目管理</h1><span id="version"></span><button id="globalSettings">游戏设置</button><button id="refresh">刷新</button><button id="history">版本记录</button><button id="transfer">导入与备份</button><button id="new" class="primary">＋ 新建题目</button></div>
+<div id="tabs" class="row"></div>
+<div class="filters"><input type="search" id="query" placeholder="搜索题面、答案、公式、编号、标签"><select id="level" aria-label="难度"><option value="">全部难度</option></select><select id="tag" aria-label="标签"></select><select id="origin" aria-label="来源"><option value="">全部来源</option><option value="builtin">内置</option><option value="community">玩家投稿</option><option value="admin">管理员</option></select><select id="type" aria-label="类型"><option value="">全部类型</option><option value="gen">生成器</option><option value="fixed">固定题</option></select></div>
+<div class="row bar"><label><input type="checkbox" id="all"> 本页全选</label><span id="count"></span><button id="selectMatches">选中全部匹配项</button><button id="clear">清空选择</button><button data-op="batch">批量编辑</button><button data-op="enable">启用</button><button data-op="disable">停用</button><button data-op="delete" class="danger">移至回收站</button><button data-op="restore">恢复为停用</button></div>
+<div id="list"></div><footer class="row"><button id="prev">上一页</button><span id="page"></span><button id="next">下一页</button></footer>
+</section></main>
+<dialog id="modal"><div class="row"><h2 id="heading"></h2><button id="close">关闭 ×</button></div><output id="notice" role="status"></output><div id="body"></div></dialog>
+<template id="editor"><form id="edit">
+<div class="grid"><label>编号<input name="id" required pattern="[A-Za-z0-9_\-]{1,50}"></label><label>难度 1–12<input name="level" type="number" min="1" max="12" required></label><label>题型标识<input name="topic" placeholder="同类题请共用"></label><label>标签 · 逗号分隔<input name="tags"></label></div>
+<label><input type="checkbox" name="random"> 随机生成器</label>
+<div id="gen" hidden><label>变量与规则<textarea name="spec" placeholder="a=2..9; b=3..12; c=a*b"></textarea></label><small>示例规则 a=2..9; b=3..12; c=a*b。题面填「把 @{c} 张卡均分给 @{a} 人，每人几张？」答案填 c/a。变量限整数，支持引用前面已赋值的变量。</small></div>
+<div class="grid"><label>中文题面<textarea name="text" required></textarea></label><label>英文题面<textarea name="en" required></textarea></label></div>
+<label>LaTeX 公式 · 无须美元符号<textarea name="latex" rows="2"></textarea></label>
+<label>答案或生成表达式<input name="answer" required></label>
+<div class="grid"><label>中文朗读稿<textarea name="voice" rows="2"></textarea></label><label>英文朗读稿<textarea name="enVoice" rows="2"></textarea></label></div>
+<label>解题提示<textarea name="hint" rows="2"></textarea></label>
+<details id="refs"><summary>论文来源与推导（11–12 级须填论文和网址）</summary><label>论文名称<input name="paper"></label><label>网址<input name="url"></label><label>结论依据<textarea name="basis"></textarea></label></details>
+<div id="preview" hidden></div><div class="row buttons"><button type="button" id="roll">预览与试算</button><button class="primary" id="save">保存修改</button></div></form></template>
+<script src="katex.js"></script><script src="admin.js"></script></html>

@@ -1,0 +1,4457 @@
+{
+  "questions": [
+    {
+      "id": "Q02",
+      "level": 1,
+      "text": "填入空格中的数。",
+      "latex": "\\square-6=11",
+      "answer": "17",
+      "voice": "什么数减六等于十一？",
+      "en": "Find the missing number.",
+      "enVoice": "What number minus six is eleven?",
+      "topic": "Q02",
+      "tags": [
+        "算术与应用"
+      ]
+    },
+    {
+      "id": "Q03",
+      "level": 1,
+      "text": "一盒彩笔有 6 支，4 盒共有多少支？",
+      "latex": "",
+      "answer": "24",
+      "voice": "一盒彩笔有六支，四盒共有多少支？",
+      "en": "Four boxes contain six pencils each. How many pencils are there?",
+      "enVoice": "Four boxes hold six pencils each. How many pencils in total?",
+      "topic": "Q03",
+      "tags": [
+        "算术与应用"
+      ]
+    },
+    {
+      "id": "Q06",
+      "level": 1,
+      "text": "先算括号。",
+      "latex": "3\\times(2+5)",
+      "answer": "21",
+      "voice": "三乘以二加五的和。",
+      "en": "Evaluate the parentheses first.",
+      "enVoice": "Three times the sum of two and five.",
+      "topic": "Q06",
+      "tags": [
+        "算术与应用"
+      ]
+    },
+    {
+      "id": "Q08",
+      "level": 2,
+      "text": "可以用分数或小数作答。",
+      "latex": "\\frac15+\\frac25",
+      "answer": "3/5",
+      "voice": "五分之一加五分之二。",
+      "en": "Give a fraction or decimal.",
+      "enVoice": "One fifth plus two fifths.",
+      "topic": "Q08",
+      "tags": [
+        "基础数学"
+      ]
+    },
+    {
+      "id": "Q10",
+      "level": 2,
+      "text": "一件 80 元的外套打七五折，现价多少元？",
+      "latex": "",
+      "answer": "60",
+      "voice": "八十元的外套打七五折，现价多少元？",
+      "en": "A coat costs 80 yuan before a 25% discount. Find the sale price.",
+      "enVoice": "A coat costs eighty yuan before a twenty five percent discount. Find its sale price.",
+      "topic": "Q10",
+      "tags": [
+        "基础数学"
+      ]
+    },
+    {
+      "id": "Q11",
+      "level": 2,
+      "text": "求算术平方根。",
+      "latex": "\\sqrt{144}",
+      "answer": "12",
+      "voice": "一百四十四的算术平方根。",
+      "en": "Find the principal square root.",
+      "enVoice": "Find the principal square root of one hundred forty four.",
+      "topic": "Q11",
+      "tags": [
+        "基础数学"
+      ]
+    },
+    {
+      "id": "Q13",
+      "level": 2,
+      "text": "求值。",
+      "latex": "2^5-3^2",
+      "answer": "23",
+      "voice": "二的五次方减去三的平方。",
+      "en": "Evaluate.",
+      "enVoice": "Two to the fifth power minus three squared.",
+      "topic": "Q13",
+      "tags": [
+        "代数"
+      ]
+    },
+    {
+      "id": "Q14",
+      "level": 2,
+      "text": "半径为 2，求圆周长。请保留 π。",
+      "latex": "C=2\\pi r",
+      "answer": "4*pi",
+      "voice": "半径为二，求圆周长，保留派。",
+      "en": "Find the circumference for radius two. Keep pi.",
+      "enVoice": "Find the circumference for radius two. Keep pi.",
+      "topic": "Q14",
+      "tags": [
+        "几何"
+      ]
+    },
+    {
+      "id": "Q16",
+      "level": 3,
+      "text": "求函数值。",
+      "latex": "f(x)=x^2-2x,\\quad f(-3)=\\,?",
+      "answer": "15",
+      "voice": "函数为自变量的平方减两倍自变量。求负三处的函数值。",
+      "en": "Evaluate the function.",
+      "enVoice": "For f of x equal to x squared minus two x, find f of negative three.",
+      "topic": "Q16",
+      "tags": [
+        "代数"
+      ]
+    },
+    {
+      "id": "Q18",
+      "level": 3,
+      "text": "求值。",
+      "latex": "\\log_2 32+\\sqrt[3]{27}",
+      "answer": "8",
+      "voice": "以二为底三十二的对数加二十七的立方根。",
+      "en": "Evaluate.",
+      "enVoice": "Log base two of thirty two plus the cube root of twenty seven.",
+      "topic": "Q18",
+      "tags": [
+        "代数"
+      ]
+    },
+    {
+      "id": "Q19",
+      "level": 3,
+      "text": "用弧度作答。",
+      "latex": "180^\\circ=\\,?\\;\\mathrm{rad}",
+      "answer": "pi",
+      "voice": "一百八十度是多少弧度？",
+      "en": "Express in radians.",
+      "enVoice": "Express one hundred eighty degrees in radians.",
+      "topic": "Q19",
+      "tags": [
+        "基础数学"
+      ]
+    },
+    {
+      "id": "Q20",
+      "level": 3,
+      "text": "公平硬币抛三次，恰好两次正面的概率是多少？",
+      "latex": "P(X=2)",
+      "answer": "3/8",
+      "voice": "公平硬币抛三次，恰好两次正面的概率是多少？",
+      "en": "Three fair coin tosses. Find the probability of exactly two heads.",
+      "enVoice": "Three tosses of a fair coin. Find the probability of exactly two heads.",
+      "topic": "Q20",
+      "tags": [
+        "概率统计"
+      ]
+    },
+    {
+      "id": "Q21",
+      "level": 3,
+      "text": "求值。",
+      "latex": "\\sin\\frac{\\pi}{6}+\\cos\\frac{\\pi}{3}",
+      "answer": "1",
+      "voice": "六分之派的正弦加三分之派的余弦。",
+      "en": "Evaluate.",
+      "enVoice": "Sine pi over six plus cosine pi over three.",
+      "topic": "Q21",
+      "tags": [
+        "代数"
+      ]
+    },
+    {
+      "id": "Q23",
+      "level": 4,
+      "text": "计算行列式。",
+      "latex": "\\begin{vmatrix}2&1&0\\\\0&3&1\\\\1&0&4\\end{vmatrix}",
+      "answer": "25",
+      "voice": "求三阶行列式。第一行二一零，第二行零三一，第三行一零四。",
+      "en": "Find the determinant.",
+      "enVoice": "Find the determinant with rows two one zero, zero three one, and one zero four.",
+      "topic": "Q23",
+      "tags": [
+        "线性代数"
+      ]
+    },
+    {
+      "id": "Q26",
+      "level": 4,
+      "text": "求导数在指定点的值。",
+      "latex": "f(x)=x^2 e^x,\\qquad f^{\\prime}(1)=\\,?",
+      "answer": "3*e",
+      "voice": "函数为艾克斯平方乘以自然常数的艾克斯次方，求在一处的导数。",
+      "en": "Evaluate the derivative at one.",
+      "enVoice": "Find the derivative of x squared times e to the x, at one.",
+      "topic": "Q26",
+      "tags": [
+        "微积分"
+      ]
+    },
+    {
+      "id": "Q27",
+      "level": 4,
+      "text": "求定积分，保留 π。",
+      "latex": "\\int_0^1\\sqrt{1-x^2}\\,dx",
+      "answer": "pi/4",
+      "voice": "根号下一减艾克斯平方，从零到一的定积分，保留派。",
+      "en": "Integrate exactly in terms of pi.",
+      "enVoice": "Integrate the square root of one minus x squared, from zero to one.",
+      "topic": "Q27",
+      "tags": [
+        "微积分"
+      ]
+    },
+    {
+      "id": "Q28",
+      "level": 4,
+      "text": "求和。",
+      "latex": "\\sum_{k=1}^{10}k^2",
+      "answer": "385",
+      "voice": "从一到十，求各整数的平方和。",
+      "en": "Find the sum.",
+      "enVoice": "Sum the first ten positive integer squares.",
+      "topic": "Q28",
+      "tags": [
+        "级数与数列"
+      ]
+    },
+    {
+      "id": "G01",
+      "level": 5,
+      "text": "求极限。",
+      "latex": "\\lim_{x\\to0}\\frac{\\ln(1+x)-x+x^2/2}{x^3}",
+      "answer": "1/3",
+      "voice": "求自然对数一加艾克斯，减艾克斯再加二分之艾克斯平方，除以艾克斯立方，在零处的极限。",
+      "hint": "对数在零点展开至三阶，最低未抵消项为 x³/3。",
+      "en": "Find the limit.",
+      "enVoice": "As x tends to zero, find the limit of natural log of one plus x, minus x, plus half x squared, all over x cubed.",
+      "topic": "G01",
+      "tags": [
+        "微积分"
+      ]
+    },
+    {
+      "id": "G02",
+      "level": 5,
+      "text": "求二重积分。",
+      "latex": "\\int_0^1\\int_x^1 e^{y^2}\\,dy\\,dx",
+      "answer": "(e-1)/2",
+      "voice": "外层从零到一，内层从艾克斯到一，对自然常数的歪平方次幂先积歪，再积艾克斯。",
+      "hint": "交换积分次序后先对 x 积分，得到从 0 到 1 的 y exp(y²) 的积分。",
+      "en": "Evaluate the double integral.",
+      "enVoice": "Integrate exponential of y squared over y from x to one, then x from zero to one.",
+      "topic": "G02",
+      "tags": [
+        "微积分"
+      ]
+    },
+    {
+      "id": "G03",
+      "level": 5,
+      "text": "满足初值条件的解在 1 处取何值？",
+      "latex": "y''-2y'+y=0,\\quad y(0)=1,\\ y'(0)=3",
+      "answer": "3*e",
+      "voice": "二阶导减两倍一阶导加原函数为零，初值一，初始导数三。求在一处的函数值。",
+      "hint": "特征根 1 为二重根。代入初值得 y=(1+2x) exp(x)。",
+      "en": "Solve the initial value problem and find y at one.",
+      "enVoice": "Y double prime minus twice y prime plus y is zero. At zero y is one and y prime is three. Find y at one.",
+      "topic": "G03",
+      "tags": [
+        "高等数学"
+      ]
+    },
+    {
+      "id": "G04",
+      "level": 5,
+      "text": "独立标准正态变量 X、Y 满足下式的概率是多少？",
+      "latex": "X^2+Y^2\\le 4",
+      "answer": "1-exp(-2)",
+      "voice": "两个相互独立的标准正态变量，其平方和不超过四的概率。",
+      "hint": "平方和为自由度 2 的卡方变量，分布函数为 1−exp(−t/2)。",
+      "en": "X and Y are independent standard normals. Find this probability.",
+      "enVoice": "For independent standard normal variables X and Y, what is the probability that the sum of their squares, X squared plus Y squared, is at most four?",
+      "topic": "G04",
+      "tags": [
+        "概率统计"
+      ]
+    },
+    {
+      "id": "G05",
+      "level": 5,
+      "text": "A 为三阶实矩阵，求 det(A + A⁻¹)。",
+      "latex": "A^2-3A+2I=0,\\quad \\mathrm{tr}(A)=5",
+      "answer": "25/2",
+      "voice": "三阶实矩阵的平方减三倍原矩阵加两倍单位矩阵为零，迹为五。求原矩阵加它的逆的行列式。",
+      "hint": "特征值为 1、2、2。A+A⁻¹ 的特征值为 2、5/2、5/2。",
+      "en": "A is a real three by three matrix. Find det(A + A⁻¹).",
+      "enVoice": "A is a real three by three matrix of trace five satisfying A squared minus three A plus twice the identity equals zero. Find the determinant of A plus A inverse.",
+      "topic": "G05",
+      "tags": [
+        "线性代数"
+      ]
+    },
+    {
+      "id": "G06",
+      "level": 5,
+      "text": "求幂级数的和。",
+      "latex": "\\sum_{n=1}^\\infty \\frac{n(n+1)}{3^n}",
+      "answer": "9/4",
+      "voice": "求恩从一到无穷，恩乘恩加一，除以三的恩次方之和。",
+      "hint": "对几何级数逐项求导，得到 2x/(1−x)³，代入 x=1/3。",
+      "en": "Sum the power series.",
+      "enVoice": "Sum n times n plus one divided by three to the n, from one to infinity.",
+      "topic": "G06",
+      "tags": [
+        "级数与数列"
+      ]
+    },
+    {
+      "id": "G07",
+      "level": 6,
+      "text": "求含参积分。",
+      "latex": "\\int_0^1\\frac{x^2-x^5}{\\ln x}\\,dx",
+      "answer": "-ln(2)",
+      "voice": "零到一积分，艾克斯平方减五次方，除以艾克斯的自然对数。",
+      "hint": "被积函数等于从 5 到 2 对 x^t 积分。交换次序后得 ln(3/6)。",
+      "en": "Evaluate the integral.",
+      "enVoice": "Integrate x squared minus x to the fifth, all over natural log x, from zero to one.",
+      "topic": "G07",
+      "tags": [
+        "微积分"
+      ]
+    },
+    {
+      "id": "G08",
+      "level": 6,
+      "text": "求反常积分。",
+      "latex": "\\int_0^\\infty\\frac{x^2}{1+x^4}\\,dx",
+      "answer": "pi*sqrt(2)/4",
+      "voice": "求零到正无穷，艾克斯平方除以一加艾克斯四次方的积分。",
+      "hint": "令 t=x⁴，得 B(3/4,1/4)/4，用反射公式化简。",
+      "en": "Evaluate the improper integral.",
+      "enVoice": "Integrate x squared over one plus x to the fourth, from zero to infinity.",
+      "topic": "G08",
+      "tags": [
+        "微积分"
+      ]
+    },
+    {
+      "id": "G09",
+      "level": 6,
+      "text": "求级数的和。",
+      "latex": "\\sum_{n=1}^{\\infty}\\frac{1}{n^2(n+1)^2}",
+      "answer": "pi^2/3-3",
+      "voice": "从一到无穷，恩平方乘恩加一的平方的倒数之和。",
+      "hint": "拆成 1/n² + 1/(n+1)² − 2/[n(n+1)]，再用巴塞尔和。",
+      "en": "Sum the series.",
+      "enVoice": "Sum one over n squared times the square of n plus one, for positive integers n.",
+      "topic": "G09",
+      "tags": [
+        "级数与数列"
+      ]
+    },
+    {
+      "id": "G10",
+      "level": 6,
+      "text": "求积分。",
+      "latex": "\\int_0^1 \\frac{\\arctan x}{1+x^2}\\,dx+\\int_0^1\\frac{\\ln x}{1-x}\\,dx",
+      "answer": "-13*pi^2/96",
+      "voice": "反正切除以一加平方的积分，加上自然对数除以一减自变量的积分，两个区间均为零到一。",
+      "hint": "第一项为 π²/32，第二项用几何级数展开得 −π²/6。",
+      "en": "Evaluate the sum of integrals.",
+      "enVoice": "Add the integrals from zero to one of arctangent x over one plus x squared, and natural log x over one minus x.",
+      "topic": "G10",
+      "tags": [
+        "微积分"
+      ]
+    },
+    {
+      "id": "G11",
+      "level": 6,
+      "text": "求极限。",
+      "latex": "\\lim_{n\\to\\infty} n\\left(\\sum_{k=1}^n\\frac1{n+k}-\\ln 2\\right)",
+      "answer": "-1/4",
+      "voice": "恩乘以从恩加一到二恩的倒数和减二的自然对数，求极限。",
+      "hint": "使用 Hₙ=ln n+γ+1/(2n)+O(n⁻²)，代入 H₂ₙ−Hₙ。",
+      "en": "Find the limit.",
+      "enVoice": "As n tends to infinity, find the limit of n times the difference between the sum of one over n plus k for k from one to n, and natural log two.",
+      "topic": "G11",
+      "tags": [
+        "微积分",
+        "级数与数列"
+      ]
+    },
+    {
+      "id": "G12",
+      "level": 6,
+      "text": "求下列四阶行列式。",
+      "latex": "\\det\\!\\left(\\frac1{i+j-1}\\right)_{i,j=1}^{4}",
+      "answer": "1/6048000",
+      "voice": "求四阶希尔伯特矩阵行列式，元素为行号加列号减一的倒数。",
+      "hint": "用柯西行列式公式，分子为 (1!2!3!)²，分母是所有 i+j−1 的乘积。",
+      "en": "Evaluate the determinant.",
+      "enVoice": "Find the determinant of the order four Hilbert matrix with entries one over i plus j minus one.",
+      "topic": "G12",
+      "tags": [
+        "线性代数"
+      ]
+    },
+    {
+      "id": "G13",
+      "level": 7,
+      "text": "求围道积分除以 2πi 后的值。曲线逆时针。",
+      "latex": "\\frac1{2\\pi i}\\oint_{|z|=2}\\frac{e^z}{z^2(z-1)}\\,dz",
+      "answer": "e-2",
+      "voice": "逆时针沿半径为二的圆，积分指数函数除以自变量平方与自变量减一的积。再除以二派艾。",
+      "hint": "z=0 处二阶极点的留数为 −2，z=1 处为 e。",
+      "en": "Evaluate the normalized contour integral counterclockwise.",
+      "enVoice": "Integrate e to the z over z squared times z minus one counterclockwise around the circle of radius two centered at zero, then divide by two pi i.",
+      "topic": "G13",
+      "tags": [
+        "微积分",
+        "复分析"
+      ]
+    },
+    {
+      "id": "G14",
+      "level": 7,
+      "text": "求反常积分。",
+      "latex": "\\int_0^\\infty \\frac{\\ln^2 x}{1+x^2}\\,dx",
+      "answer": "pi^3/8",
+      "voice": "零到无穷，自然对数的平方除以一加自变量平方的积分。",
+      "hint": "对 π/[2sin(πs/2)] 在 s=1 处求二阶导。",
+      "en": "Evaluate the improper integral.",
+      "enVoice": "Integrate the square of natural log x over one plus x squared from zero to infinity.",
+      "topic": "G14",
+      "tags": [
+        "微积分"
+      ]
+    },
+    {
+      "id": "G15",
+      "level": 7,
+      "text": "求下列实对称矩阵的指数矩阵的迹。",
+      "latex": "A=\\begin{pmatrix}0&1&0\\\\1&0&1\\\\0&1&0\\end{pmatrix},\\quad\\mathrm{tr}(e^A)",
+      "answer": "1+exp(sqrt(2))+exp(-sqrt(2))",
+      "voice": "三阶对称矩阵，上下两条次对角线为一，其余为零。求矩阵指数的迹。",
+      "hint": "特征值为 0 和正负 √2，指数矩阵的特征值是其指数。",
+      "en": "Find the trace of the matrix exponential.",
+      "enVoice": "Find the trace of the matrix exponential for the matrix with rows zero one zero, one zero one, and zero one zero.",
+      "topic": "G15",
+      "tags": [
+        "线性代数"
+      ]
+    },
+    {
+      "id": "G16",
+      "level": 7,
+      "text": "求极限。",
+      "latex": "\\lim_{n\\to\\infty}n^2\\left(\\frac{\\Gamma(n+1/2)}{\\sqrt n\\ \\Gamma(n)}-1+\\frac1{8n}\\right)",
+      "answer": "1/128",
+      "voice": "伽马函数在恩加二分之一和恩处的比值除以根号恩，减一，加八恩分之一，再乘恩平方求极限。",
+      "hint": "由 Stirling 展开，对数比值扣去 (ln n)/2 后为 −1/(8n)+O(n⁻³)。再取指数。",
+      "en": "Find the limit.",
+      "enVoice": "Take the limit of n squared times the following quantity. Gamma of n plus one half divided by root n times Gamma n, minus one, plus one over eight n.",
+      "topic": "G16",
+      "tags": [
+        "微积分"
+      ]
+    },
+    {
+      "id": "G17",
+      "level": 7,
+      "text": "求级数的和。",
+      "latex": "\\sum_{n=1}^\\infty\\frac{(-1)^{n-1}}{n^4}",
+      "answer": "7*pi^4/720",
+      "voice": "求正负交错的四次方倒数和，首项为一。",
+      "hint": "分离偶数项，得到 (1−2⁻³)ζ(4)，其中 ζ(4)=π⁴/90。",
+      "en": "Sum the series.",
+      "enVoice": "Sum the alternating reciprocal fourth powers starting with positive one.",
+      "topic": "G17",
+      "tags": [
+        "级数与数列"
+      ]
+    },
+    {
+      "id": "G19",
+      "level": 8,
+      "text": "求 L²[0,1] 上积分算子的希尔伯特–施密特范数平方。",
+      "latex": "(Tf)(x)=\\int_0^1(\\min(x,y)-xy)f(y)\\,dy",
+      "answer": "1/90",
+      "voice": "布朗桥协方差核在零一平方上的积分算子，求其希尔伯特施密特范数的平方。",
+      "hint": "将核平方在单位方形上积分，按对角线对称化为 2∫₀¹(1−y)² y³/3 dy。",
+      "en": "Find the squared Hilbert–Schmidt norm on L²[0,1].",
+      "enVoice": "For the kernel minimum of x and y minus x y on the unit interval, find the squared Hilbert Schmidt norm.",
+      "topic": "kernelHS",
+      "tags": [
+        "微积分",
+        "泛函分析"
+      ]
+    },
+    {
+      "id": "G21",
+      "level": 8,
+      "text": "求第一非零特征值，采用齐次 Neumann 边界条件。",
+      "latex": "-\\Delta u=\\lambda u,\\quad \\Omega=(0,2)\\times(0,3)",
+      "answer": "pi^2/9",
+      "voice": "长二宽三矩形上的负拉普拉斯算子，齐次诺伊曼边界，求首个非零特征值。",
+      "hint": "分离变量得 π²(m²/4+n²/9)，m,n 为非负整数，取 (0,1)。",
+      "en": "Find the first positive eigenvalue under homogeneous Neumann boundary conditions.",
+      "enVoice": "Find the first positive Neumann eigenvalue of the negative Laplacian in a two by three rectangle.",
+      "topic": "G21",
+      "tags": [
+        "线性代数"
+      ]
+    },
+    {
+      "id": "G23",
+      "level": 8,
+      "text": "求傅里叶积分的实数值。",
+      "latex": "\\int_{-\\infty}^{\\infty}\\frac{\\cos(2x)}{(1+x^2)^2}\\,dx",
+      "answer": "3*pi/(2*e^2)",
+      "voice": "在实轴上积分，二倍自变量的余弦除以一加自变量平方的平方。",
+      "hint": "对 π exp(−2a)/a 关于 a 求导，乘 −1/(2a) 并取 a=1。",
+      "en": "Compute the Fourier integral.",
+      "enVoice": "Integrate cosine of two x over the square of one plus x squared, along the real line.",
+      "topic": "G23",
+      "tags": [
+        "微积分"
+      ]
+    },
+    {
+      "id": "G24",
+      "level": 8,
+      "text": "求连续函数空间中该算子的谱半径。",
+      "latex": "(Tf)(x)=\\int_0^1(x+y)f(y)\\,dy,\\quad 0\\le x\\le1",
+      "answer": "(3+2*sqrt(3))/6",
+      "voice": "零一连续函数空间上，核为横坐标加纵坐标的积分算子，求谱半径。",
+      "hint": "像在 span{1,x} 中，矩阵两行为 (1/2,1/3) 和 (1,1/2)，取最大特征值模。",
+      "en": "Find the spectral radius on continuous functions.",
+      "enVoice": "Find the spectral radius on continuous functions of the integral operator on the unit interval with kernel x plus y.",
+      "topic": "G24",
+      "tags": [
+        "代数",
+        "微积分",
+        "泛函分析"
+      ]
+    },
+    {
+      "id": "G25",
+      "level": 9,
+      "text": "求下列 Fredholm 行列式。",
+      "latex": "\\begin{gathered}(Tf)(x)=\\int_0^1\\min(x,y)f(y)\\,dy\\\\ \\det(I+T),\\quad T:L^2[0,1]\\to L^2[0,1]\\end{gathered}",
+      "answer": "(e+1/e)/2",
+      "voice": "零一平方上以两坐标最小值为核的积分算子，求恒等算子加它的弗雷德霍姆行列式。",
+      "hint": "特征值为 1/[π²(n−1/2)²]，n 从 1 起。特征值乘积对应 cosh(1)。",
+      "en": "Find the Fredholm determinant.",
+      "enVoice": "For the kernel minimum of x and y on the unit interval, find the Fredholm determinant of identity plus T.",
+      "topic": "G25",
+      "tags": [
+        "线性代数",
+        "微积分",
+        "泛函分析"
+      ]
+    },
+    {
+      "id": "G26",
+      "level": 9,
+      "text": "求下列带权级数。",
+      "latex": "\\sum_{n=1}^\\infty\\frac{1}{(n^2+1)^2}",
+      "answer": "pi*(e^(2*pi)+1)/(4*(e^(2*pi)-1))+pi^2*e^(2*pi)/(e^(2*pi)-1)^2-1/2",
+      "voice": "从一到无穷，求恩平方加一的平方的倒数和。",
+      "hint": "对 Σ1/(n²+a²)=(πa coth(πa)−1)/(2a²) 求导，乘 −1/(2a) 并取 a=1。",
+      "en": "Sum the series.",
+      "enVoice": "Sum one divided by the square of n squared plus one for all positive integers n.",
+      "topic": "G26",
+      "tags": [
+        "级数与数列"
+      ]
+    },
+    {
+      "id": "G27",
+      "level": 9,
+      "text": "标准布朗运动 B 从 0 出发。求该随机泛函的期望。",
+      "latex": "E\\!\\left[\\exp\\!\\left(-\\tfrac12\\int_0^1 B_t^2\\,dt\\right)\\right]",
+      "answer": "sqrt(2/(e+1/e))",
+      "voice": "求标准布朗运动的平方从零到一积分，乘负二分之一再取指数的期望。",
+      "hint": "由 Feynman–Kac 方程，试探解取 a(t)exp(−b(t)x²/2)，得到 b=tanh t 与 a=(cosh t)⁻¹ᐟ²。",
+      "en": "B is standard Brownian motion starting at zero. Evaluate the expectation.",
+      "enVoice": "Find the expected exponential of minus one half the integral from zero to one of standard Brownian motion squared.",
+      "topic": "G27",
+      "tags": [
+        "概率统计",
+        "微积分",
+        "泛函分析",
+        "随机过程"
+      ]
+    },
+    {
+      "id": "G28",
+      "level": 9,
+      "text": "求下列椭圆型算子的谱 ζ 函数在 2 处的值。",
+      "latex": "\\begin{gathered}A=-d^2/dx^2,\\quad 0<x<1\\\\u(0)=0,\\quad u^\\prime(1)+u(1)=0\\\\ \\zeta_A(2)=\\sum_n\\lambda_n^{-2}\\end{gathered}",
+      "answer": "11/180",
+      "voice": "负二阶导数算子，左端函数值零，右端导数加函数值为零，求特征值平方倒数和。",
+      "hint": "格林核为 min(x,y)(2−max(x,y))/2。平方积分为 ∫₀¹ y³(2−y)²/6 dy。",
+      "en": "Find the spectral zeta function at two.",
+      "enVoice": "Find the sum of reciprocal squared eigenvalues of the negative second derivative on the unit interval. The value at zero vanishes, and at one the derivative plus the value vanishes.",
+      "topic": "G28",
+      "tags": [
+        "几何",
+        "代数",
+        "级数与数列",
+        "泛函分析"
+      ]
+    },
+    {
+      "id": "G29",
+      "level": 9,
+      "text": "求正向单位圆内各奇点留数之和。",
+      "latex": "f(z)=\\frac{\\exp(1/z)}{(1-2z)^2(2-z)}",
+      "answer": "exp(1/2)/9",
+      "voice": "指数函数的指数为自变量倒数，分母为一减二倍自变量的平方乘二减自变量，求单位圆内留数之和。",
+      "hint": "无穷远处留数为零。唯一有限外部极点 z=2 的留数为 −exp(1/2)/9，故内部之和取相反数。",
+      "en": "Sum all residues inside the unit circle.",
+      "enVoice": "Sum the residues inside the unit circle of exponential of one over z, divided by the product of one minus two z squared as a group, and two minus z.",
+      "topic": "G29",
+      "tags": [
+        "几何",
+        "复分析"
+      ]
+    },
+    {
+      "id": "G30",
+      "level": 9,
+      "text": "给定 Hilbert 空间上的算子，求其算子范数的平方。",
+      "latex": "\\begin{gathered}Tf(x)=\\int_0^1 (1+xy)f(y)\\,dy\\\\ T:L^2[0,1]\\to L^2[0,1]\\end{gathered}",
+      "answer": "(29+8*sqrt(13))/36",
+      "voice": "零一平方上核为一加两坐标乘积的积分算子，求算子范数平方。",
+      "hint": "算子自伴且正，限制在 span{1,x} 上的矩阵为 [[1,1/2],[1/2,1/3]]，取最大特征值的平方。",
+      "en": "Find the squared operator norm.",
+      "enVoice": "For the integral operator on the unit interval with kernel one plus x y, find the squared operator norm on L two.",
+      "topic": "G30",
+      "tags": [
+        "微积分",
+        "泛函分析"
+      ]
+    },
+    {
+      "id": "R1",
+      "level": 11,
+      "text": "四维欧氏空间中，内部互不相交的单位球同时与同一个中心单位球外切，最多能有多少个外围球？",
+      "en": "In Euclidean four-space, how many unit balls with disjoint interiors can simultaneously touch one central unit ball externally?",
+      "answer": "24",
+      "latex": "",
+      "voice": "四维欧氏空间中，内部互不相交的单位球同时与同一个中心单位球外切，最多能有多少个外围球？",
+      "enVoice": "In Euclidean four-space, how many unit balls with disjoint interiors can simultaneously touch one central unit ball externally?",
+      "source": {
+        "paper": "O. R. Musin, The kissing number in four dimensions (2008), pp. 1–32, main result k(4).",
+        "url": "https://annals.math.princeton.edu/2008/168-1/p01",
+        "basis": "四维接吻数定理。只计算外围球。"
+      },
+      "topic": "R1",
+      "tags": [
+        "几何",
+        "论文题"
+      ]
+    },
+    {
+      "id": "R2",
+      "level": 11,
+      "text": "求最小整数 N，使完全图 K_N 的任意红蓝边染色必有红色四阶完全子图或蓝色五阶完全子图。",
+      "en": "Find the smallest N for which every red-blue edge coloring of K_N contains a red K₄ or a blue K₅.",
+      "answer": "25",
+      "latex": "",
+      "voice": "求最小整数 N，使完全图 K_N 的任意红蓝边染色必有红色四阶完全子图或蓝色五阶完全子图。",
+      "enVoice": "Find the smallest N for which every red-blue edge coloring of K_N contains a red K₄ or a blue K₅.",
+      "source": {
+        "paper": "B. D. McKay & S. P. Radziszowski, R(4,5) = 25 (1995), J. Graph Theory 19, pp. 309–322, main result.",
+        "url": "https://doi.org/10.1002/jgt.3190190304",
+        "basis": "题设对应二色 Ramsey 数 R(4,5)。"
+      },
+      "topic": "R2",
+      "tags": [
+        "数论",
+        "最优化",
+        "图论",
+        "论文题"
+      ]
+    },
+    {
+      "id": "R3",
+      "level": 11,
+      "text": "在三维欧氏空间所有光滑浸入环面上，求平均曲率平方的面积分的最小值。平均曲率取两主曲率的算术平均。",
+      "en": "For all smooth immersed tori in Euclidean three-space, minimize the integral of squared mean curvature over area. Use the arithmetic mean of the principal curvatures.",
+      "answer": "2*pi^2",
+      "latex": "",
+      "voice": "在三维欧氏空间所有光滑浸入环面上，求平均曲率平方的面积分的最小值。平均曲率取两主曲率的算术平均。",
+      "enVoice": "For all smooth immersed tori in Euclidean three-space, minimize the integral of squared mean curvature over area. Use the arithmetic mean of the principal curvatures.",
+      "source": {
+        "paper": "F. C. Marques & A. Neves, Min-Max theory and the Willmore conjecture (2014), pp. 683–782, Willmore theorem.",
+        "url": "https://annals.math.princeton.edu/2014/179-2/p06",
+        "basis": "Willmore 下界由 Clifford 环面的立体投影取到。"
+      },
+      "topic": "R3",
+      "tags": [
+        "几何",
+        "概率统计",
+        "最优化",
+        "微积分",
+        "论文题"
+      ]
+    },
+    {
+      "id": "R4",
+      "level": 12,
+      "text": "八维欧氏空间中，允许非周期排列。全等球堆积的最优体积密度是多少？",
+      "en": "What is the optimal packing density of congruent balls in Euclidean dimension eight, allowing nonperiodic packings?",
+      "answer": "pi^4/384",
+      "latex": "",
+      "voice": "八维欧氏空间中，允许非周期排列。全等球堆积的最优体积密度是多少？",
+      "enVoice": "What is the optimal packing density of congruent balls in Euclidean dimension eight, allowing nonperiodic packings?",
+      "source": {
+        "paper": "M. S. Viazovska, The sphere packing problem in dimension 8 (2017), pp. 991–1015, introduction and optimality theorem.",
+        "url": "https://doi.org/10.4007/annals.2017.185.3.7",
+        "basis": "E8 最优。标准归一化下基本体积为 1，球半径为 1/√2。"
+      },
+      "topic": "R4",
+      "tags": [
+        "几何",
+        "组合",
+        "最优化",
+        "论文题"
+      ]
+    },
+    {
+      "id": "R5",
+      "level": 12,
+      "text": "在二十四维欧氏空间中，任意全等球堆积的体积密度的上确界是多少？不要求球心构成格。",
+      "en": "What is the supremum of packing density for congruent balls in Euclidean dimension 24 without a lattice constraint?",
+      "answer": "pi^12/479001600",
+      "latex": "",
+      "voice": "在二十四维欧氏空间中，任意全等球堆积的体积密度的上确界是多少？不要求球心构成格。",
+      "enVoice": "What is the supremum of packing density for congruent balls in Euclidean dimension 24 without a lattice constraint?",
+      "source": {
+        "paper": "H. Cohn, A. Kumar, S. D. Miller, D. Radchenko & M. Viazovska, The sphere packing problem in dimension 24 (2017), pp. 1017–1033, Theorem 1.1.",
+        "url": "https://doi.org/10.4007/annals.2017.185.3.8",
+        "basis": "Leech 格最优。取基本体积 1，单位球体积为 π¹²/12!。"
+      },
+      "topic": "R4",
+      "tags": [
+        "几何",
+        "最优化",
+        "论文题"
+      ]
+    },
+    {
+      "id": "R6",
+      "level": 12,
+      "text": "n 阶简单图至少有 5n²/16 条边。设其三角形数的最小值为 m(n)，求 n 趋于无穷时 m(n)/n³ 的极限。",
+      "en": "Among simple n-vertex graphs with at least 5n²/16 edges, let m(n) be the minimum number of triangles. Find the limit of m(n)/n³.",
+      "answer": "25/864",
+      "latex": "",
+      "voice": "n 阶简单图至少有 5n²/16 条边。设其三角形数的最小值为 m(n)，求 n 趋于无穷时 m(n)/n³ 的极限。",
+      "enVoice": "Among simple n-vertex graphs with at least 5n²/16 edges, let m(n) be the minimum number of triangles. Find the limit of m(n)/n³.",
+      "source": {
+        "paper": "C. Reiher, The clique density theorem (2016), pp. 683–707, clique density formula, r=3.",
+        "url": "https://doi.org/10.4007/annals.2016.184.3.1",
+        "basis": "取 s=2、α=1/4，极值三部比例为 5/12、5/12、1/6。相乘得 25/864。"
+      },
+      "topic": "R6",
+      "tags": [
+        "几何",
+        "最优化",
+        "微积分",
+        "图论",
+        "论文题"
+      ]
+    },
+    {
+      "id": "R7",
+      "level": 12,
+      "text": "n 阶简单图至少有 9n²/25 条边。设其无标号四阶完全子图数的最小值为 m(n)，求 m(n)/n⁴ 的极限。",
+      "en": "For simple graphs on n vertices with at least 9n²/25 edges, let m(n) be the minimum count of unordered four-cliques. Find the limit of m(n)/n⁴.",
+      "answer": "27/10000",
+      "latex": "",
+      "voice": "n 阶简单图至少有 9n²/25 条边。设其无标号四阶完全子图数的最小值为 m(n)，求 m(n)/n⁴ 的极限。",
+      "enVoice": "For simple graphs on n vertices with at least 9n²/25 edges, let m(n) be the minimum count of unordered four-cliques. Find the limit of m(n)/n⁴.",
+      "source": {
+        "paper": "C. Reiher, The clique density theorem (2016), pp. 683–707, clique density formula, r=4.",
+        "url": "https://doi.org/10.4007/annals.2016.184.3.1",
+        "basis": "取 s=3、α=1/5，极值四部比例为 3/10、3/10、3/10、1/10。相乘得 27/10000。"
+      },
+      "topic": "R6",
+      "tags": [
+        "最优化",
+        "微积分",
+        "图论",
+        "论文题"
+      ]
+    },
+    {
+      "id": "T1_0",
+      "level": 1,
+      "topic": "T1_0",
+      "text": "计算 4 乘 2 再加 2。",
+      "en": "Multiply 4 by 2, then add 2.",
+      "latex": "",
+      "voice": "计算 4 乘 2 再加 2。",
+      "enVoice": "Multiply 4 by 2, then add 2.",
+      "answer": "10",
+      "generator": {
+        "spec": "a=4..18;b=2..8;c=2..7",
+        "text": "计算 @{a} 乘 @{b} 再加 @{c}。",
+        "en": "Multiply @{a} by @{b}, then add @{c}.",
+        "latex": "",
+        "answer": "a*b+c"
+      },
+      "tags": [
+        "算术与应用",
+        "参数题"
+      ]
+    },
+    {
+      "id": "T1_1",
+      "level": 1,
+      "topic": "T1_1",
+      "text": "把 8 本书平均分给 2 人，每人几本？",
+      "en": "Share 8 books equally among 2 people. How many each?",
+      "latex": "",
+      "voice": "把 8 本书平均分给 2 人，每人几本？",
+      "enVoice": "Share 8 books equally among 2 people. How many each?",
+      "answer": "4",
+      "generator": {
+        "spec": "a=4..18;b=2..8;c=2..7",
+        "text": "把 @{a*b} 本书平均分给 @{b} 人，每人几本？",
+        "en": "Share @{a*b} books equally among @{b} people. How many each?",
+        "latex": "",
+        "answer": "a"
+      },
+      "tags": [
+        "概率统计",
+        "参数题"
+      ]
+    },
+    {
+      "id": "T1_2",
+      "level": 1,
+      "topic": "T1_2",
+      "text": "长方形长 4，宽 2，周长是多少？",
+      "en": "Find the perimeter of a rectangle with sides 4 and 2.",
+      "latex": "",
+      "voice": "长方形长 4，宽 2，周长是多少？",
+      "enVoice": "Find the perimeter of a rectangle with sides 4 and 2.",
+      "answer": "12",
+      "generator": {
+        "spec": "a=4..18;b=2..8;c=2..7",
+        "text": "长方形长 @{a}，宽 @{b}，周长是多少？",
+        "en": "Find the perimeter of a rectangle with sides @{a} and @{b}.",
+        "latex": "",
+        "answer": "2*(a+b)"
+      },
+      "tags": [
+        "几何",
+        "参数题"
+      ]
+    },
+    {
+      "id": "T1_3",
+      "level": 1,
+      "topic": "T1_3",
+      "text": "长方形长 4，宽 2，面积是多少？",
+      "en": "Find the area of a rectangle with sides 4 and 2.",
+      "latex": "",
+      "voice": "长方形长 4，宽 2，面积是多少？",
+      "enVoice": "Find the area of a rectangle with sides 4 and 2.",
+      "answer": "8",
+      "generator": {
+        "spec": "a=4..18;b=2..8;c=2..7",
+        "text": "长方形长 @{a}，宽 @{b}，面积是多少？",
+        "en": "Find the area of a rectangle with sides @{a} and @{b}.",
+        "latex": "",
+        "answer": "a*b"
+      },
+      "tags": [
+        "几何",
+        "微积分",
+        "参数题"
+      ]
+    },
+    {
+      "id": "T1_5",
+      "level": 1,
+      "topic": "T1_5",
+      "text": "求 4、6 和 8 的平均数。",
+      "en": "Find the mean of 4, 6 and 8.",
+      "latex": "",
+      "voice": "求 4、6 和 8 的平均数。",
+      "enVoice": "Find the mean of 4, 6 and 8.",
+      "answer": "6",
+      "generator": {
+        "spec": "a=4..18;b=2..8;c=2..7",
+        "text": "求 @{a}、@{(a+b)} 和 @{(a+2*b)} 的平均数。",
+        "en": "Find the mean of @{a}, @{(a+b)} and @{(a+2*b)}.",
+        "latex": "",
+        "answer": "a+b"
+      },
+      "tags": [
+        "概率统计",
+        "参数题"
+      ]
+    },
+    {
+      "id": "T1_6",
+      "level": 1,
+      "topic": "T1_6",
+      "text": "从 5 时 45 分到 6 时 2 分经过几分钟？",
+      "en": "Minutes from 5:45 to 6:02?",
+      "latex": "",
+      "voice": "从 5 时 45 分到 6 时 2 分经过几分钟？",
+      "enVoice": "Minutes from 5:45 to 6:02?",
+      "answer": "17",
+      "generator": {
+        "spec": "a=4..18;b=2..8;c=2..7",
+        "text": "从 @{(a+1)} 时 45 分到 @{(a+2)} 时 @{b} 分经过几分钟？",
+        "en": "Minutes from @{(a+1)}:45 to @{(a+2)}:0@{b}?",
+        "latex": "",
+        "answer": "15+b"
+      },
+      "tags": [
+        "算术与应用",
+        "参数题"
+      ]
+    },
+    {
+      "id": "T1_7",
+      "level": 1,
+      "topic": "T1_0",
+      "text": "每盒 2 支笔，买 4 盒，用掉 2 支，还剩几支？",
+      "en": "You buy 4 boxes of 2 pens and use 2. How many remain?",
+      "latex": "",
+      "voice": "每盒 2 支笔，买 4 盒，用掉 2 支，还剩几支？",
+      "enVoice": "You buy 4 boxes of 2 pens and use 2. How many remain?",
+      "answer": "6",
+      "generator": {
+        "spec": "a=4..18;b=2..8;c=2..7",
+        "text": "每盒 @{b} 支笔，买 @{a} 盒，用掉 @{c} 支，还剩几支？",
+        "en": "You buy @{a} boxes of @{b} pens and use @{c}. How many remain?",
+        "latex": "",
+        "answer": "a*b-c"
+      },
+      "tags": [
+        "算术与应用",
+        "参数题"
+      ]
+    },
+    {
+      "id": "T2_0",
+      "level": 2,
+      "topic": "T2_0",
+      "text": "直线经过 (0, 2) 和 (2, 10)，求斜率。",
+      "en": "Find the slope through (0, 2) and (2, 10).",
+      "latex": "",
+      "voice": "直线经过 (0, 2) 和 (2, 10)，求斜率。",
+      "enVoice": "Find the slope through (0, 2) and (2, 10).",
+      "answer": "4",
+      "generator": {
+        "spec": "a=4..18;b=2..8;c=2..7",
+        "text": "直线经过 (0, @{b}) 和 (@{c}, @{(a*c+b)})，求斜率。",
+        "en": "Find the slope through (0, @{b}) and (@{c}, @{(a*c+b)}).",
+        "latex": "",
+        "answer": "a"
+      },
+      "tags": [
+        "代数",
+        "参数题"
+      ]
+    },
+    {
+      "id": "T2_1",
+      "level": 2,
+      "topic": "T2_1",
+      "text": "直角三角形两直角边为 12 和 16，求斜边。",
+      "en": "Right triangle legs are 12 and 16. Find its hypotenuse.",
+      "latex": "",
+      "voice": "直角三角形两直角边为 12 和 16，求斜边。",
+      "enVoice": "Right triangle legs are 12 and 16. Find its hypotenuse.",
+      "answer": "20",
+      "generator": {
+        "spec": "a=4..18;b=2..8;c=2..7",
+        "text": "直角三角形两直角边为 @{3*a} 和 @{4*a}，求斜边。",
+        "en": "Right triangle legs are @{3*a} and @{4*a}. Find its hypotenuse.",
+        "latex": "",
+        "answer": "5*a"
+      },
+      "tags": [
+        "几何",
+        "参数题"
+      ]
+    },
+    {
+      "id": "T2_2",
+      "level": 2,
+      "topic": "T2_2",
+      "text": "若 x+y=6，x−y=2，求 x。",
+      "en": "If x+y=6 and x−y=2, find x.",
+      "latex": "",
+      "voice": "若 x+y=6，x−y=2，求 x。",
+      "enVoice": "If x+y=6 and x−y=2, find x.",
+      "answer": "4",
+      "generator": {
+        "spec": "a=4..18;b=2..8;c=2..7",
+        "text": "若 x+y=@{(a+b)}，x−y=@{(a-b)}，求 x。",
+        "en": "If x+y=@{(a+b)} and x−y=@{(a-b)}, find x.",
+        "latex": "",
+        "answer": "a"
+      },
+      "tags": [
+        "代数",
+        "参数题"
+      ]
+    },
+    {
+      "id": "T2_3",
+      "level": 2,
+      "topic": "T2_3",
+      "text": "袋中有 4 个红球、2 个白球。随机取一个，求取到红球的概率。",
+      "en": "Draw one ball at random from 4 red and 2 white. Probability of red?",
+      "latex": "",
+      "voice": "袋中有 4 个红球、2 个白球。随机取一个，求取到红球的概率。",
+      "enVoice": "Draw one ball at random from 4 red and 2 white. Probability of red?",
+      "answer": "2/3",
+      "generator": {
+        "spec": "a=4..18;b=2..8;c=2..7",
+        "text": "袋中有 @{a} 个红球、@{b} 个白球。随机取一个，求取到红球的概率。",
+        "en": "Draw one ball at random from @{a} red and @{b} white. Probability of red?",
+        "latex": "",
+        "answer": "a/(a+b)"
+      },
+      "tags": [
+        "几何",
+        "概率统计",
+        "参数题"
+      ]
+    },
+    {
+      "id": "T2_4",
+      "level": 2,
+      "topic": "T2_4",
+      "text": "圆的半径为 4，求圆面积除以 π 的值。",
+      "en": "Radius is 4. Divide the circle area by pi.",
+      "latex": "",
+      "voice": "圆的半径为 4，求圆面积除以 π 的值。",
+      "enVoice": "Radius is 4. Divide the circle area by pi.",
+      "answer": "16",
+      "generator": {
+        "spec": "a=4..18;b=2..8;c=2..7",
+        "text": "圆的半径为 @{a}，求圆面积除以 π 的值。",
+        "en": "Radius is @{a}. Divide the circle area by pi.",
+        "latex": "",
+        "answer": "a*a"
+      },
+      "tags": [
+        "几何",
+        "微积分",
+        "参数题"
+      ]
+    },
+    {
+      "id": "T2_5",
+      "level": 2,
+      "topic": "T2_5",
+      "text": "反比例函数经过 (4, 2)，当 x=2 时，求 y。",
+      "en": "Inverse variation passes through (4, 2). Find y at x=2.",
+      "latex": "",
+      "voice": "反比例函数经过 (4, 2)，当 x=2 时，求 y。",
+      "enVoice": "Inverse variation passes through (4, 2). Find y at x=2.",
+      "answer": "4",
+      "generator": {
+        "spec": "a=4..18;b=2..8;c=2..7",
+        "text": "反比例函数经过 (@{a}, @{b})，当 x=@{c} 时，求 y。",
+        "en": "Inverse variation passes through (@{a}, @{b}). Find y at x=@{c}.",
+        "latex": "",
+        "answer": "a*b/c"
+      },
+      "tags": [
+        "代数",
+        "参数题"
+      ]
+    },
+    {
+      "id": "T3_0",
+      "level": 3,
+      "topic": "T3_0",
+      "text": "等差数列首项为 4，公差为 2，求前 2 项和。",
+      "en": "Arithmetic progression starts at 4, step 2. Sum its first 2 terms.",
+      "latex": "",
+      "voice": "等差数列首项为 4，公差为 2，求前 2 项和。",
+      "enVoice": "Arithmetic progression starts at 4, step 2. Sum its first 2 terms.",
+      "answer": "10",
+      "generator": {
+        "spec": "a=4..18;b=2..8;c=2..7",
+        "text": "等差数列首项为 @{a}，公差为 @{b}，求前 @{c} 项和。",
+        "en": "Arithmetic progression starts at @{a}, step @{b}. Sum its first @{c} terms.",
+        "latex": "",
+        "answer": "c*(2*a+(c-1)*b)/2"
+      },
+      "tags": [
+        "级数与数列",
+        "参数题"
+      ]
+    },
+    {
+      "id": "T3_1",
+      "level": 3,
+      "topic": "T3_1",
+      "text": "求函数 x³−48x 在区间 [0, 8] 上的最小值。",
+      "en": "Minimum of x³−48x on [0, 8].",
+      "latex": "",
+      "voice": "求函数 x³−48x 在区间 [0, 8] 上的最小值。",
+      "enVoice": "Minimum of x³−48x on [0, 8].",
+      "answer": "-128",
+      "generator": {
+        "spec": "a=4..18;b=2..8;c=2..7",
+        "text": "求函数 x³−@{3*a*a}x 在区间 [0, @{2*a}] 上的最小值。",
+        "en": "Minimum of x³−@{3*a*a}x on [0, @{2*a}].",
+        "latex": "",
+        "answer": "-2*a*a*a"
+      },
+      "tags": [
+        "代数",
+        "最优化",
+        "参数题"
+      ]
+    },
+    {
+      "id": "T3_2",
+      "level": 3,
+      "topic": "T3_2",
+      "text": "从 4 人中任选两人组队，有多少种不同组合？",
+      "en": "How many distinct pairs can be chosen from 4 people?",
+      "latex": "",
+      "voice": "从 4 人中任选两人组队，有多少种不同组合？",
+      "enVoice": "How many distinct pairs can be chosen from 4 people?",
+      "answer": "6",
+      "generator": {
+        "spec": "a=4..18;b=2..8;c=2..7",
+        "text": "从 @{a} 人中任选两人组队，有多少种不同组合？",
+        "en": "How many distinct pairs can be chosen from @{a} people?",
+        "latex": "",
+        "answer": "a*(a-1)/2"
+      },
+      "tags": [
+        "组合",
+        "参数题"
+      ]
+    },
+    {
+      "id": "T3_3",
+      "level": 3,
+      "topic": "T3_3",
+      "text": "已知正数 x，求 x+16/x 的最小值。",
+      "en": "For x positive, minimize x+16/x.",
+      "latex": "",
+      "voice": "已知正数 x，求 x+16/x 的最小值。",
+      "enVoice": "For x positive, minimize x+16/x.",
+      "answer": "8",
+      "generator": {
+        "spec": "a=4..18;b=2..8;c=2..7",
+        "text": "已知正数 x，求 x+@{a*a}/x 的最小值。",
+        "en": "For x positive, minimize x+@{a*a}/x.",
+        "latex": "",
+        "answer": "2*a"
+      },
+      "tags": [
+        "代数",
+        "最优化",
+        "参数题"
+      ]
+    },
+    {
+      "id": "T3_4",
+      "level": 3,
+      "topic": "T3_4",
+      "text": "若 x²−8x+k 对所有实数 x 非负，求 k 的最小值。",
+      "en": "For all real x, x²−8x+k is nonnegative. Find the least k.",
+      "latex": "",
+      "voice": "若 x²−8x+k 对所有实数 x 非负，求 k 的最小值。",
+      "enVoice": "For all real x, x²−8x+k is nonnegative. Find the least k.",
+      "answer": "16",
+      "generator": {
+        "spec": "a=4..18;b=2..8;c=2..7",
+        "text": "若 x²−@{2*a}x+k 对所有实数 x 非负，求 k 的最小值。",
+        "en": "For all real x, x²−@{2*a}x+k is nonnegative. Find the least k.",
+        "latex": "",
+        "answer": "a*a"
+      },
+      "tags": [
+        "最优化",
+        "参数题"
+      ]
+    },
+    {
+      "id": "T3_5",
+      "level": 3,
+      "topic": "T3_5",
+      "text": "抛物线 y²=16x 上一点的横坐标为 2，求它到焦点的距离。",
+      "en": "On y²=16x a point has x=2. Find its distance to the focus.",
+      "latex": "",
+      "voice": "抛物线 y²=16x 上一点的横坐标为 2，求它到焦点的距离。",
+      "enVoice": "On y²=16x a point has x=2. Find its distance to the focus.",
+      "answer": "6",
+      "generator": {
+        "spec": "a=4..18;b=2..8;c=2..7",
+        "text": "抛物线 y²=@{4*a}x 上一点的横坐标为 @{b}，求它到焦点的距离。",
+        "en": "On y²=@{4*a}x a point has x=@{b}. Find its distance to the focus.",
+        "latex": "",
+        "answer": "a+b"
+      },
+      "tags": [
+        "几何",
+        "概率统计",
+        "参数题"
+      ]
+    },
+    {
+      "id": "T3_6",
+      "level": 3,
+      "topic": "T3_6",
+      "text": "函数 ln(x)−kx 在正数上恒不大于 ln(4)，求 k 的最小值。",
+      "en": "For every positive x, ln(x)−kx is at most ln(4). Find the smallest k.",
+      "latex": "",
+      "voice": "函数 ln(x)−kx 在正数上恒不大于 ln(4)，求 k 的最小值。",
+      "enVoice": "For every positive x, ln(x)−kx is at most ln(4). Find the smallest k.",
+      "answer": "1/(4*e)",
+      "generator": {
+        "spec": "a=4..18;b=2..8;c=2..7",
+        "text": "函数 ln(x)−kx 在正数上恒不大于 ln(@{a})，求 k 的最小值。",
+        "en": "For every positive x, ln(x)−kx is at most ln(@{a}). Find the smallest k.",
+        "latex": "",
+        "answer": "1/(@{a}*e)"
+      },
+      "tags": [
+        "代数",
+        "最优化",
+        "参数题"
+      ]
+    },
+    {
+      "id": "T4_0",
+      "level": 4,
+      "topic": "T4_0",
+      "text": "求 x 趋于零时，(1−cos(2x))/x² 的极限。",
+      "en": "Limit of (1−cos(2x))/x² as x tends to zero.",
+      "latex": "",
+      "voice": "求 x 趋于零时，(1−cos(2x))/x² 的极限。",
+      "enVoice": "Limit of (1−cos(2x))/x² as x tends to zero.",
+      "answer": "2",
+      "generator": {
+        "spec": "a=2..10;b=2..5",
+        "text": "求 x 趋于零时，(1−cos(@{a}x))/x² 的极限。",
+        "en": "Limit of (1−cos(@{a}x))/x² as x tends to zero.",
+        "latex": "",
+        "answer": "a*a/2"
+      },
+      "tags": [
+        "代数",
+        "微积分",
+        "参数题"
+      ]
+    },
+    {
+      "id": "T4_1",
+      "level": 4,
+      "topic": "T4_1",
+      "text": "求 x 的 2 次方在 [0, 2] 上的定积分。",
+      "en": "Integrate x to the power 2 from zero to 2.",
+      "latex": "",
+      "voice": "求 x 的 2 次方在 [0, 2] 上的定积分。",
+      "enVoice": "Integrate x to the power 2 from zero to 2.",
+      "answer": "8/3",
+      "generator": {
+        "spec": "a=2..10;b=2..5",
+        "text": "求 x 的 @{a} 次方在 [0, @{b}] 上的定积分。",
+        "en": "Integrate x to the power @{a} from zero to @{b}.",
+        "latex": "",
+        "answer": "b^(a+1)/(a+1)"
+      },
+      "tags": [
+        "代数",
+        "微积分",
+        "参数题"
+      ]
+    },
+    {
+      "id": "T5_0",
+      "level": 5,
+      "topic": "T5_0",
+      "text": "方阵 A 的特征值为 2、−2 和 0，各重数为一。求 tr(A²)。",
+      "en": "Eigenvalues of A are 2, −2 and zero, each simple. Find the trace of A squared.",
+      "latex": "",
+      "voice": "方阵 A 的特征值为 2、−2 和 0，各重数为一。求 tr(A²)。",
+      "enVoice": "Eigenvalues of A are 2, −2 and zero, each simple. Find the trace of A squared.",
+      "answer": "8",
+      "generator": {
+        "spec": "a=2..10;b=2..5",
+        "text": "方阵 A 的特征值为 @{a}、−@{b} 和 0，各重数为一。求 tr(A²)。",
+        "en": "Eigenvalues of A are @{a}, −@{b} and zero, each simple. Find the trace of A squared.",
+        "latex": "",
+        "answer": "a*a+b*b"
+      },
+      "tags": [
+        "线性代数",
+        "参数题"
+      ]
+    },
+    {
+      "id": "T5_1",
+      "level": 5,
+      "topic": "T5_1",
+      "text": "X 服从均值为 2 的泊松分布。求 E[X²]。",
+      "en": "X is Poisson with mean 2. Find its second moment.",
+      "latex": "",
+      "voice": "X 服从均值为 2 的泊松分布。求 E[X²]。",
+      "enVoice": "X is Poisson with mean 2. Find its second moment.",
+      "answer": "6",
+      "generator": {
+        "spec": "a=2..10;b=2..5",
+        "text": "X 服从均值为 @{a} 的泊松分布。求 E[X²]。",
+        "en": "X is Poisson with mean @{a}. Find its second moment.",
+        "latex": "",
+        "answer": "a*(a+1)"
+      },
+      "tags": [
+        "概率统计",
+        "参数题"
+      ]
+    },
+    {
+      "id": "T6_0",
+      "level": 6,
+      "topic": "T6_0",
+      "text": "求 1/(x²+4) 在正半轴上的反常积分。",
+      "en": "Integrate 1/(x²+4) from zero to infinity.",
+      "latex": "",
+      "voice": "求 1/(x²+4) 在正半轴上的反常积分。",
+      "enVoice": "Integrate 1/(x²+4) from zero to infinity.",
+      "answer": "pi/4",
+      "generator": {
+        "spec": "a=2..10;b=2..5",
+        "text": "求 1/(x²+@{a*a}) 在正半轴上的反常积分。",
+        "en": "Integrate 1/(x²+@{a*a}) from zero to infinity.",
+        "latex": "",
+        "answer": "pi/@{2*a}"
+      },
+      "tags": [
+        "微积分",
+        "参数题"
+      ]
+    },
+    {
+      "id": "T6_1",
+      "level": 6,
+      "topic": "T6_1",
+      "text": "求从 n=1 到无穷的级数 n/2ⁿ 的和。",
+      "en": "Sum n divided by 2 to the power n for all positive integers n.",
+      "latex": "",
+      "voice": "求从 n=1 到无穷的级数 n/2ⁿ 的和。",
+      "enVoice": "Sum n divided by 2 to the power n for all positive integers n.",
+      "answer": "2",
+      "generator": {
+        "spec": "a=2..10;b=2..5",
+        "text": "求从 n=1 到无穷的级数 n/@{a}ⁿ 的和。",
+        "en": "Sum n divided by @{a} to the power n for all positive integers n.",
+        "latex": "",
+        "answer": "a/((a-1)^2)"
+      },
+      "tags": [
+        "级数与数列",
+        "参数题"
+      ]
+    },
+    {
+      "id": "T7_1",
+      "level": 7,
+      "topic": "T7_1",
+      "text": "实对称 2 阶矩阵的迹为零所成的线性空间维数是多少？",
+      "en": "Dimension of the real vector space of traceless symmetric matrices of size 2?",
+      "latex": "",
+      "voice": "实对称 2 阶矩阵的迹为零所成的线性空间维数是多少？",
+      "enVoice": "Dimension of the real vector space of traceless symmetric matrices of size 2?",
+      "answer": "2",
+      "generator": {
+        "spec": "a=2..10;b=2..5",
+        "text": "实对称 @{a} 阶矩阵的迹为零所成的线性空间维数是多少？",
+        "en": "Dimension of the real vector space of traceless symmetric matrices of size @{a}?",
+        "latex": "",
+        "answer": "a*(a+1)/2-1"
+      },
+      "tags": [
+        "线性代数",
+        "参数题"
+      ]
+    },
+    {
+      "id": "T8_0",
+      "level": 8,
+      "topic": "T8_0",
+      "text": "标准布朗运动从零出发，求时刻 2 的六阶矩。",
+      "en": "Find the sixth moment at time 2 of standard Brownian motion started at zero.",
+      "latex": "",
+      "voice": "标准布朗运动从零出发，求时刻 2 的六阶矩。",
+      "enVoice": "Find the sixth moment at time 2 of standard Brownian motion started at zero.",
+      "answer": "120",
+      "generator": {
+        "spec": "a=2..10;b=2..5",
+        "text": "标准布朗运动从零出发，求时刻 @{a} 的六阶矩。",
+        "en": "Find the sixth moment at time @{a} of standard Brownian motion started at zero.",
+        "latex": "",
+        "answer": "15*a^3"
+      },
+      "tags": [
+        "概率统计",
+        "随机过程",
+        "参数题"
+      ]
+    },
+    {
+      "id": "T8_1",
+      "level": 8,
+      "topic": "T8_1",
+      "text": "在 2 维欧氏空间的单位球面上均匀取点，求第一坐标的四阶矩。",
+      "en": "A point is uniform on the unit sphere in Euclidean dimension 2. Find the fourth moment of its first coordinate.",
+      "latex": "",
+      "voice": "在 2 维欧氏空间的单位球面上均匀取点，求第一坐标的四阶矩。",
+      "enVoice": "A point is uniform on the unit sphere in Euclidean dimension 2. Find the fourth moment of its first coordinate.",
+      "answer": "3/8",
+      "generator": {
+        "spec": "a=2..10;b=2..5",
+        "text": "在 @{a} 维欧氏空间的单位球面上均匀取点，求第一坐标的四阶矩。",
+        "en": "A point is uniform on the unit sphere in Euclidean dimension @{a}. Find the fourth moment of its first coordinate.",
+        "latex": "",
+        "answer": "3/(a*(a+2))"
+      },
+      "tags": [
+        "几何",
+        "概率统计",
+        "参数题"
+      ]
+    },
+    {
+      "id": "T9_0",
+      "level": 9,
+      "topic": "T9_0",
+      "text": "求区间 (0, 2) 上负二阶导算子在齐次狄利克雷边界下逆算子的迹。",
+      "en": "Trace of the inverse Dirichlet Laplacian on the interval (0, 2).",
+      "latex": "",
+      "voice": "求区间 (0, 2) 上负二阶导算子在齐次狄利克雷边界下逆算子的迹。",
+      "enVoice": "Trace of the inverse Dirichlet Laplacian on the interval (0, 2).",
+      "answer": "2/3",
+      "generator": {
+        "spec": "a=2..10;b=2..5",
+        "text": "求区间 (0, @{a}) 上负二阶导算子在齐次狄利克雷边界下逆算子的迹。",
+        "en": "Trace of the inverse Dirichlet Laplacian on the interval (0, @{a}).",
+        "latex": "",
+        "answer": "a*a/6"
+      },
+      "tags": [
+        "线性代数",
+        "泛函分析",
+        "参数题"
+      ]
+    },
+    {
+      "id": "T9_1",
+      "level": 9,
+      "topic": "T9_1",
+      "text": "在 L²[0, 2] 上，积分核为 min(x,y) 的算子的最大特征值是多少？",
+      "en": "Largest eigenvalue of the operator with kernel min(x,y) on L²[0, 2].",
+      "latex": "",
+      "voice": "在 L²[0, 2] 上，积分核为 min(x,y) 的算子的最大特征值是多少？",
+      "enVoice": "Largest eigenvalue of the operator with kernel min(x,y) on L²[0, 2].",
+      "answer": "16/pi^2",
+      "generator": {
+        "spec": "a=2..10;b=2..5",
+        "text": "在 L²[0, @{a}] 上，积分核为 min(x,y) 的算子的最大特征值是多少？",
+        "en": "Largest eigenvalue of the operator with kernel min(x,y) on L²[0, @{a}].",
+        "latex": "",
+        "answer": "@{4*a*a}/pi^2"
+      },
+      "tags": [
+        "最优化",
+        "线性代数",
+        "微积分",
+        "泛函分析",
+        "参数题"
+      ]
+    },
+    {
+      "id": "T10_0",
+      "level": 10,
+      "topic": "T10_0",
+      "text": "在 H₀¹(0,5) 上以导数的 L² 范数为范数。求点值泛函 u ↦ u(2) 的算子范数的平方。",
+      "en": "On H₀¹(0,5), use the L² norm of the derivative. Find the squared norm of the evaluation functional at 2.",
+      "latex": "",
+      "voice": "在 H₀¹(0,5) 上以导数的 L² 范数为范数。求点值泛函 u ↦ u(2) 的算子范数的平方。",
+      "enVoice": "On H₀¹(0,5), use the L² norm of the derivative. Find the squared norm of the evaluation functional at 2.",
+      "answer": "6/5",
+      "generator": {
+        "spec": "n=3..14;m=n+1;k=n+2;h=n+2",
+        "text": "在 H₀¹(0,@{h}) 上以导数的 L² 范数为范数。求点值泛函 u ↦ u(2) 的算子范数的平方。",
+        "en": "On H₀¹(0,@{h}), use the L² norm of the derivative. Find the squared norm of the evaluation functional at 2.",
+        "latex": "",
+        "answer": "2*n/h"
+      },
+      "tags": [
+        "微积分",
+        "泛函分析",
+        "参数题"
+      ]
+    },
+    {
+      "id": "T10_1",
+      "level": 10,
+      "topic": "T10_1",
+      "text": "复矩阵 A 只有一个特征值，Jordan 块大小为 5、3、2。求所有满足 AX=XA 的复矩阵 X 所成空间的维数。",
+      "en": "A complex matrix A has one eigenvalue with Jordan blocks of sizes 5, 3, 2. Find the complex dimension of its commutant.",
+      "latex": "",
+      "voice": "复矩阵 A 只有一个特征值，Jordan 块大小为 5、3、2。求所有满足 AX=XA 的复矩阵 X 所成空间的维数。",
+      "enVoice": "A complex matrix A has one eigenvalue with Jordan blocks of sizes 5, 3, 2. Find the complex dimension of its commutant.",
+      "answer": "24",
+      "generator": {
+        "spec": "n=3..14;m=n+1;k=n+2;h=n+2",
+        "text": "复矩阵 A 只有一个特征值，Jordan 块大小为 @{k}、@{n}、2。求所有满足 AX=XA 的复矩阵 X 所成空间的维数。",
+        "en": "A complex matrix A has one eigenvalue with Jordan blocks of sizes @{k}, @{n}, 2. Find the complex dimension of its commutant.",
+        "latex": "",
+        "answer": "k+3*n+10"
+      },
+      "tags": [
+        "线性代数",
+        "参数题"
+      ]
+    },
+    {
+      "id": "T10_2",
+      "level": 10,
+      "topic": "T10_2",
+      "text": "紧连通黎曼曲面到球面有 3 叶分歧覆盖。恰有 12 个单分歧点，无其他分歧。求源曲面的亏格。",
+      "en": "A compact connected Riemann surface covers the sphere with degree 3 and 12 simple ramification points, no other ramification. Find its genus.",
+      "latex": "",
+      "voice": "紧连通黎曼曲面到球面有 3 叶分歧覆盖。恰有 12 个单分歧点，无其他分歧。求源曲面的亏格。",
+      "enVoice": "A compact connected Riemann surface covers the sphere with degree 3 and 12 simple ramification points, no other ramification. Find its genus.",
+      "answer": "4",
+      "generator": {
+        "spec": "n=3..14;m=n+1;k=n+2;h=n+2",
+        "text": "紧连通黎曼曲面到球面有 @{n} 叶分歧覆盖。恰有 @{(4*n)} 个单分歧点，无其他分歧。求源曲面的亏格。",
+        "en": "A compact connected Riemann surface covers the sphere with degree @{n} and @{4*n} simple ramification points, no other ramification. Find its genus.",
+        "latex": "",
+        "answer": "n+1"
+      },
+      "tags": [
+        "几何",
+        "拓扑与几何",
+        "参数题"
+      ]
+    },
+    {
+      "id": "T10_3",
+      "level": 10,
+      "topic": "T10_3",
+      "text": "B 是从 0 出发的标准布朗运动。τ 为首次离开 (−1, 3) 的时间。求 τ 的方差。",
+      "en": "Standard Brownian motion starts at zero. Let τ be its first exit time from (−1, 3). Find the variance of τ.",
+      "latex": "",
+      "voice": "B 是从 0 出发的标准布朗运动。τ 为首次离开 (−1, 3) 的时间。求 τ 的方差。",
+      "enVoice": "Standard Brownian motion starts at zero. Let τ be its first exit time from (−1, 3). Find the variance of τ.",
+      "answer": "10",
+      "generator": {
+        "spec": "n=3..14;m=n+1;k=n+2;h=n+2",
+        "text": "B 是从 0 出发的标准布朗运动。τ 为首次离开 (−1, @{n}) 的时间。求 τ 的方差。",
+        "en": "Standard Brownian motion starts at zero. Let τ be its first exit time from (−1, @{n}). Find the variance of τ.",
+        "latex": "",
+        "answer": "n*(1+n*n)/3"
+      },
+      "tags": [
+        "概率统计",
+        "随机过程",
+        "参数题"
+      ]
+    },
+    {
+      "id": "T10_4",
+      "level": 10,
+      "topic": "T9_1",
+      "text": "在 L²(0,3) 上定义 Vf(x) 为 f 从 0 到 x 的积分。求 V 的算子范数平方乘以 π²。",
+      "en": "On L²(0,3), Vf(x) is the integral of f from 0 to x. Find π² times the squared operator norm of V.",
+      "latex": "",
+      "voice": "在 L²(0,3) 上定义 Vf(x) 为 f 从 0 到 x 的积分。求 V 的算子范数平方乘以 π²。",
+      "enVoice": "On L²(0,3), Vf(x) is the integral of f from 0 to x. Find π² times the squared operator norm of V.",
+      "answer": "36",
+      "generator": {
+        "spec": "n=3..14;m=n+1;k=n+2;h=n+2",
+        "text": "在 L²(0,@{n}) 上定义 Vf(x) 为 f 从 0 到 x 的积分。求 V 的算子范数平方乘以 π²。",
+        "en": "On L²(0,@{n}), Vf(x) is the integral of f from 0 to x. Find π² times the squared operator norm of V.",
+        "latex": "",
+        "answer": "4*n*n"
+      },
+      "tags": [
+        "微积分",
+        "泛函分析",
+        "参数题"
+      ]
+    },
+    {
+      "id": "T10_5",
+      "level": 10,
+      "topic": "T10_5",
+      "text": "设 M 为 3 个实射影平面的连通和。求 H₁(M; ℤ/6ℤ) 中元素的个数。",
+      "en": "Let M be the connected sum of 3 real projective planes. How many elements does H₁(M; ℤ/6ℤ) have?",
+      "latex": "",
+      "voice": "设 M 为 3 个实射影平面的连通和。求 H₁(M; ℤ/6ℤ) 中元素的个数。",
+      "enVoice": "Let M be the connected sum of 3 real projective planes. How many elements does H₁(M; ℤ/6ℤ) have?",
+      "answer": "72",
+      "generator": {
+        "spec": "n=3..14;m=n+1;k=n+2;h=n+2",
+        "text": "设 M 为 @{n} 个实射影平面的连通和。求 H₁(M; ℤ/6ℤ) 中元素的个数。",
+        "en": "Let M be the connected sum of @{n} real projective planes. How many elements does H₁(M; ℤ/6ℤ) have?",
+        "latex": "",
+        "answer": "2*6^(n-1)"
+      },
+      "tags": [
+        "拓扑与几何",
+        "参数题"
+      ]
+    },
+    {
+      "id": "T10_6",
+      "level": 10,
+      "topic": "T10_6",
+      "text": "设 X 为复射影平面在 3 个不同点的吹起。求 X 的典范类的自交数。",
+      "en": "Blow up the complex projective plane at 3 distinct points. Find the self-intersection number of its canonical class.",
+      "latex": "",
+      "voice": "设 X 为复射影平面在 3 个不同点的吹起。求 X 的典范类的自交数。",
+      "enVoice": "Blow up the complex projective plane at 3 distinct points. Find the self-intersection number of its canonical class.",
+      "answer": "6",
+      "generator": {
+        "spec": "n=3..14;m=n+1;k=n+2;h=n+2",
+        "text": "设 X 为复射影平面在 @{n} 个不同点的吹起。求 X 的典范类的自交数。",
+        "en": "Blow up the complex projective plane at @{n} distinct points. Find the self-intersection number of its canonical class.",
+        "latex": "",
+        "answer": "9-n"
+      },
+      "tags": [
+        "拓扑与几何",
+        "参数题"
+      ]
+    },
+    {
+      "id": "T10_7",
+      "level": 10,
+      "topic": "kernelHS",
+      "text": "设 T 是 L²(0,3) 上积分核 min(x,y) 的算子。求 T² 的迹。",
+      "en": "T on L²(0,3) has integral kernel min(x,y). Find the trace of T squared.",
+      "latex": "",
+      "voice": "设 T 是 L²(0,3) 上积分核 min(x,y) 的算子。求 T² 的迹。",
+      "enVoice": "T on L²(0,3) has integral kernel min(x,y). Find the trace of T squared.",
+      "answer": "27/2",
+      "generator": {
+        "spec": "n=3..14;m=n+1;k=n+2;h=n+2",
+        "text": "设 T 是 L²(0,@{n}) 上积分核 min(x,y) 的算子。求 T² 的迹。",
+        "en": "T on L²(0,@{n}) has integral kernel min(x,y). Find the trace of T squared.",
+        "latex": "",
+        "answer": "n^4/6"
+      },
+      "tags": [
+        "微积分",
+        "泛函分析",
+        "参数题"
+      ]
+    },
+    {
+      "id": "T10_8",
+      "level": 10,
+      "topic": "T10_8",
+      "text": "复数域上，3 阶方阵 A 为单个零特征值 Jordan 块。在线性映射 X ↦ AX−XA 上求最小多项式的次数。",
+      "en": "A is one nilpotent Jordan block of size 3 over the complex numbers. Find the degree of the minimal polynomial of X ↦ AX−XA.",
+      "latex": "",
+      "voice": "复数域上，3 阶方阵 A 为单个零特征值 Jordan 块。在线性映射 X ↦ AX−XA 上求最小多项式的次数。",
+      "enVoice": "A is one nilpotent Jordan block of size 3 over the complex numbers. Find the degree of the minimal polynomial of X ↦ AX−XA.",
+      "answer": "5",
+      "generator": {
+        "spec": "n=3..14;m=n+1;k=n+2;h=n+2",
+        "text": "复数域上，@{n} 阶方阵 A 为单个零特征值 Jordan 块。在线性映射 X ↦ AX−XA 上求最小多项式的次数。",
+        "en": "A is one nilpotent Jordan block of size @{n} over the complex numbers. Find the degree of the minimal polynomial of X ↦ AX−XA.",
+        "latex": "",
+        "answer": "2*n-1"
+      },
+      "tags": [
+        "代数",
+        "最优化",
+        "线性代数",
+        "复分析",
+        "参数题"
+      ]
+    },
+    {
+      "id": "T10_9",
+      "level": 10,
+      "topic": "T10_9",
+      "text": "设 f 为单位圆盘上的全纯自映射，f(0)=1/3 且 f′(0)=0。求 |f″(0)| 的上确界。",
+      "en": "For holomorphic self-maps of the unit disk with f(0)=1/3 and f′(0)=0, find the supremum of |f″(0)|.",
+      "latex": "",
+      "voice": "设 f 为单位圆盘上的全纯自映射，f(0)=1/3 且 f′(0)=0。求 |f″(0)| 的上确界。",
+      "enVoice": "For holomorphic self-maps of the unit disk with f(0)=1/3 and f′(0)=0, find the supremum of |f″(0)|.",
+      "answer": "16/9",
+      "generator": {
+        "spec": "n=3..14;m=n+1;k=n+2;h=n+2",
+        "text": "设 f 为单位圆盘上的全纯自映射，f(0)=1/@{n} 且 f′(0)=0。求 |f″(0)| 的上确界。",
+        "en": "For holomorphic self-maps of the unit disk with f(0)=1/@{n} and f′(0)=0, find the supremum of |f″(0)|.",
+        "latex": "",
+        "answer": "2*(n^2-1)/n^2"
+      },
+      "tags": [
+        "几何",
+        "最优化",
+        "复分析",
+        "参数题"
+      ]
+    },
+    {
+      "id": "T10_10",
+      "level": 10,
+      "topic": "T10_10",
+      "text": "设 M 是 3 阶实对称正定矩阵构成的流形。映射 A ↦ A⁻¹ 在 2I 处的微分行列式绝对值写为 2 的负 k 次方，求 k。",
+      "en": "On the manifold of positive definite symmetric matrices of size 3, the absolute Jacobian of inversion at 2I is 2 to the power −k. Find k.",
+      "latex": "",
+      "voice": "设 M 是 3 阶实对称正定矩阵构成的流形。映射 A ↦ A⁻¹ 在 2I 处的微分行列式绝对值写为 2 的负 k 次方，求 k。",
+      "enVoice": "On the manifold of positive definite symmetric matrices of size 3, the absolute Jacobian of inversion at 2I is 2 to the power −k. Find k.",
+      "answer": "12",
+      "generator": {
+        "spec": "n=3..14;m=n+1;k=n+2;h=n+2",
+        "text": "设 M 是 @{n} 阶实对称正定矩阵构成的流形。映射 A ↦ A⁻¹ 在 2I 处的微分行列式绝对值写为 2 的负 k 次方，求 k。",
+        "en": "On the manifold of positive definite symmetric matrices of size @{n}, the absolute Jacobian of inversion at 2I is 2 to the power −k. Find k.",
+        "latex": "",
+        "answer": "n*m"
+      },
+      "tags": [
+        "线性代数",
+        "微积分",
+        "拓扑与几何",
+        "参数题"
+      ]
+    },
+    {
+      "id": "T10_11",
+      "level": 10,
+      "topic": "T9_0",
+      "text": "在区间 (0,3) 上，负二阶导数算子一端取齐次 Dirichlet 条件，另一端取齐次 Neumann 条件。求逆算子的迹。",
+      "en": "On (0,3) take minus the second derivative with Dirichlet condition at zero and Neumann at the other end. Find the trace of its inverse.",
+      "latex": "",
+      "voice": "在区间 (0,3) 上，负二阶导数算子一端取齐次 Dirichlet 条件，另一端取齐次 Neumann 条件。求逆算子的迹。",
+      "enVoice": "On (0,3) take minus the second derivative with Dirichlet condition at zero and Neumann at the other end. Find the trace of its inverse.",
+      "answer": "9/2",
+      "generator": {
+        "spec": "n=3..14;m=n+1;k=n+2;h=n+2",
+        "text": "在区间 (0,@{n}) 上，负二阶导数算子一端取齐次 Dirichlet 条件，另一端取齐次 Neumann 条件。求逆算子的迹。",
+        "en": "On (0,@{n}) take minus the second derivative with Dirichlet condition at zero and Neumann at the other end. Find the trace of its inverse.",
+        "latex": "",
+        "answer": "n*n/2"
+      },
+      "tags": [
+        "线性代数",
+        "微积分",
+        "泛函分析",
+        "参数题"
+      ]
+    },
+    {
+      "id": "V1",
+      "level": 1,
+      "topic": "V1",
+      "text": "算出结果。",
+      "en": "Calculate.",
+      "latex": "19+3",
+      "voice": "算出结果。 19+3",
+      "enVoice": "Calculate. 19+3",
+      "answer": "22",
+      "generator": {
+        "spec": "a=19..99;b=3..38",
+        "text": "算出结果。",
+        "en": "Calculate.",
+        "latex": "@{a}+@{b}",
+        "answer": "a+b",
+        "voice": "算出结果。 @{a}+@{b}",
+        "enVoice": "Calculate. @{a}+@{b}"
+      },
+      "tags": [
+        "算术与应用",
+        "参数题"
+      ]
+    },
+    {
+      "id": "V2",
+      "level": 2,
+      "topic": "V2",
+      "text": "求 x。",
+      "en": "Find x.",
+      "latex": "2x+3=7",
+      "voice": "求 x。 2x+3=7",
+      "enVoice": "Find x. 2x+3=7",
+      "answer": "2",
+      "generator": {
+        "spec": "a=2..20;b=2..6;c=3..9",
+        "text": "求 x。",
+        "en": "Find x.",
+        "latex": "@{b}x+@{c}=@{a*b+c}",
+        "answer": "a",
+        "voice": "求 x。 @{b}x+@{c}=@{a*b+c}",
+        "enVoice": "Find x. @{b}x+@{c}=@{a*b+c}"
+      },
+      "tags": [
+        "代数",
+        "参数题"
+      ]
+    },
+    {
+      "id": "V3",
+      "level": 3,
+      "topic": "V3",
+      "text": "求较大的实根。",
+      "en": "Find the larger root.",
+      "latex": "x^2-6x+8=0",
+      "voice": "求较大的实根。 x^2-6x+8=0",
+      "enVoice": "Find the larger root. x^2-6x+8=0",
+      "answer": "4",
+      "generator": {
+        "spec": "a=2..16;b=2..9",
+        "text": "求较大的实根。",
+        "en": "Find the larger root.",
+        "latex": "x^2-@{2*a+b}x+@{a*(a+b)}=0",
+        "answer": "a+b",
+        "voice": "求较大的实根。 x^2-@{2*a+b}x+@{a*(a+b)}=0",
+        "enVoice": "Find the larger root. x^2-@{2*a+b}x+@{a*(a+b)}=0"
+      },
+      "tags": [
+        "代数",
+        "参数题"
+      ]
+    },
+    {
+      "id": "V4",
+      "level": 4,
+      "topic": "V4",
+      "text": "求极限。",
+      "en": "Find the limit.",
+      "latex": "\\lim_{x\\to0}\\frac{\\sin(8x)-\\sin(2x)}{x}",
+      "voice": "求极限。 \\lim_{x\\to0}\\frac{\\sin(8x)-\\sin(2x)}{x}",
+      "enVoice": "Find the limit. \\lim_{x\\to0}\\frac{\\sin(8x)-\\sin(2x)}{x}",
+      "answer": "6",
+      "generator": {
+        "spec": "a=8..20;b=2..7",
+        "text": "求极限。",
+        "en": "Find the limit.",
+        "latex": "\\lim_{x\\to0}\\frac{\\sin(@{a}x)-\\sin(@{b}x)}{x}",
+        "answer": "a-b",
+        "voice": "求极限。 \\lim_{x\\to0}\\frac{\\sin(@{a}x)-\\sin(@{b}x)}{x}",
+        "enVoice": "Find the limit. \\lim_{x\\to0}\\frac{\\sin(@{a}x)-\\sin(@{b}x)}{x}"
+      },
+      "tags": [
+        "微积分",
+        "参数题"
+      ]
+    },
+    {
+      "id": "V5",
+      "level": 5,
+      "topic": "G02",
+      "text": "求积分。",
+      "en": "Evaluate.",
+      "latex": "\\int_0^1\\int_x^1(3y^{2}-2x)\\,dy\\,dx",
+      "voice": "求积分。 \\int_0^1\\int_x^1(3y^{2}-2x)\\,dy\\,dx",
+      "enVoice": "Evaluate. \\int_0^1\\int_x^1(3y^{2}-2x)\\,dy\\,dx",
+      "answer": "5/12",
+      "generator": {
+        "spec": "a=3..13;b=2..8;c=2..6",
+        "text": "求积分。",
+        "en": "Evaluate.",
+        "latex": "\\int_0^1\\int_x^1(@{a}y^{@{c}}-@{b}x)\\,dy\\,dx",
+        "answer": "a/(c+2)-b/6",
+        "voice": "求积分。 \\int_0^1\\int_x^1(@{a}y^{@{c}}-@{b}x)\\,dy\\,dx",
+        "enVoice": "Evaluate. \\int_0^1\\int_x^1(@{a}y^{@{c}}-@{b}x)\\,dy\\,dx"
+      },
+      "tags": [
+        "微积分",
+        "参数题"
+      ]
+    },
+    {
+      "id": "V7",
+      "level": 7,
+      "topic": "V7",
+      "text": "求原点处留数。",
+      "en": "Find the residue at zero.",
+      "latex": "\\frac{e^{3z}-2z^2}{z^3}",
+      "voice": "求原点处留数。 \\frac{e^{3z}-2z^2}{z^3}",
+      "enVoice": "Find the residue at zero. \\frac{e^{3z}-2z^2}{z^3}",
+      "answer": "5/2",
+      "generator": {
+        "spec": "a=3..16;b=2..9",
+        "text": "求原点处留数。",
+        "en": "Find the residue at zero.",
+        "latex": "\\frac{e^{@{a}z}-@{b}z^2}{z^3}",
+        "answer": "a^2/2-b",
+        "voice": "求原点处留数。 \\frac{e^{@{a}z}-@{b}z^2}{z^3}",
+        "enVoice": "Find the residue at zero. \\frac{e^{@{a}z}-@{b}z^2}{z^3}"
+      },
+      "tags": [
+        "复分析",
+        "参数题"
+      ]
+    },
+    {
+      "id": "V8",
+      "level": 8,
+      "topic": "T10_3",
+      "text": "标准布朗运动从 0 出发，首次离开 (−2, 2) 的时间的二阶矩？",
+      "en": "Second moment of exit time from (−2, 2) for standard Brownian motion started at zero?",
+      "latex": "",
+      "voice": "标准布朗运动从 0 出发，首次离开 (−2, 2) 的时间的二阶矩？",
+      "enVoice": "Second moment of exit time from (−2, 2) for standard Brownian motion started at zero?",
+      "answer": "80/3",
+      "generator": {
+        "spec": "a=2..9;b=2..8",
+        "text": "标准布朗运动从 0 出发，首次离开 (−@{a}, @{b}) 的时间的二阶矩？",
+        "en": "Second moment of exit time from (−@{a}, @{b}) for standard Brownian motion started at zero?",
+        "latex": "",
+        "answer": "a*b*(a^2+3*a*b+b^2)/3"
+      },
+      "tags": [
+        "概率统计",
+        "随机过程",
+        "参数题"
+      ]
+    },
+    {
+      "id": "N1_1",
+      "level": 1,
+      "topic": "N1_1",
+      "text": "从 1 写到 100，共写了几个数字 9？",
+      "en": "How many digit 9s occur from 1 to 100?",
+      "latex": "",
+      "voice": "从 1 写到 100，共写了几个数字 9？",
+      "enVoice": "How many digit 9s occur from 1 to 100?",
+      "answer": "20",
+      "tags": [
+        "算术与应用"
+      ]
+    },
+    {
+      "id": "N1_2",
+      "level": 1,
+      "topic": "N1_2",
+      "text": "一根木头锯成 8 段，每次只锯一处，需要几次？",
+      "en": "Cuts needed for 8 pieces of one stick, one cut at a time?",
+      "latex": "",
+      "voice": "一根木头锯成 8 段，每次只锯一处，需要几次？",
+      "enVoice": "Cuts needed for 8 pieces of one stick, one cut at a time?",
+      "answer": "7",
+      "tags": [
+        "算术与应用"
+      ]
+    },
+    {
+      "id": "N1_3",
+      "level": 1,
+      "topic": "N1_3",
+      "text": "相邻两树间隔 5 米，直路两端都种树，50 米种几棵？",
+      "en": "Trees every 5 m on a 50 m path including both ends. How many?",
+      "latex": "",
+      "voice": "相邻两树间隔 5 米，直路两端都种树，50 米种几棵？",
+      "enVoice": "Trees every 5 m on a 50 m path including both ends. How many?",
+      "answer": "11",
+      "tags": [
+        "算术与应用"
+      ]
+    },
+    {
+      "id": "N1_4",
+      "level": 1,
+      "topic": "N1_4",
+      "text": "今天周五，100 天后星期几？周一记 1，周日记 7。",
+      "en": "Today is Friday. Weekday in 100 days, Monday 1 to Sunday 7?",
+      "latex": "",
+      "voice": "今天周五，100 天后星期几？周一记 1，周日记 7。",
+      "enVoice": "Today is Friday. Weekday in 100 days, Monday 1 to Sunday 7?",
+      "answer": "7",
+      "tags": [
+        "算术与应用"
+      ]
+    },
+    {
+      "id": "N1_5",
+      "level": 1,
+      "topic": "N1_5",
+      "text": "5 台机器 5 分钟做 5 件。100 台同样机器做 100 件用几分钟？",
+      "en": "5 identical machines make 5 parts in 5 minutes. Minutes for 100 machines to make 100 parts?",
+      "latex": "",
+      "voice": "5 台机器 5 分钟做 5 件。100 台同样机器做 100 件用几分钟？",
+      "enVoice": "5 identical machines make 5 parts in 5 minutes. Minutes for 100 machines to make 100 parts?",
+      "answer": "5",
+      "tags": [
+        "算术与应用"
+      ]
+    },
+    {
+      "id": "N1_6",
+      "level": 1,
+      "topic": "N1_6",
+      "text": "跑步时超过第二名，你现在第几？",
+      "en": "You overtake the runner in second place. Your rank now?",
+      "latex": "",
+      "voice": "跑步时超过第二名，你现在第几？",
+      "enVoice": "You overtake the runner in second place. Your rank now?",
+      "answer": "2",
+      "tags": [
+        "算术与应用"
+      ]
+    },
+    {
+      "id": "N1_7",
+      "level": 1,
+      "topic": "N1_7",
+      "text": "一支笔和一本书共 11 元，书比笔贵 10 元，笔多少元？",
+      "en": "Book and pen cost 11. Book costs 10 more. Pen price?",
+      "latex": "",
+      "voice": "一支笔和一本书共 11 元，书比笔贵 10 元，笔多少元？",
+      "enVoice": "Book and pen cost 11. Book costs 10 more. Pen price?",
+      "answer": "1/2",
+      "tags": [
+        "算术与应用"
+      ]
+    },
+    {
+      "id": "N1_8",
+      "level": 1,
+      "topic": "N1_8",
+      "text": "一张纸连续对折 5 次后共几层？",
+      "en": "Layers after folding a sheet in half 5 times?",
+      "latex": "",
+      "voice": "一张纸连续对折 5 次后共几层？",
+      "enVoice": "Layers after folding a sheet in half 5 times?",
+      "answer": "32",
+      "tags": [
+        "算术与应用"
+      ]
+    },
+    {
+      "id": "N1_9",
+      "level": 1,
+      "topic": "N1_9",
+      "text": "用 0、1、2 各一次组成的最小三位数是多少？",
+      "en": "Smallest three-digit number using 0, 1 and 2 once each?",
+      "latex": "",
+      "voice": "用 0、1、2 各一次组成的最小三位数是多少？",
+      "enVoice": "Smallest three-digit number using 0, 1 and 2 once each?",
+      "answer": "102",
+      "tags": [
+        "最优化"
+      ]
+    },
+    {
+      "id": "N1_10",
+      "level": 1,
+      "topic": "N1_10",
+      "text": "8 只鸡兔共 22 条腿，兔几只？",
+      "en": "8 chickens and rabbits have 22 legs. Rabbits?",
+      "latex": "",
+      "voice": "8 只鸡兔共 22 条腿，兔几只？",
+      "enVoice": "8 chickens and rabbits have 22 legs. Rabbits?",
+      "answer": "3",
+      "tags": [
+        "算术与应用"
+      ]
+    },
+    {
+      "id": "N1_11",
+      "level": 1,
+      "topic": "N1_11",
+      "text": "边长 3 的正方体切成单位小块，外面先涂红。恰有两面红的有几块？",
+      "en": "Paint a cube of side 3 then cut into unit cubes. How many have exactly two red faces?",
+      "latex": "",
+      "voice": "边长 3 的正方体切成单位小块，外面先涂红。恰有两面红的有几块？",
+      "enVoice": "Paint a cube of side 3 then cut into unit cubes. How many have exactly two red faces?",
+      "answer": "12",
+      "tags": [
+        "几何"
+      ]
+    },
+    {
+      "id": "N1_12",
+      "level": 1,
+      "topic": "N1_12",
+      "text": "池中浮萍每天面积翻倍，第 20 天铺满，第几天一半？",
+      "en": "Pond cover doubles daily and is full on day 20. Day half full?",
+      "latex": "",
+      "voice": "池中浮萍每天面积翻倍，第 20 天铺满，第几天一半？",
+      "enVoice": "Pond cover doubles daily and is full on day 20. Day half full?",
+      "answer": "19",
+      "tags": [
+        "几何",
+        "微积分"
+      ]
+    },
+    {
+      "id": "N1_13",
+      "level": 1,
+      "topic": "N1_13",
+      "text": "3500 克是多少千克？",
+      "en": "3500 grams in kilograms?",
+      "latex": "",
+      "voice": "3500 克是多少千克？",
+      "enVoice": "3500 grams in kilograms?",
+      "answer": "7/2",
+      "tags": [
+        "算术与应用"
+      ]
+    },
+    {
+      "id": "N1_14",
+      "level": 1,
+      "topic": "N1_14",
+      "text": "三人年龄之和为 30，两年后总和多少？",
+      "en": "Three ages total 30. Total in two years?",
+      "latex": "",
+      "voice": "三人年龄之和为 30，两年后总和多少？",
+      "enVoice": "Three ages total 30. Total in two years?",
+      "answer": "36",
+      "tags": [
+        "算术与应用"
+      ]
+    },
+    {
+      "id": "N1_15",
+      "level": 1,
+      "topic": "N1_15",
+      "text": "97 除以 8，余数是多少？",
+      "en": "Remainder of 97 divided by 8?",
+      "latex": "",
+      "voice": "97 除以 8，余数是多少？",
+      "enVoice": "Remainder of 97 divided by 8?",
+      "answer": "1",
+      "tags": [
+        "数论"
+      ]
+    },
+    {
+      "id": "N2_1",
+      "level": 2,
+      "topic": "N2_1",
+      "text": "先涨价 20% 再降价 20%，现价是原价的多少倍？",
+      "en": "Up 20% then down 20%. Final to initial price ratio?",
+      "latex": "",
+      "voice": "先涨价 20% 再降价 20%，现价是原价的多少倍？",
+      "enVoice": "Up 20% then down 20%. Final to initial price ratio?",
+      "answer": "24/25",
+      "tags": [
+        "基础数学"
+      ]
+    },
+    {
+      "id": "N2_2",
+      "level": 2,
+      "topic": "N2_2",
+      "text": "往返同一路，去时速 30，回时速 60，全程平均速度？",
+      "en": "Equal distances at speeds 30 and 60. Average speed?",
+      "latex": "",
+      "voice": "往返同一路，去时速 30，回时速 60，全程平均速度？",
+      "enVoice": "Equal distances at speeds 30 and 60. Average speed?",
+      "answer": "40",
+      "tags": [
+        "概率统计"
+      ]
+    },
+    {
+      "id": "N2_3",
+      "level": 2,
+      "topic": "N2_3",
+      "text": "两个相邻正奇数的平方差为 40，求较大的正奇数。",
+      "en": "Two consecutive positive odd squares differ by 40. Larger odd base?",
+      "latex": "",
+      "voice": "两个相邻正奇数的平方差为 40，求较大的正奇数。",
+      "enVoice": "Two consecutive positive odd squares differ by 40. Larger odd base?",
+      "answer": "11",
+      "tags": [
+        "概率统计",
+        "数论"
+      ]
+    },
+    {
+      "id": "N2_4",
+      "level": 2,
+      "topic": "N2_4",
+      "text": "从 1 到 60 能被 4 或 6 整除的整数有几个？",
+      "en": "Integers from 1 to 60 divisible by 4 or 6?",
+      "latex": "",
+      "voice": "从 1 到 60 能被 4 或 6 整除的整数有几个？",
+      "enVoice": "Integers from 1 to 60 divisible by 4 or 6?",
+      "answer": "20",
+      "tags": [
+        "组合",
+        "数论"
+      ]
+    },
+    {
+      "id": "N2_5",
+      "level": 2,
+      "topic": "N2_5",
+      "text": "正多边形每个内角 156 度，共几条边？",
+      "en": "A regular polygon has interior angles of 156 degrees. Sides?",
+      "latex": "",
+      "voice": "正多边形每个内角 156 度，共几条边？",
+      "enVoice": "A regular polygon has interior angles of 156 degrees. Sides?",
+      "answer": "15",
+      "tags": [
+        "几何",
+        "组合"
+      ]
+    },
+    {
+      "id": "N2_6",
+      "level": 2,
+      "topic": "N2_6",
+      "text": "方程 (x²−1)/(x−1)=2 有几个实根？",
+      "en": "How many real roots does (x²−1)/(x−1)=2 have?",
+      "latex": "",
+      "voice": "方程 (x²−1)/(x−1)=2 有几个实根？",
+      "enVoice": "How many real roots does (x²−1)/(x−1)=2 have?",
+      "answer": "0",
+      "tags": [
+        "组合",
+        "代数"
+      ]
+    },
+    {
+      "id": "N2_7",
+      "level": 2,
+      "topic": "N2_7",
+      "text": "求 2 的 100 次方的个位数字。",
+      "en": "Units digit of 2 to power 100?",
+      "latex": "",
+      "voice": "求 2 的 100 次方的个位数字。",
+      "enVoice": "Units digit of 2 to power 100?",
+      "answer": "6",
+      "tags": [
+        "数论"
+      ]
+    },
+    {
+      "id": "N2_8",
+      "level": 2,
+      "topic": "N2_8",
+      "text": "两条边长 4 和 7，第三边为整数，能构成几种三角形？",
+      "en": "Sides 4 and 7. How many integer choices of a third triangle side?",
+      "latex": "",
+      "voice": "两条边长 4 和 7，第三边为整数，能构成几种三角形？",
+      "enVoice": "Sides 4 and 7. How many integer choices of a third triangle side?",
+      "answer": "7",
+      "tags": [
+        "几何",
+        "组合",
+        "数论"
+      ]
+    },
+    {
+      "id": "N2_9",
+      "level": 2,
+      "topic": "N2_9",
+      "text": "一个角的补角是其余角的 4 倍，求该角度数。",
+      "en": "An angle's supplement is four times its complement. Degrees?",
+      "latex": "",
+      "voice": "一个角的补角是其余角的 4 倍，求该角度数。",
+      "enVoice": "An angle's supplement is four times its complement. Degrees?",
+      "answer": "60",
+      "tags": [
+        "基础数学"
+      ]
+    },
+    {
+      "id": "N2_10",
+      "level": 2,
+      "topic": "N2_10",
+      "text": "两根管单独注满需 3 和 6 小时，同开需几小时？",
+      "en": "Pipes fill a tank in 3 and 6 hours separately. Hours together?",
+      "latex": "",
+      "voice": "两根管单独注满需 3 和 6 小时，同开需几小时？",
+      "enVoice": "Pipes fill a tank in 3 and 6 hours separately. Hours together?",
+      "answer": "2",
+      "tags": [
+        "基础数学"
+      ]
+    },
+    {
+      "id": "N2_11",
+      "level": 2,
+      "topic": "N2_11",
+      "text": "满足 −2 ≤ 3x+1 < 10 的整数 x 有几个？",
+      "en": "Count integral x with −2 ≤ 3x+1 < 10.",
+      "latex": "",
+      "voice": "满足 −2 ≤ 3x+1 < 10 的整数 x 有几个？",
+      "enVoice": "Count integral x with −2 ≤ 3x+1 < 10.",
+      "answer": "4",
+      "tags": [
+        "组合",
+        "数论"
+      ]
+    },
+    {
+      "id": "N2_12",
+      "level": 2,
+      "topic": "N2_12",
+      "text": "数据 2、2、5、9 的中位数是多少？",
+      "en": "Median of 2, 2, 5, 9?",
+      "latex": "",
+      "voice": "数据 2、2、5、9 的中位数是多少？",
+      "enVoice": "Median of 2, 2, 5, 9?",
+      "answer": "7/2",
+      "tags": [
+        "概率统计"
+      ]
+    },
+    {
+      "id": "N2_13",
+      "level": 2,
+      "topic": "N2_13",
+      "text": "正方形对角线为 6，求面积。",
+      "en": "Area of square with diagonal 6?",
+      "latex": "",
+      "voice": "正方形对角线为 6，求面积。",
+      "enVoice": "Area of square with diagonal 6?",
+      "answer": "18",
+      "tags": [
+        "几何",
+        "微积分"
+      ]
+    },
+    {
+      "id": "N3_1",
+      "level": 3,
+      "topic": "N3_1",
+      "text": "圆桌上 5 位不同的人围坐，旋转等同，共几种？",
+      "en": "5 people around a table up to rotation. Arrangements?",
+      "latex": "",
+      "voice": "圆桌上 5 位不同的人围坐，旋转等同，共几种？",
+      "enVoice": "5 people around a table up to rotation. Arrangements?",
+      "answer": "24",
+      "tags": [
+        "几何",
+        "组合"
+      ]
+    },
+    {
+      "id": "N3_2",
+      "level": 3,
+      "topic": "N3_2",
+      "text": "两枚公平骰子之和已知为 8，同点的条件概率？",
+      "en": "Two fair dice sum to 8. Conditional probability of doubles?",
+      "latex": "",
+      "voice": "两枚公平骰子之和已知为 8，同点的条件概率？",
+      "enVoice": "Two fair dice sum to 8. Conditional probability of doubles?",
+      "answer": "1/5",
+      "tags": [
+        "概率统计"
+      ]
+    },
+    {
+      "id": "N3_3",
+      "level": 3,
+      "topic": "N3_3",
+      "text": "x⁴−5x²+4 的所有实根的绝对值之和？",
+      "en": "Sum of absolute values of real roots of x⁴−5x²+4?",
+      "latex": "",
+      "voice": "x⁴−5x²+4 的所有实根的绝对值之和？",
+      "enVoice": "Sum of absolute values of real roots of x⁴−5x²+4?",
+      "answer": "6",
+      "tags": [
+        "代数"
+      ]
+    },
+    {
+      "id": "N3_4",
+      "level": 3,
+      "topic": "N3_4",
+      "text": "求 (1−2x)⁷ 中 x³ 的系数。",
+      "en": "Coefficient of x³ in (1−2x)⁷?",
+      "latex": "",
+      "voice": "求 (1−2x)⁷ 中 x³ 的系数。",
+      "enVoice": "Coefficient of x³ in (1−2x)⁷?",
+      "answer": "-280",
+      "tags": [
+        "基础数学"
+      ]
+    },
+    {
+      "id": "N3_5",
+      "level": 3,
+      "topic": "N3_5",
+      "text": "三维向量 (1,2,3) 与 (k,1,−2) 正交，求 k。",
+      "en": "Vectors (1,2,3) and (k,1,−2) are orthogonal. Find k.",
+      "latex": "",
+      "voice": "三维向量 (1,2,3) 与 (k,1,−2) 正交，求 k。",
+      "enVoice": "Vectors (1,2,3) and (k,1,−2) are orthogonal. Find k.",
+      "answer": "4",
+      "tags": [
+        "线性代数"
+      ]
+    },
+    {
+      "id": "N3_6",
+      "level": 3,
+      "topic": "N3_6",
+      "text": "在区间 [0,2π) 内 sin(2x)=cos(x) 有几个解？",
+      "en": "Number of solutions to sin(2x)=cos(x) on [0,2π)?",
+      "latex": "",
+      "voice": "在区间 [0,2π) 内 sin(2x)=cos(x) 有几个解？",
+      "enVoice": "Number of solutions to sin(2x)=cos(x) on [0,2π)?",
+      "answer": "4",
+      "tags": [
+        "组合"
+      ]
+    },
+    {
+      "id": "N3_7",
+      "level": 3,
+      "topic": "N3_7",
+      "text": "等比数列首项 3，公比 −2，前 6 项和？",
+      "en": "Geometric series starts at 3 with ratio −2. Sum of 6 terms?",
+      "latex": "",
+      "voice": "等比数列首项 3，公比 −2，前 6 项和？",
+      "enVoice": "Geometric series starts at 3 with ratio −2. Sum of 6 terms?",
+      "answer": "-63",
+      "tags": [
+        "级数与数列"
+      ]
+    },
+    {
+      "id": "N3_8",
+      "level": 3,
+      "topic": "N3_8",
+      "text": "从正六边形的顶点选三个，组成正三角形有几种？",
+      "en": "Equilateral triangles on the vertices of a regular hexagon?",
+      "latex": "",
+      "voice": "从正六边形的顶点选三个，组成正三角形有几种？",
+      "enVoice": "Equilateral triangles on the vertices of a regular hexagon?",
+      "answer": "2",
+      "tags": [
+        "几何",
+        "组合"
+      ]
+    },
+    {
+      "id": "N3_9",
+      "level": 3,
+      "topic": "N3_9",
+      "text": "复数 (1+i)⁸ 的实部？",
+      "en": "Real part of (1+i)⁸?",
+      "latex": "",
+      "voice": "复数 (1+i)⁸ 的实部？",
+      "enVoice": "Real part of (1+i)⁸?",
+      "answer": "16",
+      "tags": [
+        "复分析"
+      ]
+    },
+    {
+      "id": "N3_10",
+      "level": 3,
+      "topic": "N3_10",
+      "text": "函数 y=3^x 的反函数在 81 处的值？",
+      "en": "Value at 81 of the inverse of y=3^x?",
+      "latex": "",
+      "voice": "函数 y=3^x 的反函数在 81 处的值？",
+      "enVoice": "Value at 81 of the inverse of y=3^x?",
+      "answer": "4",
+      "tags": [
+        "代数"
+      ]
+    },
+    {
+      "id": "N3_11",
+      "level": 3,
+      "topic": "N3_11",
+      "text": "椭圆 x²/25+y²/9=1 的离心率？",
+      "en": "Eccentricity of x²/25+y²/9=1?",
+      "latex": "",
+      "voice": "椭圆 x²/25+y²/9=1 的离心率？",
+      "enVoice": "Eccentricity of x²/25+y²/9=1?",
+      "answer": "4/5",
+      "tags": [
+        "几何"
+      ]
+    },
+    {
+      "id": "N3_12",
+      "level": 3,
+      "topic": "N3_12",
+      "text": "将 8 个相同球装入 3 个不同盒，每盒非空，几种方法？",
+      "en": "Distribute 8 identical balls into 3 distinct nonempty boxes. Ways?",
+      "latex": "",
+      "voice": "将 8 个相同球装入 3 个不同盒，每盒非空，几种方法？",
+      "enVoice": "Distribute 8 identical balls into 3 distinct nonempty boxes. Ways?",
+      "answer": "21",
+      "tags": [
+        "几何",
+        "组合"
+      ]
+    },
+    {
+      "id": "N4_1",
+      "level": 4,
+      "topic": "N4_1",
+      "text": "x 趋于 0 时 (1+2x)^(1/x) 的极限？",
+      "en": "Limit of (1+2x)^(1/x) at zero?",
+      "latex": "",
+      "voice": "求 x 趋于零时，括号一加二倍 x 的 x 分之一次方的极限。",
+      "enVoice": "Limit of (1+2x)^(1/x) at zero?",
+      "answer": "exp(2)",
+      "tags": [
+        "微积分"
+      ]
+    },
+    {
+      "id": "N4_2",
+      "level": 4,
+      "topic": "N4_2",
+      "text": "求 y=x^x 在 x=1 处的导数。",
+      "en": "Derivative of x^x at 1?",
+      "latex": "",
+      "voice": "求 y=x^x 在 x=1 处的导数。",
+      "enVoice": "Derivative of x^x at 1?",
+      "answer": "1",
+      "tags": [
+        "微积分"
+      ]
+    },
+    {
+      "id": "N4_3",
+      "level": 4,
+      "topic": "N4_3",
+      "text": "求 x²+y²=25 在 (3,4) 处切线斜率。",
+      "en": "Tangent slope to x²+y²=25 at (3,4)?",
+      "latex": "",
+      "voice": "求 x²+y²=25 在 (3,4) 处切线斜率。",
+      "enVoice": "Tangent slope to x²+y²=25 at (3,4)?",
+      "answer": "-3/4",
+      "tags": [
+        "代数",
+        "微积分"
+      ]
+    },
+    {
+      "id": "N4_4",
+      "level": 4,
+      "topic": "N4_4",
+      "text": "求从 1 到 100 的 1/(k(k+1)) 之和。",
+      "en": "Sum 1/(k(k+1)) for k from 1 to 100.",
+      "latex": "",
+      "voice": "求从 1 到 100 的 1/(k(k+1)) 之和。",
+      "enVoice": "Sum 1/(k(k+1)) for k from 1 to 100.",
+      "answer": "100/101",
+      "tags": [
+        "高等数学"
+      ]
+    },
+    {
+      "id": "N4_5",
+      "level": 4,
+      "topic": "T4_0",
+      "text": "求 x→0 时 sin(x)/x 与 1 之差除以 x² 的极限。",
+      "en": "Limit of (sin(x)/x−1)/x² at zero?",
+      "latex": "",
+      "voice": "求 x→0 时 sin(x)/x 与 1 之差除以 x² 的极限。",
+      "enVoice": "Limit of (sin(x)/x−1)/x² at zero?",
+      "answer": "-1/6",
+      "tags": [
+        "代数",
+        "微积分"
+      ]
+    },
+    {
+      "id": "N4_6",
+      "level": 4,
+      "topic": "N4_6",
+      "text": "求 y′=2y 且 y(0)=3 时的 y(1)。",
+      "en": "If y′=2y and y(0)=3, find y(1).",
+      "latex": "",
+      "voice": "求 y′=2y 且 y(0)=3 时的 y(1)。",
+      "enVoice": "If y′=2y and y(0)=3, find y(1).",
+      "answer": "3*exp(2)",
+      "tags": [
+        "高等数学"
+      ]
+    },
+    {
+      "id": "N4_7",
+      "level": 4,
+      "topic": "N4_7",
+      "text": "实矩阵的 3 行依次为 (1,2)、(2,4)、(0,0)，秩为多少？",
+      "en": "Rank of the matrix with rows (1,2), (2,4), (0,0)?",
+      "latex": "",
+      "voice": "实矩阵的 3 行依次为 (1,2)、(2,4)、(0,0)，秩为多少？",
+      "enVoice": "Rank of the matrix with rows (1,2), (2,4), (0,0)?",
+      "answer": "1",
+      "tags": [
+        "线性代数"
+      ]
+    },
+    {
+      "id": "N4_8",
+      "level": 4,
+      "topic": "N4_8",
+      "text": "单位圆盘绕直径旋转得到的球体积？",
+      "en": "Volume swept by rotating a unit disk about a diameter?",
+      "latex": "",
+      "voice": "单位圆盘绕直径旋转得到的球体积？",
+      "enVoice": "Volume swept by rotating a unit disk about a diameter?",
+      "answer": "4*pi/3",
+      "tags": [
+        "几何"
+      ]
+    },
+    {
+      "id": "N4_9",
+      "level": 4,
+      "topic": "N4_9",
+      "text": "从 −2 到 3 积分绝对值函数 abs(x)，结果？",
+      "en": "Integral of abs(x) from −2 to 3?",
+      "latex": "",
+      "voice": "从 −2 到 3 积分绝对值函数 abs(x)，结果？",
+      "enVoice": "Integral of abs(x) from −2 to 3?",
+      "answer": "13/2",
+      "tags": [
+        "代数",
+        "微积分"
+      ]
+    },
+    {
+      "id": "N4_10",
+      "level": 4,
+      "topic": "N4_10",
+      "text": "f(x)=ln(x)，其反函数在 1 处的导数？",
+      "en": "Derivative of the inverse of ln(x) at 1?",
+      "latex": "",
+      "voice": "f(x)=ln(x)，其反函数在 1 处的导数？",
+      "enVoice": "Derivative of the inverse of ln(x) at 1?",
+      "answer": "e",
+      "tags": [
+        "代数",
+        "微积分"
+      ]
+    },
+    {
+      "id": "N4_11",
+      "level": 4,
+      "topic": "N4_11",
+      "text": "f(x,y)=x²y³，在 (2,1) 处混合二阶偏导 fxy？",
+      "en": "Mixed derivative fxy at (2,1) of x²y³?",
+      "latex": "",
+      "voice": "f(x,y)=x²y³，在 (2,1) 处混合二阶偏导 fxy？",
+      "enVoice": "Mixed derivative fxy at (2,1) of x²y³?",
+      "answer": "12",
+      "tags": [
+        "微积分"
+      ]
+    },
+    {
+      "id": "N4_12",
+      "level": 4,
+      "topic": "N4_12",
+      "text": "曲线 y=x² 与 y=2x 围成的面积？",
+      "en": "Area enclosed by y=x² and y=2x?",
+      "latex": "",
+      "voice": "曲线 y=x² 与 y=2x 围成的面积？",
+      "enVoice": "Area enclosed by y=x² and y=2x?",
+      "answer": "4/3",
+      "tags": [
+        "几何",
+        "微积分"
+      ]
+    },
+    {
+      "id": "N4_13",
+      "level": 4,
+      "topic": "N4_13",
+      "text": "求从 0 到 π 的 x sin(x) 的积分。",
+      "en": "Integral of x sin(x) from 0 to π?",
+      "latex": "",
+      "voice": "求从 0 到 π 的 x sin(x) 的积分。",
+      "enVoice": "Integral of x sin(x) from 0 to π?",
+      "answer": "pi",
+      "tags": [
+        "微积分"
+      ]
+    },
+    {
+      "id": "N4_14",
+      "level": 4,
+      "topic": "N4_14",
+      "text": "求序列 n(√(n²+1)−n) 在正无穷的极限。",
+      "en": "Limit of n(√(n²+1)−n) at positive infinity?",
+      "latex": "",
+      "voice": "求序列 n(√(n²+1)−n) 在正无穷的极限。",
+      "enVoice": "Limit of n(√(n²+1)−n) at positive infinity?",
+      "answer": "1/2",
+      "tags": [
+        "微积分"
+      ]
+    },
+    {
+      "id": "N4_15",
+      "level": 4,
+      "topic": "N4_15",
+      "text": "求由 (2,1) 在 (1,1) 上的正交投影的第一坐标。",
+      "en": "First coordinate of the projection of (2,1) onto (1,1)?",
+      "latex": "",
+      "voice": "求由 (2,1) 在 (1,1) 上的正交投影的第一坐标。",
+      "enVoice": "First coordinate of the projection of (2,1) onto (1,1)?",
+      "answer": "3/2",
+      "tags": [
+        "线性代数"
+      ]
+    },
+    {
+      "id": "N5_1",
+      "level": 5,
+      "topic": "N5_1",
+      "text": "均匀独立地在单位区间取两个数，较大者期望？",
+      "en": "Expected maximum of two independent uniform draws on [0,1]?",
+      "latex": "",
+      "voice": "均匀独立地在单位区间取两个数，较大者期望？",
+      "enVoice": "Expected maximum of two independent uniform draws on [0,1]?",
+      "answer": "2/3",
+      "tags": [
+        "概率统计"
+      ]
+    },
+    {
+      "id": "N5_2",
+      "level": 5,
+      "topic": "N5_2",
+      "text": "公平硬币抛到连续两次正面为止，期望抛几次？",
+      "en": "Expected fair coin tosses until two consecutive heads?",
+      "latex": "",
+      "voice": "公平硬币抛到连续两次正面为止，期望抛几次？",
+      "enVoice": "Expected fair coin tosses until two consecutive heads?",
+      "answer": "6",
+      "tags": [
+        "概率统计"
+      ]
+    },
+    {
+      "id": "N5_3",
+      "level": 5,
+      "topic": "N5_3",
+      "text": "三阶矩阵 A 秩为 2，求其伴随矩阵的秩。",
+      "en": "Rank of adjugate of a rank-two 3 by 3 matrix?",
+      "latex": "",
+      "voice": "三阶矩阵 A 秩为 2，求其伴随矩阵的秩。",
+      "enVoice": "Rank of adjugate of a rank-two 3 by 3 matrix?",
+      "answer": "1",
+      "tags": [
+        "线性代数"
+      ]
+    },
+    {
+      "id": "N5_4",
+      "level": 5,
+      "topic": "N5_4",
+      "text": "求 sin(x²) 在原点的六阶导数。",
+      "en": "Sixth derivative of sin(x²) at zero?",
+      "latex": "",
+      "voice": "求 sin(x²) 在原点的六阶导数。",
+      "enVoice": "Sixth derivative of sin(x²) at zero?",
+      "answer": "-120",
+      "tags": [
+        "微积分"
+      ]
+    },
+    {
+      "id": "N5_5",
+      "level": 5,
+      "topic": "N5_5",
+      "text": "求极坐标曲线 r=1+cos θ 围成的面积。",
+      "en": "Area enclosed by r=1+cos θ?",
+      "latex": "",
+      "voice": "求极坐标曲线 r=1+cos θ 围成的面积。",
+      "enVoice": "Area enclosed by r=1+cos θ?",
+      "answer": "3*pi/2",
+      "tags": [
+        "几何",
+        "微积分"
+      ]
+    },
+    {
+      "id": "N5_6",
+      "level": 5,
+      "topic": "N5_6",
+      "text": "向量场 (−y,x) 沿单位圆逆时针一周的环流？",
+      "en": "Counterclockwise circulation of (−y,x) around the unit circle?",
+      "latex": "",
+      "voice": "向量场 (−y,x) 沿单位圆逆时针一周的环流？",
+      "enVoice": "Counterclockwise circulation of (−y,x) around the unit circle?",
+      "answer": "2*pi",
+      "tags": [
+        "几何",
+        "线性代数"
+      ]
+    },
+    {
+      "id": "N5_7",
+      "level": 5,
+      "topic": "N5_7",
+      "text": "求微分方程 y′=1+y²，y(0)=0 的正向最大存在时间。",
+      "en": "Forward lifetime of y′=1+y² with y(0)=0?",
+      "latex": "",
+      "voice": "求微分方程 y′=1+y²，y(0)=0 的正向最大存在时间。",
+      "enVoice": "Forward lifetime of y′=1+y² with y(0)=0?",
+      "answer": "pi/2",
+      "tags": [
+        "代数",
+        "最优化",
+        "微积分"
+      ]
+    },
+    {
+      "id": "N5_8",
+      "level": 5,
+      "topic": "N5_8",
+      "text": "三维空间中 x+y+z=1 上 x²+y²+z² 的最小值？",
+      "en": "Minimum x²+y²+z² on x+y+z=1?",
+      "latex": "",
+      "voice": "三维空间中 x+y+z=1 上 x²+y²+z² 的最小值？",
+      "enVoice": "Minimum x²+y²+z² on x+y+z=1?",
+      "answer": "1/3",
+      "tags": [
+        "最优化"
+      ]
+    },
+    {
+      "id": "N5_9",
+      "level": 5,
+      "topic": "N5_9",
+      "text": "级数 Σ n! xⁿ 的收敛半径？",
+      "en": "Radius of convergence of Σ n! xⁿ?",
+      "latex": "",
+      "voice": "级数 Σ n! xⁿ 的收敛半径？",
+      "enVoice": "Radius of convergence of Σ n! xⁿ?",
+      "answer": "0",
+      "tags": [
+        "级数与数列"
+      ]
+    },
+    {
+      "id": "N5_10",
+      "level": 5,
+      "topic": "N5_10",
+      "text": "5 对夫妻随机坐成一排，相邻夫妻对数的期望？",
+      "en": "Five couples in a random row. Expected number of adjacent couples?",
+      "latex": "",
+      "voice": "5 对夫妻随机坐成一排，相邻夫妻对数的期望？",
+      "enVoice": "Five couples in a random row. Expected number of adjacent couples?",
+      "answer": "1",
+      "tags": [
+        "概率统计"
+      ]
+    },
+    {
+      "id": "N5_11",
+      "level": 5,
+      "topic": "N5_11",
+      "text": "在正半轴上积分 x³ exp(−x²)。",
+      "en": "Integral of x³ exp(−x²) from zero to infinity?",
+      "latex": "",
+      "voice": "在正半轴上积分 x³ exp(−x²)。",
+      "enVoice": "Integral of x³ exp(−x²) from zero to infinity?",
+      "answer": "1/2",
+      "tags": [
+        "微积分"
+      ]
+    },
+    {
+      "id": "N5_12",
+      "level": 5,
+      "topic": "N5_12",
+      "text": "求从 0 到 1 的 ln²x 的积分。",
+      "en": "Integral of ln²x from zero to one?",
+      "latex": "",
+      "voice": "求从 0 到 1 的 ln²x 的积分。",
+      "enVoice": "Integral of ln²x from zero to one?",
+      "answer": "2",
+      "tags": [
+        "微积分"
+      ]
+    },
+    {
+      "id": "N5_13",
+      "level": 5,
+      "topic": "N5_13",
+      "text": "把 4 封信随机装入 4 个对应信封，全部装错的概率？",
+      "en": "Four letters randomly placed in four matching envelopes. Probability none matches?",
+      "latex": "",
+      "voice": "把 4 封信随机装入 4 个对应信封，全部装错的概率？",
+      "enVoice": "Four letters randomly placed in four matching envelopes. Probability none matches?",
+      "answer": "3/8",
+      "tags": [
+        "概率统计"
+      ]
+    },
+    {
+      "id": "N5_14",
+      "level": 5,
+      "topic": "N5_14",
+      "text": "A 是 4 阶矩阵，全体元素为 1。求 det(I+A)。",
+      "en": "A is the all-ones matrix of order 4. Find det(I+A).",
+      "latex": "",
+      "voice": "A 是 4 阶矩阵，全体元素为 1。求 det(I+A)。",
+      "enVoice": "A is the all-ones matrix of order 4. Find det(I+A).",
+      "answer": "5",
+      "tags": [
+        "线性代数"
+      ]
+    },
+    {
+      "id": "N6_1",
+      "level": 6,
+      "topic": "N6_1",
+      "text": "均匀随机排列 10 个数，循环个数为 1 的概率？",
+      "en": "Probability a uniform permutation of 10 objects has one cycle?",
+      "latex": "",
+      "voice": "均匀随机排列 10 个数，循环个数为 1 的概率？",
+      "enVoice": "Probability a uniform permutation of 10 objects has one cycle?",
+      "answer": "1/10",
+      "tags": [
+        "概率统计",
+        "组合"
+      ]
+    },
+    {
+      "id": "N6_2",
+      "level": 6,
+      "topic": "N6_2",
+      "text": "求 Γ(7/2) 除以 √π。",
+      "en": "Evaluate Gamma(7/2) divided by sqrt(pi).",
+      "latex": "",
+      "voice": "求 Γ(7/2) 除以 √π。",
+      "enVoice": "Evaluate Gamma(7/2) divided by sqrt(pi).",
+      "answer": "15/8",
+      "tags": [
+        "高等数学"
+      ]
+    },
+    {
+      "id": "N6_3",
+      "level": 6,
+      "topic": "N6_3",
+      "text": "在 [0,1] 上求 x^x 的最小值，规定 0^0=1。",
+      "en": "Minimum x^x on [0,1] with 0^0=1?",
+      "latex": "",
+      "voice": "在 [0,1] 上求 x^x 的最小值，规定 0^0=1。",
+      "enVoice": "Minimum x^x on [0,1] with 0^0=1?",
+      "answer": "exp(-1/e)",
+      "tags": [
+        "代数",
+        "最优化"
+      ]
+    },
+    {
+      "id": "N6_4",
+      "level": 6,
+      "topic": "N6_4",
+      "text": "求正整数 n 的 1/(4n²−1) 之和。",
+      "en": "Sum 1/(4n²−1) over positive integers n.",
+      "latex": "",
+      "voice": "求正整数 n 的 1/(4n²−1) 之和。",
+      "enVoice": "Sum 1/(4n²−1) over positive integers n.",
+      "answer": "1/2",
+      "tags": [
+        "数论"
+      ]
+    },
+    {
+      "id": "N6_5",
+      "level": 6,
+      "topic": "N6_5",
+      "text": "在单位正方形随机均匀取一点，横纵坐标乘积小于 1/2 的概率？",
+      "en": "Chance that a uniform point in the unit square has product of coordinates below 1/2?",
+      "latex": "",
+      "voice": "在单位正方形随机均匀取一点，横纵坐标乘积小于 1/2 的概率？",
+      "enVoice": "Chance that a uniform point in the unit square has product of coordinates below 1/2?",
+      "answer": "(1+ln(2))/2",
+      "tags": [
+        "概率统计"
+      ]
+    },
+    {
+      "id": "N6_6",
+      "level": 6,
+      "topic": "T7_1",
+      "text": "实 4 阶反对称矩阵空间维数？",
+      "en": "Dimension of the space of real skew symmetric matrices of order four?",
+      "latex": "",
+      "voice": "实 4 阶反对称矩阵空间维数？",
+      "enVoice": "Dimension of the space of real skew symmetric matrices of order four?",
+      "answer": "6",
+      "tags": [
+        "线性代数"
+      ]
+    },
+    {
+      "id": "N6_7",
+      "level": 6,
+      "topic": "N6_7",
+      "text": "泊松过程强度 3，已知第一小时共 5 次，前 20 分钟无事件概率？",
+      "en": "Rate 3 Poisson process with 5 arrivals in one hour. Probability none in first 20 minutes?",
+      "latex": "",
+      "voice": "泊松过程强度 3，已知第一小时共 5 次，前 20 分钟无事件概率？",
+      "enVoice": "Rate 3 Poisson process with 5 arrivals in one hour. Probability none in first 20 minutes?",
+      "answer": "32/243",
+      "tags": [
+        "概率统计",
+        "随机过程"
+      ]
+    },
+    {
+      "id": "N6_8",
+      "level": 6,
+      "topic": "N6_8",
+      "text": "对称随机游走从 3 出发，先到 10 后到 0 的概率？",
+      "en": "Simple symmetric walk from 3. Chance of hitting 10 before 0?",
+      "latex": "",
+      "voice": "对称随机游走从 3 出发，先到 10 后到 0 的概率？",
+      "enVoice": "Simple symmetric walk from 3. Chance of hitting 10 before 0?",
+      "answer": "3/10",
+      "tags": [
+        "概率统计",
+        "随机过程"
+      ]
+    },
+    {
+      "id": "N6_9",
+      "level": 6,
+      "topic": "N6_9",
+      "text": "取 f(x)=x²，区间 [−π,π] 的实傅里叶级数中 cos(2x) 系数？",
+      "en": "Coefficient of cos(2x) for x² on [−π,π]?",
+      "latex": "",
+      "voice": "取 f(x)=x²，区间 [−π,π] 的实傅里叶级数中 cos(2x) 系数？",
+      "enVoice": "Coefficient of cos(2x) for x² on [−π,π]?",
+      "answer": "1",
+      "tags": [
+        "级数与数列"
+      ]
+    },
+    {
+      "id": "N6_10",
+      "level": 6,
+      "topic": "N6_10",
+      "text": "把 x² 正交投影到 L²[0,1] 中一次及以下多项式，常数项？",
+      "en": "Constant term of best affine fit to x² in L²[0,1]?",
+      "latex": "",
+      "voice": "把 x² 正交投影到 L²[0,1] 中一次及以下多项式，常数项？",
+      "enVoice": "Constant term of best affine fit to x² in L²[0,1]?",
+      "answer": "-1/6",
+      "tags": [
+        "代数",
+        "线性代数",
+        "泛函分析"
+      ]
+    },
+    {
+      "id": "N6_11",
+      "level": 6,
+      "topic": "N6_11",
+      "text": "求从 0 到 1 的 x²(1−x)³ 的积分。",
+      "en": "Integral of x²(1−x)³ from 0 to 1?",
+      "latex": "",
+      "voice": "求从 0 到 1 的 x²(1−x)³ 的积分。",
+      "enVoice": "Integral of x²(1−x)³ from 0 to 1?",
+      "answer": "1/60",
+      "tags": [
+        "微积分"
+      ]
+    },
+    {
+      "id": "N6_12",
+      "level": 6,
+      "topic": "N6_12",
+      "text": "矩阵所有元素独立取等概率 ±1，阶数为 3。行列式平方期望？",
+      "en": "Expected squared determinant of 3 by 3 independent fair signs?",
+      "latex": "",
+      "voice": "矩阵所有元素独立取等概率 ±1，阶数为 3。行列式平方期望？",
+      "enVoice": "Expected squared determinant of 3 by 3 independent fair signs?",
+      "answer": "6",
+      "tags": [
+        "概率统计",
+        "线性代数"
+      ]
+    },
+    {
+      "id": "N6_13",
+      "level": 6,
+      "topic": "N6_13",
+      "text": "求 n! 的末尾零数除以 n 在正无穷的极限。",
+      "en": "Limiting ratio of trailing decimal zeros of n! to n?",
+      "latex": "",
+      "voice": "求 n! 的末尾零数除以 n 在正无穷的极限。",
+      "enVoice": "Limiting ratio of trailing decimal zeros of n! to n?",
+      "answer": "1/4",
+      "tags": [
+        "微积分"
+      ]
+    },
+    {
+      "id": "N7_1",
+      "level": 7,
+      "topic": "N7_1",
+      "text": "5 阶复幂零矩阵在相似意义下有几类？",
+      "en": "Similarity classes of nilpotent complex matrices of order 5?",
+      "latex": "",
+      "voice": "5 阶复幂零矩阵在相似意义下有几类？",
+      "enVoice": "Similarity classes of nilpotent complex matrices of order 5?",
+      "answer": "7",
+      "tags": [
+        "组合",
+        "线性代数"
+      ]
+    },
+    {
+      "id": "N7_2",
+      "level": 7,
+      "topic": "N7_2",
+      "text": "二元域上可逆 3 阶矩阵个数？",
+      "en": "Invertible 3 by 3 matrices over the field of two elements?",
+      "latex": "",
+      "voice": "二元域上可逆 3 阶矩阵个数？",
+      "enVoice": "Invertible 3 by 3 matrices over the field of two elements?",
+      "answer": "168",
+      "tags": [
+        "线性代数"
+      ]
+    },
+    {
+      "id": "N7_3",
+      "level": 7,
+      "topic": "N7_3",
+      "text": "圆周上独立均匀选 4 点，能被同一半圆覆盖的概率？",
+      "en": "Four independent uniform points on a circle. Chance one semicircle covers all?",
+      "latex": "",
+      "voice": "圆周上独立均匀选 4 点，能被同一半圆覆盖的概率？",
+      "enVoice": "Four independent uniform points on a circle. Chance one semicircle covers all?",
+      "answer": "1/2",
+      "tags": [
+        "几何",
+        "概率统计",
+        "拓扑与几何"
+      ]
+    },
+    {
+      "id": "N7_4",
+      "level": 7,
+      "topic": "N7_4",
+      "text": "4 个顶点的完全图有多少棵生成树？",
+      "en": "Spanning trees of the complete graph on four vertices?",
+      "latex": "",
+      "voice": "4 个顶点的完全图有多少棵生成树？",
+      "enVoice": "Spanning trees of the complete graph on four vertices?",
+      "answer": "16",
+      "tags": [
+        "组合",
+        "图论"
+      ]
+    },
+    {
+      "id": "N7_5",
+      "level": 7,
+      "topic": "N7_5",
+      "text": "标准正态 X 的绝对值的期望？",
+      "en": "Expected absolute value of a standard normal?",
+      "latex": "",
+      "voice": "标准正态 X 的绝对值的期望？",
+      "enVoice": "Expected absolute value of a standard normal?",
+      "answer": "sqrt(2*pi)/pi",
+      "tags": [
+        "概率统计"
+      ]
+    },
+    {
+      "id": "N7_6",
+      "level": 7,
+      "topic": "N7_6",
+      "text": "在 L²[0,1] 上乘以 x 的算子有几个特征值？",
+      "en": "Number of eigenvalues of multiplication by x on L²[0,1]?",
+      "latex": "",
+      "voice": "在 L²[0,1] 上乘以 x 的算子有几个特征值？",
+      "enVoice": "Number of eigenvalues of multiplication by x on L²[0,1]?",
+      "answer": "0",
+      "tags": [
+        "组合",
+        "线性代数",
+        "泛函分析"
+      ]
+    },
+    {
+      "id": "N7_7",
+      "level": 7,
+      "topic": "N7_7",
+      "text": "单位圆内 z⁵+4z²+1 的零点数，计重数？",
+      "en": "Zeros of z⁵+4z²+1 inside the unit disk with multiplicity?",
+      "latex": "",
+      "voice": "单位圆内 z⁵+4z²+1 的零点数，计重数？",
+      "enVoice": "Zeros of z⁵+4z²+1 inside the unit disk with multiplicity?",
+      "answer": "2",
+      "tags": [
+        "几何"
+      ]
+    },
+    {
+      "id": "N7_8",
+      "level": 7,
+      "topic": "N7_8",
+      "text": "求复平方映射在 1+i 处的实雅可比行列式。",
+      "en": "Real Jacobian determinant of complex squaring at 1+i?",
+      "latex": "",
+      "voice": "求复平方映射在 1+i 处的实雅可比行列式。",
+      "enVoice": "Real Jacobian determinant of complex squaring at 1+i?",
+      "answer": "8",
+      "tags": [
+        "线性代数"
+      ]
+    },
+    {
+      "id": "N7_9",
+      "level": 7,
+      "topic": "N7_9",
+      "text": "求单位球面上从北极到赤道的测地距离。",
+      "en": "Geodesic distance from north pole to equator on the unit sphere?",
+      "latex": "",
+      "voice": "求单位球面上从北极到赤道的测地距离。",
+      "enVoice": "Geodesic distance from north pole to equator on the unit sphere?",
+      "answer": "pi/2",
+      "tags": [
+        "几何"
+      ]
+    },
+    {
+      "id": "N7_10",
+      "level": 7,
+      "topic": "N7_10",
+      "text": "三维实空间中二次齐次调和多项式空间维数？",
+      "en": "Dimension of real homogeneous harmonic quadratics in three variables?",
+      "latex": "",
+      "voice": "三维实空间中二次齐次调和多项式空间维数？",
+      "enVoice": "Dimension of real homogeneous harmonic quadratics in three variables?",
+      "answer": "5",
+      "tags": [
+        "代数"
+      ]
+    },
+    {
+      "id": "N7_11",
+      "level": 7,
+      "topic": "N7_11",
+      "text": "四维闭球半径为 1，体积多少？",
+      "en": "Volume of the unit four-ball?",
+      "latex": "",
+      "voice": "四维闭球半径为 1，体积多少？",
+      "enVoice": "Volume of the unit four-ball?",
+      "answer": "pi^2/2",
+      "tags": [
+        "几何"
+      ]
+    },
+    {
+      "id": "N7_12",
+      "level": 7,
+      "topic": "N7_12",
+      "text": "从 0 到正无穷积分 sin(x)/x，取通常反常积分。",
+      "en": "Ordinary improper integral of sin(x)/x over the positive real axis?",
+      "latex": "",
+      "voice": "从 0 到正无穷积分 sin(x)/x，取通常反常积分。",
+      "enVoice": "Ordinary improper integral of sin(x)/x over the positive real axis?",
+      "answer": "pi/2",
+      "tags": [
+        "微积分"
+      ]
+    },
+    {
+      "id": "N7_13",
+      "level": 7,
+      "topic": "N7_13",
+      "text": "一维标准布朗运动从 0 出发，时刻 1 之前最后一次过零时刻的期望？",
+      "en": "Expected last zero before time 1 of standard Brownian motion from zero?",
+      "latex": "",
+      "voice": "一维标准布朗运动从 0 出发，时刻 1 之前最后一次过零时刻的期望？",
+      "enVoice": "Expected last zero before time 1 of standard Brownian motion from zero?",
+      "answer": "1/2",
+      "tags": [
+        "概率统计",
+        "随机过程"
+      ]
+    },
+    {
+      "id": "N7_14",
+      "level": 7,
+      "topic": "N7_14",
+      "text": "在 6 个元素的集合上有多少个恰含两个块的划分？",
+      "en": "Partitions of a six-element set into exactly two blocks?",
+      "latex": "",
+      "voice": "在 6 个元素的集合上有多少个恰含两个块的划分？",
+      "enVoice": "Partitions of a six-element set into exactly two blocks?",
+      "answer": "31",
+      "tags": [
+        "高等数学"
+      ]
+    },
+    {
+      "id": "N8_1",
+      "level": 8,
+      "topic": "N8_1",
+      "text": "实射影平面去掉一点后的基本群的秩？",
+      "en": "Rank of fundamental group of a punctured real projective plane?",
+      "latex": "",
+      "voice": "实射影平面去掉一点后的基本群的秩？",
+      "enVoice": "Rank of fundamental group of a punctured real projective plane?",
+      "answer": "1",
+      "tags": [
+        "线性代数",
+        "拓扑与几何"
+      ]
+    },
+    {
+      "id": "N8_2",
+      "level": 8,
+      "topic": "N8_2",
+      "text": "6 次对称群中所有换位的共轭类大小？",
+      "en": "Size of the conjugacy class of transpositions in S6?",
+      "latex": "",
+      "voice": "6 次对称群中所有换位的共轭类大小？",
+      "enVoice": "Size of the conjugacy class of transpositions in S6?",
+      "answer": "15",
+      "tags": [
+        "拓扑与几何"
+      ]
+    },
+    {
+      "id": "N8_3",
+      "level": 8,
+      "topic": "N8_3",
+      "text": "在复数域上，三次曲面光滑且位于射影三维空间，含几条直线？",
+      "en": "Lines on a smooth complex projective cubic surface?",
+      "latex": "",
+      "voice": "在复数域上，三次曲面光滑且位于射影三维空间，含几条直线？",
+      "enVoice": "Lines on a smooth complex projective cubic surface?",
+      "answer": "27",
+      "tags": [
+        "几何",
+        "组合",
+        "代数",
+        "复分析"
+      ]
+    },
+    {
+      "id": "N8_4",
+      "level": 8,
+      "topic": "N8_4",
+      "text": "亏格 3 的闭定向曲面上高斯曲率的总积分？",
+      "en": "Total Gaussian curvature of a closed orientable surface of genus 3?",
+      "latex": "",
+      "voice": "亏格 3 的闭定向曲面上高斯曲率的总积分？",
+      "enVoice": "Total Gaussian curvature of a closed orientable surface of genus 3?",
+      "answer": "-8*pi",
+      "tags": [
+        "几何",
+        "微积分",
+        "拓扑与几何"
+      ]
+    },
+    {
+      "id": "N8_5",
+      "level": 8,
+      "topic": "N8_5",
+      "text": "求 L¹[0,1] 上积分泛函 f ↦ ∫x²f(x)dx 的范数。",
+      "en": "Norm of the functional f ↦ ∫x²f(x)dx on L¹[0,1]?",
+      "latex": "",
+      "voice": "求 L¹[0,1] 上积分泛函 f ↦ ∫x²f(x)dx 的范数。",
+      "enVoice": "Norm of the functional f ↦ ∫x²f(x)dx on L¹[0,1]?",
+      "answer": "1",
+      "tags": [
+        "微积分",
+        "泛函分析"
+      ]
+    },
+    {
+      "id": "N8_6",
+      "level": 8,
+      "topic": "N8_6",
+      "text": "单位圆盘上调和函数的边值是 cos²θ，圆心值？",
+      "en": "Harmonic extension of cos²θ on the unit disk. Value at center?",
+      "latex": "",
+      "voice": "单位圆盘上调和函数的边值是 cos²θ，圆心值？",
+      "enVoice": "Harmonic extension of cos²θ on the unit disk. Value at center?",
+      "answer": "1/2",
+      "tags": [
+        "几何",
+        "代数"
+      ]
+    },
+    {
+      "id": "N8_7",
+      "level": 8,
+      "topic": "N8_7",
+      "text": "5 阶复矩阵有 5 个互异特征值。相似轨道复维数？",
+      "en": "Complex dimension of conjugacy orbit of a 5 by 5 matrix with distinct eigenvalues?",
+      "latex": "",
+      "voice": "5 阶复矩阵有 5 个互异特征值。相似轨道复维数？",
+      "enVoice": "Complex dimension of conjugacy orbit of a 5 by 5 matrix with distinct eigenvalues?",
+      "answer": "20",
+      "tags": [
+        "线性代数",
+        "拓扑与几何"
+      ]
+    },
+    {
+      "id": "N8_8",
+      "level": 8,
+      "topic": "N8_8",
+      "text": "把 [0,1] 中均匀分布与自身卷积 3 次（共 3 项相加），在 1 处密度？",
+      "en": "Density at 1 of the sum of three independent uniforms on [0,1]?",
+      "latex": "",
+      "voice": "把 [0,1] 中均匀分布与自身卷积 3 次（共 3 项相加），在 1 处密度？",
+      "enVoice": "Density at 1 of the sum of three independent uniforms on [0,1]?",
+      "answer": "1/2",
+      "tags": [
+        "概率统计"
+      ]
+    },
+    {
+      "id": "N8_9",
+      "level": 8,
+      "topic": "N5_2",
+      "text": "等概率抛硬币，首次出现正反正的期望等待次数？",
+      "en": "Expected tosses until HTH first occurs for a fair coin?",
+      "latex": "",
+      "voice": "等概率抛硬币，首次出现正反正的期望等待次数？",
+      "enVoice": "Expected tosses until HTH first occurs for a fair coin?",
+      "answer": "10",
+      "tags": [
+        "概率统计"
+      ]
+    },
+    {
+      "id": "N8_10",
+      "level": 8,
+      "topic": "N8_10",
+      "text": "二元域上首一不可约四次多项式有多少个？",
+      "en": "Monic irreducible quartics over the field with two elements?",
+      "latex": "",
+      "voice": "二元域上首一不可约四次多项式有多少个？",
+      "enVoice": "Monic irreducible quartics over the field with two elements?",
+      "answer": "3",
+      "tags": [
+        "代数"
+      ]
+    },
+    {
+      "id": "N8_11",
+      "level": 8,
+      "topic": "N8_11",
+      "text": "群 S₄ 的复不可约表示维数之和？",
+      "en": "Sum of dimensions of inequivalent complex irreducible representations of S4?",
+      "latex": "",
+      "voice": "群 S₄ 的复不可约表示维数之和？",
+      "enVoice": "Sum of dimensions of inequivalent complex irreducible representations of S4?",
+      "answer": "10",
+      "tags": [
+        "拓扑与几何"
+      ]
+    },
+    {
+      "id": "N8_12",
+      "level": 8,
+      "topic": "N8_12",
+      "text": "三次正则树上简单随机游走从根出发，正时间返回根的概率？",
+      "en": "Probability of ever returning to the root on the infinite 3-regular tree for simple random walk?",
+      "latex": "",
+      "voice": "三次正则树上简单随机游走从根出发，正时间返回根的概率？",
+      "enVoice": "Probability of ever returning to the root on the infinite 3-regular tree for simple random walk?",
+      "answer": "1/2",
+      "tags": [
+        "概率统计",
+        "图论",
+        "随机过程"
+      ]
+    },
+    {
+      "id": "N8_13",
+      "level": 8,
+      "topic": "N8_13",
+      "text": "5 维欧氏空间格拉斯曼流形 Gr(2,5) 的实维数？",
+      "en": "Real dimension of the Grassmannian of 2-planes in real 5-space?",
+      "latex": "",
+      "voice": "5 维欧氏空间格拉斯曼流形 Gr(2,5) 的实维数？",
+      "enVoice": "Real dimension of the Grassmannian of 2-planes in real 5-space?",
+      "answer": "6",
+      "tags": [
+        "拓扑与几何"
+      ]
+    },
+    {
+      "id": "N8_14",
+      "level": 8,
+      "topic": "N8_14",
+      "text": "求从 0 到 1 的标准布朗运动积分的方差。",
+      "en": "Variance of the time integral of standard Brownian motion from 0 to 1?",
+      "latex": "",
+      "voice": "求从 0 到 1 的标准布朗运动积分的方差。",
+      "enVoice": "Variance of the time integral of standard Brownian motion from 0 to 1?",
+      "answer": "1/3",
+      "tags": [
+        "概率统计",
+        "微积分",
+        "随机过程"
+      ]
+    },
+    {
+      "id": "N9_1",
+      "level": 9,
+      "topic": "N9_1",
+      "text": "紧亏格 4 黎曼曲面上全纯二次微分空间复维数？",
+      "en": "Dimension of holomorphic quadratic differentials on a compact genus-four curve?",
+      "latex": "",
+      "voice": "紧亏格 4 黎曼曲面上全纯二次微分空间复维数？",
+      "enVoice": "Dimension of holomorphic quadratic differentials on a compact genus-four curve?",
+      "answer": "9",
+      "tags": [
+        "几何",
+        "微积分",
+        "复分析",
+        "拓扑与几何"
+      ]
+    },
+    {
+      "id": "N9_2",
+      "level": 9,
+      "topic": "N9_2",
+      "text": "标准二维球面上正拉普拉斯算子特征值 12 的重数？",
+      "en": "Multiplicity of eigenvalue 12 of the positive Laplacian on the unit two-sphere?",
+      "latex": "",
+      "voice": "标准二维球面上正拉普拉斯算子特征值 12 的重数？",
+      "enVoice": "Multiplicity of eigenvalue 12 of the positive Laplacian on the unit two-sphere?",
+      "answer": "7",
+      "tags": [
+        "几何",
+        "线性代数",
+        "泛函分析"
+      ]
+    },
+    {
+      "id": "N9_3",
+      "level": 9,
+      "topic": "N9_3",
+      "text": "实数轴上算子 −d²/dx²+x² 的最低特征值？",
+      "en": "Lowest eigenvalue of −d²/dx²+x² on the real line?",
+      "latex": "",
+      "voice": "实数轴上算子 −d²/dx²+x² 的最低特征值？",
+      "enVoice": "Lowest eigenvalue of −d²/dx²+x² on the real line?",
+      "answer": "1",
+      "tags": [
+        "线性代数",
+        "泛函分析"
+      ]
+    },
+    {
+      "id": "N9_4",
+      "level": 9,
+      "topic": "N9_4",
+      "text": "从 0 出发的标准布朗运动，首次到达 1 的时间 τ，求 E[exp(−2τ)]。",
+      "en": "Standard Brownian motion from zero first hits 1 at τ. Find E[exp(−2τ)].",
+      "latex": "",
+      "voice": "从 0 出发的标准布朗运动，首次到达 1 的时间 τ，求 E[exp(−2τ)]。",
+      "enVoice": "Standard Brownian motion from zero first hits 1 at τ. Find E[exp(−2τ)].",
+      "answer": "exp(-2)",
+      "tags": [
+        "概率统计",
+        "随机过程"
+      ]
+    },
+    {
+      "id": "N9_5",
+      "level": 9,
+      "topic": "N9_5",
+      "text": "复射影平面上切丛第二陈数？",
+      "en": "Second Chern number of the tangent bundle of the complex projective plane?",
+      "latex": "",
+      "voice": "复射影平面上切丛第二陈数？",
+      "enVoice": "Second Chern number of the tangent bundle of the complex projective plane?",
+      "answer": "3",
+      "tags": [
+        "拓扑与几何"
+      ]
+    },
+    {
+      "id": "N9_6",
+      "level": 9,
+      "topic": "N9_6",
+      "text": "复椭圆曲线上乘 7 映射的次数？",
+      "en": "Degree of multiplication by 7 on a complex elliptic curve?",
+      "latex": "",
+      "voice": "复椭圆曲线上乘 7 映射的次数？",
+      "enVoice": "Degree of multiplication by 7 on a complex elliptic curve?",
+      "answer": "49",
+      "tags": [
+        "几何"
+      ]
+    },
+    {
+      "id": "N9_7",
+      "level": 9,
+      "topic": "N9_7",
+      "text": "三维单位球内以原点为极点的负拉普拉斯 Dirichlet 格林函数在半径 1/2 处的值？",
+      "en": "Dirichlet Green function for minus Laplacian on the unit 3-ball with pole at zero, at radius 1/2?",
+      "latex": "",
+      "voice": "三维单位球内以原点为极点的负拉普拉斯 Dirichlet 格林函数在半径 1/2 处的值？",
+      "enVoice": "Dirichlet Green function for minus Laplacian on the unit 3-ball with pole at zero, at radius 1/2?",
+      "answer": "1/(4*pi)",
+      "tags": [
+        "几何",
+        "代数"
+      ]
+    },
+    {
+      "id": "N9_8",
+      "level": 9,
+      "topic": "N9_8",
+      "text": "算子 f ↦ f′ 从圆周 H¹ 到 L² 的 Fredholm 指数？",
+      "en": "Fredholm index of differentiation from H¹ to L² on the circle?",
+      "latex": "",
+      "voice": "算子 f ↦ f′ 从圆周 H¹ 到 L² 的 Fredholm 指数？",
+      "enVoice": "Fredholm index of differentiation from H¹ to L² on the circle?",
+      "answer": "0",
+      "tags": [
+        "几何",
+        "泛函分析"
+      ]
+    },
+    {
+      "id": "N9_9",
+      "level": 9,
+      "topic": "N9_9",
+      "text": "在复射影直线上 O(−5) 的一阶层上同调维数？",
+      "en": "Dimension of H¹ of O(−5) on the complex projective line?",
+      "latex": "",
+      "voice": "在复射影直线上 O(−5) 的一阶层上同调维数？",
+      "enVoice": "Dimension of H¹ of O(−5) on the complex projective line?",
+      "answer": "4",
+      "tags": [
+        "代数",
+        "拓扑与几何"
+      ]
+    },
+    {
+      "id": "N9_10",
+      "level": 9,
+      "topic": "N9_10",
+      "text": "平面单位圆盘上的 Dirichlet 热迹乘以 t 在 t 趋于 0 正侧时的极限？",
+      "en": "Limit of t times the Dirichlet heat trace on the unit disk as t decreases to zero?",
+      "latex": "",
+      "voice": "平面单位圆盘上的 Dirichlet 热迹乘以 t 在 t 趋于 0 正侧时的极限？",
+      "enVoice": "Limit of t times the Dirichlet heat trace on the unit disk as t decreases to zero?",
+      "answer": "1/4",
+      "tags": [
+        "几何",
+        "微积分"
+      ]
+    },
+    {
+      "id": "N9_11",
+      "level": 9,
+      "topic": "N9_11",
+      "text": "标准布朗桥在时刻 1/3 与 2/3 的协方差？",
+      "en": "Covariance of a standard unit Brownian bridge at 1/3 and 2/3?",
+      "latex": "",
+      "voice": "标准布朗桥在时刻 1/3 与 2/3 的协方差？",
+      "enVoice": "Covariance of a standard unit Brownian bridge at 1/3 and 2/3?",
+      "answer": "1/9",
+      "tags": [
+        "概率统计",
+        "随机过程"
+      ]
+    },
+    {
+      "id": "N9_12",
+      "level": 9,
+      "topic": "N9_12",
+      "text": "二维环面到自身的线性映射 diag(2,3) 的不动点数？",
+      "en": "Fixed points of diag(2,3) on the standard two-torus?",
+      "latex": "",
+      "voice": "二维环面到自身的线性映射 diag(2,3) 的不动点数？",
+      "enVoice": "Fixed points of diag(2,3) on the standard two-torus?",
+      "answer": "2",
+      "tags": [
+        "拓扑与几何"
+      ]
+    },
+    {
+      "id": "N9_13",
+      "level": 9,
+      "topic": "N9_13",
+      "text": "完全旗流形 U(4)/U(1)⁴ 的欧拉示性数？",
+      "en": "Euler characteristic of U(4)/U(1)⁴?",
+      "latex": "",
+      "voice": "完全旗流形 U(4)/U(1)⁴ 的欧拉示性数？",
+      "enVoice": "Euler characteristic of U(4)/U(1)⁴?",
+      "answer": "24",
+      "tags": [
+        "拓扑与几何"
+      ]
+    },
+    {
+      "id": "N9_14",
+      "level": 9,
+      "topic": "N9_14",
+      "text": "求 5 阶实特殊正交群的基本群阶数。",
+      "en": "Order of the fundamental group of SO(5)?",
+      "latex": "",
+      "voice": "求 5 阶实特殊正交群的基本群阶数。",
+      "enVoice": "Order of the fundamental group of SO(5)?",
+      "answer": "2",
+      "tags": [
+        "线性代数",
+        "拓扑与几何"
+      ]
+    },
+    {
+      "id": "N10_1",
+      "level": 10,
+      "topic": "N10_1",
+      "text": "光滑复 K3 曲面的第二 Betti 数？",
+      "en": "Second Betti number of a smooth complex K3 surface?",
+      "latex": "",
+      "voice": "光滑复 K3 曲面的第二 Betti 数？",
+      "enVoice": "Second Betti number of a smooth complex K3 surface?",
+      "answer": "22",
+      "tags": [
+        "几何",
+        "拓扑与几何"
+      ]
+    },
+    {
+      "id": "N10_2",
+      "level": 10,
+      "topic": "N10_2",
+      "text": "光滑复平面六次曲线的亏格？",
+      "en": "Genus of a smooth complex plane sextic?",
+      "latex": "",
+      "voice": "光滑复平面六次曲线的亏格？",
+      "enVoice": "Genus of a smooth complex plane sextic?",
+      "answer": "10",
+      "tags": [
+        "复分析"
+      ]
+    },
+    {
+      "id": "N10_3",
+      "level": 10,
+      "topic": "N10_3",
+      "text": "复射影三维空间中一般位置的四条直线有几条公共截线？",
+      "en": "Lines in complex projective 3-space meeting four general lines?",
+      "latex": "",
+      "voice": "复射影三维空间中一般位置的四条直线有几条公共截线？",
+      "enVoice": "Lines in complex projective 3-space meeting four general lines?",
+      "answer": "2",
+      "tags": [
+        "组合",
+        "代数",
+        "拓扑与几何"
+      ]
+    },
+    {
+      "id": "N10_4",
+      "level": 10,
+      "topic": "N10_4",
+      "text": "映射 S³ 到 S³ 的次数为 −3，其 Lefschetz 数？",
+      "en": "Lefschetz number of a degree −3 self-map of S³?",
+      "latex": "",
+      "voice": "映射 S³ 到 S³ 的次数为 −3，其 Lefschetz 数？",
+      "enVoice": "Lefschetz number of a degree −3 self-map of S³?",
+      "answer": "4",
+      "tags": [
+        "高等数学"
+      ]
+    },
+    {
+      "id": "N10_5",
+      "level": 10,
+      "topic": "N10_5",
+      "text": "单位圆盘 Bergman 空间使用普通面积测度，原点再生核的对角值？",
+      "en": "Diagonal Bergman kernel at zero on the unit disk with ordinary area measure?",
+      "latex": "",
+      "voice": "单位圆盘 Bergman 空间使用普通面积测度，原点再生核的对角值？",
+      "enVoice": "Diagonal Bergman kernel at zero on the unit disk with ordinary area measure?",
+      "answer": "1/pi",
+      "tags": [
+        "几何",
+        "微积分"
+      ]
+    },
+    {
+      "id": "N10_6",
+      "level": 10,
+      "topic": "N10_6",
+      "text": "三维实射影空间与自身的连通和中，连通二重覆盖按底空间上的同构分类，共有几类？",
+      "en": "How many connected double covers of the connected sum of two real projective 3-spaces are there up to isomorphism over the base?",
+      "latex": "",
+      "voice": "三维实射影空间与自身的连通和中，连通二重覆盖按底空间上的同构分类，共有几类？",
+      "enVoice": "How many connected double covers of the connected sum of two real projective 3-spaces are there up to isomorphism over the base?",
+      "answer": "3",
+      "tags": [
+        "组合",
+        "拓扑与几何"
+      ]
+    },
+    {
+      "id": "N10_7",
+      "level": 10,
+      "topic": "N10_7",
+      "text": "全模群权 24 全纯尖点形式空间复维数？",
+      "en": "Dimension of holomorphic cusp forms of weight 24 for the full modular group?",
+      "latex": "",
+      "voice": "全模群权 24 全纯尖点形式空间复维数？",
+      "enVoice": "Dimension of holomorphic cusp forms of weight 24 for the full modular group?",
+      "answer": "2",
+      "tags": [
+        "复分析",
+        "拓扑与几何"
+      ]
+    },
+    {
+      "id": "N10_8",
+      "level": 10,
+      "topic": "N10_8",
+      "text": "取五边形的五条边以及全部对角线所成的抽象图，忽略交叉点。它的无环定向有多少种，按固定顶点标号计？",
+      "en": "Count acyclic orientations on the labeled graph of the sides and diagonals of a pentagon, ignoring crossings.",
+      "latex": "",
+      "voice": "取五边形的五条边以及全部对角线所成的抽象图，忽略交叉点。它的无环定向有多少种，按固定顶点标号计？",
+      "enVoice": "Count acyclic orientations on the labeled graph of the sides and diagonals of a pentagon, ignoring crossings.",
+      "answer": "120",
+      "tags": [
+        "几何",
+        "组合"
+      ]
+    },
+    {
+      "id": "N10_9",
+      "level": 10,
+      "topic": "N10_9",
+      "text": "复射影三维空间上 O(3) 的全局截面空间维数？",
+      "en": "Dimension of global sections of O(3) on complex projective 3-space?",
+      "latex": "",
+      "voice": "复射影三维空间上 O(3) 的全局截面空间维数？",
+      "enVoice": "Dimension of global sections of O(3) on complex projective 3-space?",
+      "answer": "20",
+      "tags": [
+        "拓扑与几何"
+      ]
+    },
+    {
+      "id": "N10_10",
+      "level": 10,
+      "topic": "N10_10",
+      "text": "二维球面切丛的零截面在其总空间中的自交数，取自然定向？",
+      "en": "Self-intersection of the zero section of the tangent bundle of S² with natural orientations?",
+      "latex": "",
+      "voice": "二维球面切丛的零截面在其总空间中的自交数，取自然定向？",
+      "enVoice": "Self-intersection of the zero section of the tangent bundle of S² with natural orientations?",
+      "answer": "2",
+      "tags": [
+        "几何"
+      ]
+    },
+    {
+      "id": "N10_11",
+      "level": 10,
+      "topic": "N10_11",
+      "text": "实维 4 的标准复射影平面的相交形式的符号差？",
+      "en": "Signature of the intersection form of the complex projective plane with complex orientation?",
+      "latex": "",
+      "voice": "实维 4 的标准复射影平面的相交形式的符号差？",
+      "enVoice": "Signature of the intersection form of the complex projective plane with complex orientation?",
+      "answer": "1",
+      "tags": [
+        "拓扑与几何"
+      ]
+    },
+    {
+      "id": "N10_12",
+      "level": 10,
+      "topic": "N10_12",
+      "text": "标准复二维环面上 (1,1) 型 Dolbeault 上同调的复维数？",
+      "en": "Complex dimension of Dolbeault cohomology of type (1,1) of a complex two-torus?",
+      "latex": "",
+      "voice": "标准复二维环面上 (1,1) 型 Dolbeault 上同调的复维数？",
+      "enVoice": "Complex dimension of Dolbeault cohomology of type (1,1) of a complex two-torus?",
+      "answer": "4",
+      "tags": [
+        "拓扑与几何"
+      ]
+    },
+    {
+      "id": "R8",
+      "level": 11,
+      "topic": "R8",
+      "text": "将平面周期性分成单位面积的有界多边形，每条共边只计一次。最小单位面积边长总和的四次方是多少？",
+      "en": "Tile the plane periodically by bounded polygons of area one. Count shared edges once. What is the fourth power of the minimum edge length density?",
+      "latex": "",
+      "voice": "将平面周期性分成单位面积的有界多边形，每条共边只计一次。最小单位面积边长总和的四次方是多少？",
+      "enVoice": "Tile the plane periodically by bounded polygons of area one. Count shared edges once. What is the fourth power of the minimum edge length density?",
+      "answer": "12",
+      "source": {
+        "paper": "Hales, The Honeycomb Conjecture (2001)",
+        "url": "https://doi.org/10.1007/s004540010071",
+        "basis": "正六边形边长 s 满足 3√3 s²/2=1，单位面积边长为 3s，四次方为 12。"
+      },
+      "tags": [
+        "几何",
+        "最优化",
+        "微积分",
+        "论文题"
+      ]
+    },
+    {
+      "id": "R9",
+      "level": 11,
+      "topic": "R9",
+      "text": "三维空间中包围两个相等正体积的总面积最小双泡，三张界面沿交线两两所成的内角为多少度？",
+      "en": "In a least-area double bubble enclosing two equal positive volumes in three-space, what angle in degrees do adjacent sheets make along their junction?",
+      "latex": "",
+      "voice": "三维空间中包围两个相等正体积的总面积最小双泡，三张界面沿交线两两所成的内角为多少度？",
+      "enVoice": "In a least-area double bubble enclosing two equal positive volumes in three-space, what angle in degrees do adjacent sheets make along their junction?",
+      "answer": "120",
+      "source": {
+        "paper": "Hutchings et al., Proof of the Double Bubble Conjecture (2002)",
+        "url": "https://annals.math.princeton.edu/2002/155-2/p04",
+        "basis": "标准双泡的三张膜在公共圆周等角相交，360°/3。"
+      },
+      "tags": [
+        "几何",
+        "最优化",
+        "微积分",
+        "论文题"
+      ]
+    },
+    {
+      "id": "R10",
+      "level": 11,
+      "topic": "R10",
+      "text": "设 aₙ 是所有由 n 个互异素数组成的等差数列的公差绝对值的倒数的上确界。若不存在则记为 1。求 n 趋于无穷时的极限。",
+      "en": "Let a_n be the supremum of reciprocal absolute common differences for progressions of n distinct primes, or 1 if none exist. Find the limit as n tends to infinity.",
+      "latex": "",
+      "voice": "设 aₙ 是所有由 n 个互异素数组成的等差数列的公差绝对值的倒数的上确界。若不存在则记为 1。求 n 趋于无穷时的极限。",
+      "enVoice": "Let a_n be the supremum of reciprocal absolute common differences for progressions of n distinct primes, or 1 if none exist. Find the limit as n tends to infinity.",
+      "answer": "0",
+      "source": {
+        "paper": "Green and Tao, The primes contain arbitrarily long arithmetic progressions (2008)",
+        "url": "https://annals.math.princeton.edu/2008/167-2/p03",
+        "basis": "每个长度都有数列。对任意固定素数 p，长度至少 2p 时公差若不被 p 整除，至少两项是 p 的倍数，矛盾。"
+      },
+      "tags": [
+        "数论",
+        "最优化",
+        "微积分",
+        "级数与数列",
+        "论文题"
+      ]
+    },
+    {
+      "id": "R11",
+      "level": 12,
+      "topic": "R11",
+      "text": "单位三维球面中任取一个光滑紧致无边界嵌入极小环面，求其第二基本形式的范数平方在该曲面上的积分。",
+      "en": "On any closed smooth embedded minimal torus in the unit three-sphere, integrate the squared norm of the second fundamental form over the torus.",
+      "latex": "",
+      "voice": "单位三维球面中任取一个光滑紧致无边界嵌入极小环面，求其第二基本形式的范数平方在该曲面上的积分。",
+      "enVoice": "On any closed smooth embedded minimal torus in the unit three-sphere, integrate the squared norm of the second fundamental form over the torus.",
+      "answer": "4*pi^2",
+      "source": {
+        "paper": "Brendle, Embedded minimal tori in S³ and the Lawson conjecture (2013)",
+        "url": "https://doi.org/10.1007/s11511-013-0101-2",
+        "basis": "由唯一性取 Clifford 环面。主曲率为 ±1，面积为 2π²。"
+      },
+      "tags": [
+        "几何",
+        "微积分",
+        "泛函分析",
+        "拓扑与几何",
+        "论文题"
+      ]
+    },
+    {
+      "id": "R12",
+      "level": 12,
+      "topic": "R12",
+      "text": "在 254 维闭光滑稳定标架流形中，Kervaire 不变量可能取值的最大值是多少？用 0 或 1 表示。",
+      "en": "Among closed smooth stably framed 254-manifolds, what is the greatest possible Kervaire invariant, represented by 0 or 1?",
+      "latex": "",
+      "voice": "在 254 维闭光滑稳定标架流形中，Kervaire 不变量可能取值的最大值是多少？用 0 或 1 表示。",
+      "enVoice": "Among closed smooth stably framed 254-manifolds, what is the greatest possible Kervaire invariant, represented by 0 or 1?",
+      "answer": "0",
+      "source": {
+        "paper": "Hill, Hopkins and Ravenel, On the nonexistence of elements of Kervaire invariant one (2016)",
+        "url": "https://annals.math.princeton.edu/2016/184-1/p01",
+        "basis": "定理 1.1 排除了 254 维的不变量一元素。不涉及 126 维。"
+      },
+      "tags": [
+        "最优化",
+        "拓扑与几何",
+        "论文题"
+      ]
+    },
+    {
+      "id": "CAMP1",
+      "topic": "CAMP1",
+      "tags": [
+        "奥数",
+        "推理"
+      ],
+      "text": "蜗牛白天爬 5 米，夜晚滑下 3 米。井深 17 米，从井底出发，第几天首次出井？",
+      "en": "A snail climbs 5 m daily and slides 3 m nightly in a 17 m well. On what day does it first escape?",
+      "answer": "7",
+      "latex": "",
+      "voice": "蜗牛白天爬 5 米，夜晚滑下 3 米。井深 17 米，从井底出发，第几天首次出井？",
+      "enVoice": "A snail climbs 5 m daily and slides 3 m nightly in a 17 m well. On what day does it first escape?",
+      "hint": "前六晚共上升 12 米，第七天到顶后不再下滑。",
+      "level": 1
+    },
+    {
+      "id": "CAMP2",
+      "topic": "CAMP2",
+      "tags": [
+        "奥数",
+        "组合"
+      ],
+      "text": "抽屉中有 4 种颜色的袜子，每种 10 只。闭眼至少取几只才能保证某一种颜色有 3 只？",
+      "en": "A drawer contains 10 socks in each of 4 colors. How many blind draws guarantee three of one color?",
+      "answer": "9",
+      "latex": "",
+      "voice": "抽屉中有 4 种颜色的袜子，每种 10 只。闭眼至少取几只才能保证某一种颜色有 3 只？",
+      "enVoice": "A drawer contains 10 socks in each of 4 colors. How many blind draws guarantee three of one color?",
+      "hint": "最坏情形每色各取两只，再取一只必成三只。",
+      "level": 1
+    },
+    {
+      "id": "CAMP3",
+      "topic": "CAMP3",
+      "tags": [
+        "奥数",
+        "几何"
+      ],
+      "text": "一张长方形纸剪掉一个角，只能直线剪一次。剩下的一块最多有几个角？",
+      "en": "Cut off one corner of a rectangle with a straight cut. Maximum corners on the piece left?",
+      "answer": "5",
+      "latex": "",
+      "voice": "一张长方形纸剪掉一个角，只能直线剪一次。剩下的一块最多有几个角？",
+      "enVoice": "Cut off one corner of a rectangle with a straight cut. Maximum corners on the piece left?",
+      "hint": "剪掉一个顶点，新增两个顶点。",
+      "level": 1
+    },
+    {
+      "id": "CAMP4",
+      "topic": "CAMP4",
+      "tags": [
+        "奥数",
+        "周期"
+      ],
+      "text": "两盏灯从现在起每隔 12 秒、18 秒各闪一次。现在同时闪过，之后 3 分钟内再同时闪几次？计入末秒。",
+      "en": "Lights flash together now and every 12 and 18 seconds respectively. Further joint flashes in 3 minutes including the endpoint?",
+      "answer": "5",
+      "latex": "",
+      "voice": "两盏灯从现在起每隔 12 秒、18 秒各闪一次。现在同时闪过，之后 3 分钟内再同时闪几次？计入末秒。",
+      "enVoice": "Lights flash together now and every 12 and 18 seconds respectively. Further joint flashes in 3 minutes including the endpoint?",
+      "hint": "最小公倍数为 36 秒，180 除以 36 得 5。",
+      "level": 1
+    },
+    {
+      "id": "CAMP5",
+      "topic": "CAMP5",
+      "tags": [
+        "奥数",
+        "计数"
+      ],
+      "text": "从 1 到 30 的整数中，恰好有 3 个正因数的数有几个？",
+      "en": "How many integers from 1 to 30 have exactly three positive divisors?",
+      "answer": "3",
+      "latex": "",
+      "voice": "从 1 到 30 的整数中，恰好有 3 个正因数的数有几个？",
+      "enVoice": "How many integers from 1 to 30 have exactly three positive divisors?",
+      "hint": "只有素数平方符合，即 4、9、25。",
+      "level": 1
+    },
+    {
+      "id": "CAMP6",
+      "topic": "CAMP6",
+      "tags": [
+        "奥数",
+        "行程"
+      ],
+      "text": "甲乙相距 90 米同时相向走，速度分别为每秒 4 米和 5 米。小狗以每秒 7 米在两人间往返直至相遇。狗跑了几米？",
+      "en": "Two walkers 90 m apart approach at 4 and 5 m/s. A dog runs between them at 7 m/s until they meet. Distance in meters?",
+      "answer": "70",
+      "latex": "",
+      "voice": "甲乙相距 90 米同时相向走，速度分别为每秒 4 米和 5 米。小狗以每秒 7 米在两人间往返直至相遇。狗跑了几米？",
+      "enVoice": "Two walkers 90 m apart approach at 4 and 5 m/s. A dog runs between them at 7 m/s until they meet. Distance in meters?",
+      "hint": "两人相遇前共用 10 秒。",
+      "level": 1
+    },
+    {
+      "id": "CAMP7",
+      "topic": "CAMP7",
+      "tags": [
+        "奥数",
+        "数论"
+      ],
+      "text": "求最小正整数 n，使 360n 为完全平方数。",
+      "en": "Least positive integer n making 360n a perfect square?",
+      "answer": "10",
+      "latex": "",
+      "voice": "求最小正整数 n，使 360n 为完全平方数。",
+      "enVoice": "Least positive integer n making 360n a perfect square?",
+      "hint": "360=2³×3²×5，补足奇数次因子。",
+      "level": 2
+    },
+    {
+      "id": "CAMP8",
+      "topic": "CAMP8",
+      "tags": [
+        "数学竞赛",
+        "组合"
+      ],
+      "text": "8 人中互相认识的关系对称。必有至少 k 人的熟人数相同，求最大 k。",
+      "en": "Among 8 people acquaintance is mutual. What is the largest guaranteed number with the same acquaintance count?",
+      "answer": "2",
+      "latex": "",
+      "voice": "8 人中互相认识的关系对称。必有至少 k 人的熟人数相同，求最大 k。",
+      "enVoice": "Among 8 people acquaintance is mutual. What is the largest guaranteed number with the same acquaintance count?",
+      "hint": "度数 0 与 7 不能共存。依次加入孤立点和全连接点交替构造，最大重数可为 2。",
+      "level": 2
+    },
+    {
+      "id": "CAMP9",
+      "topic": "CAMP9",
+      "tags": [
+        "数学竞赛",
+        "代数"
+      ],
+      "text": "若实数 x 满足 x+1/x=3，求 x⁴+1/x⁴。",
+      "en": "For real x with x+1/x=3, find x⁴+1/x⁴.",
+      "answer": "47",
+      "latex": "",
+      "voice": "若实数 x 满足 x+1/x=3，求 x⁴+1/x⁴。",
+      "enVoice": "For real x with x+1/x=3, find x⁴+1/x⁴.",
+      "hint": "两次平方后各减 2。",
+      "level": 2
+    },
+    {
+      "id": "CAMP10",
+      "topic": "CAMP10",
+      "tags": [
+        "数学竞赛",
+        "几何"
+      ],
+      "text": "三角形边长为 13、14、15，求内切圆半径。",
+      "en": "Inradius of a triangle with sides 13, 14, 15?",
+      "answer": "4",
+      "latex": "",
+      "voice": "三角形边长为 13、14、15，求内切圆半径。",
+      "enVoice": "Inradius of a triangle with sides 13, 14, 15?",
+      "hint": "半周长 21，海伦公式给出面积 84。",
+      "level": 2
+    },
+    {
+      "id": "CAMP11",
+      "topic": "CAMP11",
+      "tags": [
+        "数学竞赛",
+        "不变量"
+      ],
+      "text": "黑板上有 1 至 10。每次取两个数 a、b，换成 a+b+ab。最后剩下多少？",
+      "en": "Start with 1 through 10. Replace any two numbers a,b by a+b+ab repeatedly. Final number?",
+      "answer": "39916799",
+      "latex": "",
+      "voice": "黑板上有 1 至 10。每次取两个数 a、b，换成 a+b+ab。最后剩下多少？",
+      "enVoice": "Start with 1 through 10. Replace any two numbers a,b by a+b+ab repeatedly. Final number?",
+      "hint": "每个数加一后的乘积不变，答案为 11!−1。",
+      "level": 2
+    },
+    {
+      "id": "CAMP12",
+      "topic": "CAMP12",
+      "tags": [
+        "数学竞赛",
+        "计数"
+      ],
+      "text": "有序正整数对 (x,y) 满足 1/x+1/y=1/12，共有几对？",
+      "en": "How many ordered positive integer pairs satisfy 1/x+1/y=1/12?",
+      "answer": "15",
+      "latex": "",
+      "voice": "有序正整数对 (x,y) 满足 1/x+1/y=1/12，共有几对？",
+      "enVoice": "How many ordered positive integer pairs satisfy 1/x+1/y=1/12?",
+      "hint": "化为 (x−12)(y−12)=144，正因数有 15 个。",
+      "level": 2
+    },
+    {
+      "id": "CAMP13",
+      "topic": "CAMP13",
+      "tags": [
+        "数学竞赛",
+        "组合"
+      ],
+      "text": "从 (0,0) 到 (5,5) 每次向右或向上走一格，且始终 y≤x，共几条路径？",
+      "en": "Unit steps right or up from (0,0) to (5,5), always y≤x. How many paths?",
+      "answer": "42",
+      "latex": "",
+      "voice": "从 (0,0) 到 (5,5) 每次向右或向上走一格，且始终 y≤x，共几条路径？",
+      "enVoice": "Unit steps right or up from (0,0) to (5,5), always y≤x. How many paths?",
+      "hint": "反射法得 C(10,5)−C(10,4)。",
+      "level": 3
+    },
+    {
+      "id": "CAMP14",
+      "topic": "CAMP14",
+      "tags": [
+        "数学竞赛",
+        "数论"
+      ],
+      "text": "在 1 至 100 中选若干不同整数，要求任意两数互不整除。最多选几个？",
+      "en": "Largest subset of 1 through 100 in which no distinct elements divide one another?",
+      "answer": "50",
+      "latex": "",
+      "voice": "在 1 至 100 中选若干不同整数，要求任意两数互不整除。最多选几个？",
+      "enVoice": "Largest subset of 1 through 100 in which no distinct elements divide one another?",
+      "hint": "按奇数部分分为 50 条链，每条至多选一个。取 51 至 100 达到上界。",
+      "level": 3
+    },
+    {
+      "id": "CAMP15",
+      "topic": "CAMP15",
+      "tags": [
+        "数学竞赛",
+        "几何"
+      ],
+      "text": "圆上取 7 个不同点，连出所有弦，圆内没有三弦共点。圆盘被分为几块？",
+      "en": "Join 7 distinct points on a circle by all chords. No three meet inside. Number of regions in the disk?",
+      "answer": "57",
+      "latex": "",
+      "voice": "圆上取 7 个不同点，连出所有弦，圆内没有三弦共点。圆盘被分为几块？",
+      "enVoice": "Join 7 distinct points on a circle by all chords. No three meet inside. Number of regions in the disk?",
+      "hint": "1+C(7,2)+C(7,4)。",
+      "level": 3
+    },
+    {
+      "id": "CAMP16",
+      "topic": "CAMP16",
+      "tags": [
+        "数学竞赛",
+        "不等式"
+      ],
+      "text": "正数 a,b,c 满足 abc=1。求 (1+a)(1+b)(1+c) 的最小值。",
+      "en": "Positive a,b,c satisfy abc=1. Minimum of (1+a)(1+b)(1+c)?",
+      "answer": "8",
+      "latex": "",
+      "voice": "正数 a,b,c 满足 abc=1。求 (1+a)(1+b)(1+c) 的最小值。",
+      "enVoice": "Positive a,b,c satisfy abc=1. Minimum of (1+a)(1+b)(1+c)?",
+      "hint": "分别使用 1+a≥2√a，三式相乘，在全为 1 时取等。",
+      "level": 3
+    },
+    {
+      "id": "CAMP17",
+      "topic": "CAMP17",
+      "tags": [
+        "数学竞赛",
+        "多项式"
+      ],
+      "text": "首一三次多项式 P 满足 P(1)=1、P(2)=2、P(3)=3，求 P(5)。",
+      "en": "A monic cubic P satisfies P(1)=1, P(2)=2 and P(3)=3. Find P(5).",
+      "answer": "29",
+      "latex": "",
+      "voice": "首一三次多项式 P 满足 P(1)=1、P(2)=2、P(3)=3，求 P(5)。",
+      "enVoice": "A monic cubic P satisfies P(1)=1, P(2)=2 and P(3)=3. Find P(5).",
+      "hint": "P(x)−x=(x−1)(x−2)(x−3)。",
+      "level": 3
+    },
+    {
+      "id": "CAMP18",
+      "topic": "CAMP18",
+      "tags": [
+        "数学竞赛",
+        "概率"
+      ],
+      "text": "随机排列 1 至 7，任意相邻两数之和均为奇数的概率？",
+      "en": "Probability that every adjacent sum in a random permutation of 1 through 7 is odd?",
+      "answer": "1/35",
+      "latex": "",
+      "voice": "随机排列 1 至 7，任意相邻两数之和均为奇数的概率？",
+      "enVoice": "Probability that every adjacent sum in a random permutation of 1 through 7 is odd?",
+      "hint": "奇偶交替且奇数在两端，共 4!3! 种。",
+      "level": 3
+    },
+    {
+      "id": "CAMP19",
+      "topic": "CAMP19",
+      "tags": [
+        "考研压轴",
+        "极限"
+      ],
+      "text": "设 Iₙ 为 xⁿ/(1+x) 在 [0,1] 的积分。求 n²(Iₙ−1/(2n)) 的极限（n→∞）。",
+      "en": "Let I_n be the integral of xⁿ/(1+x) on [0,1]. Limit of n²(I_n−1/(2n)) as n tends to infinity?",
+      "answer": "-1/4",
+      "latex": "",
+      "voice": "设 Iₙ 为 xⁿ/(1+x) 在 [0,1] 的积分。求 n²(Iₙ−1/(2n)) 的极限（n→∞）。",
+      "enVoice": "Let I_n be the integral of xⁿ/(1+x) on [0,1]. Limit of n²(I_n−1/(2n)) as n tends to infinity?",
+      "hint": "分部积分得到 1/(2(n+1)) 加上 1/(n+1) 倍的 x^(n+1)/(1+x)² 积分。后项乘 n² 趋于 1/4。",
+      "level": 6
+    },
+    {
+      "id": "CAMP20",
+      "topic": "CAMP20",
+      "tags": [
+        "考研压轴",
+        "积分",
+        "最优化"
+      ],
+      "text": "连续实函数 f 满足在 [0,1] 上 f 的积分为 1，xf 的积分为 0。求 f² 在该区间积分的最小值。",
+      "en": "For continuous real f on [0,1], the integrals of f and xf are 1 and 0. Minimum integral of f²?",
+      "answer": "4",
+      "latex": "",
+      "voice": "连续实函数 f 满足在 [0,1] 上 f 的积分为 1，xf 的积分为 0。求 f² 在该区间积分的最小值。",
+      "enVoice": "For continuous real f on [0,1], the integrals of f and xf are 1 and 0. Minimum integral of f²?",
+      "hint": "取 g=4−6x，满足约束且 f−g 与 g 正交。g 的平方积分为 4。",
+      "level": 6
+    },
+    {
+      "id": "CAMP21",
+      "topic": "CAMP21",
+      "tags": [
+        "考研压轴",
+        "线性代数"
+      ],
+      "text": "A 是实对称三阶矩阵，满足 A²=A 且迹为 2。单位向量 u 满足 uᵀAu=1/3。求 det(A+3uuᵀ)。",
+      "en": "A is a real symmetric 3 by 3 projection of trace 2. A unit vector u has uᵀAu=1/3. Find det(A+3uuᵀ).",
+      "answer": "2",
+      "latex": "",
+      "voice": "A 是实对称三阶矩阵，满足 A²=A 且迹为 2。单位向量 u 满足 uᵀAu=1/3。求 det(A+3uuᵀ)。",
+      "enVoice": "A is a real symmetric 3 by 3 projection of trace 2. A unit vector u has uᵀAu=1/3. Find det(A+3uuᵀ).",
+      "hint": "在正交基下 A 为 diag(1,1,0)，行列式为 u 在零空间投影长度平方的三倍。",
+      "level": 6
+    },
+    {
+      "id": "CAMP22",
+      "topic": "CAMP22",
+      "tags": [
+        "考研压轴",
+        "概率"
+      ],
+      "text": "独立同分布 X,Y 的密度在 (0,1) 上为 2x，其余为零。求条件期望 E[X+Y 给定 X+Y≤1]。",
+      "en": "Independent X,Y have common density 2x on (0,1), zero elsewhere. Find the conditional mean of X+Y given X+Y≤1.",
+      "answer": "4/5",
+      "latex": "",
+      "voice": "独立同分布 X,Y 的密度在 (0,1) 上为 2x，其余为零。求条件期望 E[X+Y 给定 X+Y≤1]。",
+      "enVoice": "Independent X,Y have common density 2x on (0,1), zero elsewhere. Find the conditional mean of X+Y given X+Y≤1.",
+      "hint": "对 0<s<1，和的密度为 2s³/3，截断归一化后为 4s³。",
+      "level": 6
+    },
+    {
+      "id": "CAMP23",
+      "topic": "CAMP23",
+      "tags": [
+        "考研压轴",
+        "微分方程"
+      ],
+      "text": "连续函数 f 满足 f(x)=x+从 0 到 x 积分 (x−t)f(t)dt。求 f(1)+f′(1)。",
+      "en": "A continuous function satisfies f(x)=x plus the integral of (x−t)f(t) from 0 to x. Find f(1)+f′(1).",
+      "answer": "e",
+      "latex": "",
+      "voice": "连续函数 f 满足 f(x)=x+从 0 到 x 积分 (x−t)f(t)dt。求 f(1)+f′(1)。",
+      "enVoice": "A continuous function satisfies f(x)=x plus the integral of (x−t)f(t) from 0 to x. Find f(1)+f′(1).",
+      "hint": "两次求导得 f″=f，初值 0、1，所以 f+f′=exp(x)。",
+      "level": 6
+    },
+    {
+      "id": "CAMP24",
+      "topic": "CAMP24",
+      "tags": [
+        "考研压轴",
+        "级数"
+      ],
+      "text": "设 Hₙ=1+1/2+…+1/n。求 n 从 1 至无穷的 Hₙ/(n(n+1)) 之和。",
+      "en": "H_n is the nth harmonic number. Sum H_n/(n(n+1)) over all positive n.",
+      "answer": "pi^2/6",
+      "latex": "",
+      "voice": "设 Hₙ=1+1/2+…+1/n。求 n 从 1 至无穷的 Hₙ/(n(n+1)) 之和。",
+      "enVoice": "H_n is the nth harmonic number. Sum H_n/(n(n+1)) over all positive n.",
+      "hint": "交换非负项求和次序，对 n≥k 先求和得 1/k，再乘 1/k 得巴塞尔级数。",
+      "level": 6
+    },
+    {
+      "id": "CAMP25",
+      "topic": "CAMP25",
+      "tags": [
+        "考研压轴",
+        "多元积分"
+      ],
+      "text": "在单位正方形 [0,1]² 上求 abs(x−y)/(x+y) 的二重积分，原点值定为 0。",
+      "en": "Integrate abs(x−y)/(x+y) over [0,1]², assigning zero at the origin.",
+      "answer": "2*ln(2)-1",
+      "latex": "",
+      "voice": "在单位正方形 [0,1]² 上求 abs(x−y)/(x+y) 的二重积分，原点值定为 0。",
+      "enVoice": "Integrate abs(x−y)/(x+y) over [0,1]², assigning zero at the origin.",
+      "hint": "按对角线对称，在下三角令 y=xt，化为 (1−t)/(1+t) 在单位区间的积分。",
+      "level": 6
+    },
+    {
+      "id": "CAMP26",
+      "topic": "CAMP26",
+      "tags": [
+        "考研压轴",
+        "矩阵"
+      ],
+      "text": "n 阶实矩阵 A 的第 i,j 项为 min(i,j)，下标从 1 开始。取 n=20，求逆矩阵的迹。",
+      "en": "A has entries min(i,j) for 1≤i,j≤20. Find the trace of its inverse.",
+      "answer": "39",
+      "latex": "",
+      "voice": "n 阶实矩阵 A 的第 i,j 项为 min(i,j)，下标从 1 开始。取 n=20，求逆矩阵的迹。",
+      "enVoice": "A has entries min(i,j) for 1≤i,j≤20. Find the trace of its inverse.",
+      "hint": "A 可分解为下三角全一矩阵及其转置的乘积。差分矩阵的平方元素和为 20+19。",
+      "level": 6
+    }
+  ]
+}

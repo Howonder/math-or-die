@@ -1,0 +1,28 @@
+name: Import active catalog
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 19 * * 0'
+permissions:
+  contents: write
+concurrency: community-bank
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          package-manager-cache: false
+          node-version: 24
+      - run: node sync.cjs && node offline.cjs
+        env:
+          BANK_URL: ${{ vars.BANK_URL }}
+      - run: |
+          git config user.name "Question bank bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add community.json published.json offline/bank.js offline/bank.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Sync active questions"
+            git push
+          fi
